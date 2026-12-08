@@ -3,9 +3,9 @@ title: 电子战技术基础（跨战争专题）
 type: topic
 tags: [topic, electronic-warfare, technical-reference, ew-theory, concepts]
 aliases: [EW Technical Foundations, 电子战技术基础, EW 理论层]
-sources: [ew-101-adamy, ew-102-adamy, ew-103-adamy, ew-104-adamy, ew-105-adamy]
+sources: [ew-101-adamy, ew-102-adamy, ew-103-adamy, ew-104-adamy, ew-105-adamy, kolesov-nasenkov-rew]
 created: 2026-10-05
-updated: 2026-10-05
+updated: 2026-11-19
 ---
 
 # 电子战技术基础（跨战争专题）
@@ -23,6 +23,25 @@ Communications EW》(Artech House, 2009)]] 与 [[sources/ew-104-adamy|《EW 104:
 Generation of Threats》(Artech House, 2015)]]、[[sources/ew-105-adamy|《EW 105: Space Electronic
 Warfare》(Artech House, 2021)]]（EW 100 系列五册；均按**技术参考资料模式**摄入，仅取技术概念/分类/
 公式，不取史料）。
+
+## 俄方术语与视角（来源㉟）
+
+来自俄国防工业出资的 CAST 专著（КРЭТ 主编），**只取术语、分类与历史叙事，
+不取技术参数**：
+
+- [[concepts/reb-definition-and-taxonomy-kolesov|РЭБ 的定义边界与三级术语]]——
+  РЭБ（仅无线电波频谱）vs 美国 EW（含全频谱与水声）的口径差异；
+  俄式六级分级（элемент—устройство—средство—подсистема—комплекс—система）
+  vs 西式三级；**комплекс ≠ система**（必须保留原词）；
+  三大组成与英俄对照（EWS/ESM—EA/ECM—EP/EPM/ECCM）；
+  "综合性技术监控"与电磁弹的起源；
+  **该书开篇驳斥"希比内致盲宙斯盾""克拉苏哈烧毁卫星电子设备"一类媒体神话**。
+- [[concepts/rew-reconnaissance-and-communications-ecm|无线电电子侦察三分支与通信对抗攻防链]]——
+  COMINT／ELINT／FISINT 的先后与分工（**ELINT 是其他一切电子战的情报提供者**）；
+  侦察七参数组与**"旁瓣是雷达的阿喀琉斯之踵"**的俄式论证；
+  苏联侦察机谱系与**"针刺"（уколы）诱敌开机战术**；
+  卫星侦察低轨的四个代价（含"敌人可研究轨道并关机"）；
+  通信抗干扰的九步演进链（抢频率→卫星可控波束）。
 
 ## 概念/条令层
 

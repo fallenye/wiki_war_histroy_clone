@@ -6,9 +6,9 @@ war: world-war-ii
 start_date: 1940-06-21
 end_date: 1941-05-27
 tags: [event, campaign, electronic-warfare, luftwaffe, blitz]
-sources: [instruments-of-darkness-price]
+sources: [instruments-of-darkness-price, kolesov-nasenkov-rew]
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-19
 ---
 
 # Battle of the Beams（1940–41 英德导航波束对决）
@@ -48,13 +48,43 @@ updated: 2026-09-02
 误传或为隐藏反 CM 的“冒场”。真实手段是噪音压制与转发欺骗（Cockburn／Addison 回忆）。
 （第 1 章明确。）
 
+## 德方视角补充（据来源㉟，Колесов／Насенков 等第 1 章）
+
+本节只补英方视角（Price）未载的三点，**重叠处以本页上文为准**。
+
+- **三个系统的德方研制序列**：Knickebein 之后，德国人**战前就已自认其抗扰性不足**，
+  在工程师 Й. 彭德尔主持下研制 **X-Gerät（Wotan I，60—70 MHz，窄波束照射）**；
+  继而是 **Y-Gerät（1941 年初起，45 MHz）**。Y-Gerät 的结局是本书独有的一条：
+  英方用 **BBC 一部同频段大功率电视发射机**发假定向信号，
+  **德方发现后干脆放弃把它作为导航系统部署**，
+  改型 **Y-Verfahren** 转用于帝国境内引导夜间战斗机。
+- **英方首次干扰 X-Gerät 失败的原因**：**调制频率判断错误**，
+  直到 **1940-11-06** 在被击落的 **He 111** 上取得该系统接收装置才修正，
+  **1940-11-19** 空袭伯明翰时首次成功。本页上文只记"音调错误"，此处补出纠正的物证与日期。
+- **英方测向用什么设备**：**一架 Avro Anson，装一套美制商用
+  Halicrafters S-27 接收机（30—33 MHz）**——即用市售收音机完成首次测向。
+- **战前一次失败的德方侦察**：**1939-05-31 与 1939-08-02/04**，
+  德飞艇 **LZ 130 Graf Zeppelin II** 沿英格兰海岸测 Chain Home 位置，
+  **英方有意不开机**（一说看破目的，一说得自情报）而失败；
+  该艇侦察设备还**被德国自己的 Knickebein 台站信号干扰**。
+
+### 反向：英方系统为何没被德方关掉
+
+**德方对 Gee（1942 起，AMES 7000）的反制"作用不大"**：
+1942 下半年至战争结束布设大量 **Heinrich 系列地面发射机（4—14 米）**，
+无效，且**德航空兵自己也使用 Gee 并组织生产相应设备**；
+对 **Oboe** 的反制"不太成功"；德方双曲线导航系统 **Erika** 到战争结束未完成。
+
+→ 完整论述见 [[concepts/rew-ww2-air-war-frequency-contest-kolesov]]（英德频率拉锯、
+箔条首用权之争）与 [[concepts/rew-ww2-night-fighters-and-soviet-gap-kolesov]]（夜间截击循环）。
+
 ## 关联
 
 - 战争：[[wars/world-war-ii/index|WWII]]
 - 反敌导航与反雷达体系 词表：[[electronic-warfare-in-ww2]]
 - 相关单位：[[raf-no80-wing]]；相关雷达：[[freya-early-warning-radar]]（同年代防空线）
 - 电子战反 CM 工具发展的前～後：[[window-chaff]]
-- 来源：[[instruments-of-darkness-price]] 第 1 章
+- 来源：[[instruments-of-darkness-price]] 第 1 章；德方视角补 [[sources/kolesov-nasenkov-rew]] 第 1 章
 
 ### 本篇的专题子页（建于此轮）
 
