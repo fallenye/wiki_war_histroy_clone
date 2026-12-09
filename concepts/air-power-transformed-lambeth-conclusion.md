@@ -1,5 +1,5 @@
 ---
-title: 美国空权本质的变化：Lambeth 的全書结论
+title: 美国空权本质的变化：Lambeth 的全书结论
 type: concept
 concept_type: doctrine
 created: 2026-11-18
