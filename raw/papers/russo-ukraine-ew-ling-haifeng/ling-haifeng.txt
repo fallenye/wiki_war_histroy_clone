@@ -1,0 +1,353 @@
+2023 年第 30 卷第 6 期                                              航空兵器                                                      Vol． 30，No． 6，2023
+2023 年 12 月                                                 AEＲO WEAPONＲY                                                         Dec． 2023
+
+引用格式： 凌海风，李瑞，柏林元，等 ． 俄乌冲突中俄罗斯电子战装备及运用研究［J］． 航空兵器，2023 ，30 （ 6 ） ： 32 － 36．
+          Ling Haifeng ，Li Ｒui ，Bai Linyuan ，et al． Ｒesearch on Ｒussian Electronic Warfare Equipment and Application in Ｒussia － Ukraine Conflict
+          ［J］． Aero Weaponry ，2023 ，30 （ 6 ） ： 32 － 36． （ in Chinese ）
+
+
+
+
+               俄乌冲突中俄罗斯电子战装备及运用研究
+                                                    1              1*   1     2
+                                         凌海风 ，李                   瑞 ，柏林元 ，贺伟雄
+                    （ 1． 陆军工程大学 野战工程学院，南京 210007； 2． 武警部队研究院，北京 100012）
+
+
+          摘
+          要： 俄罗斯实施“新面貌”军事改革后，着重建设发展的电子战装备已成为获取制信息权进而
+      掌握战场主动权的重要“不对称”武器。为研究俄乌冲突中俄罗斯电子战装备及其作战运用，总结归纳
+      了参战的俄罗斯电子战力量编成及其装备战技术特点，分析了冲突至今其电子战装备的运用及效果，
+      并从电子战理念、电磁频谱管理、成体系运用、国产化供应链等方面剖析了目前俄罗斯电子战装备存
+      在的不足。
+          关键词： 俄乌冲突； 电子战装备； 电子战力量； 强噪声干扰； 体系化运用； 电磁频谱管理
+          中图分类号： TJ760； TN97                                 文章编号： 1673 － 5048（ 2023） 06 － 0032 － 05
+          文献标识码： A                                           DOI： 10． 12132 / ISSN． 1673 － 5048． 2022． 0150
+
+
+                                                                           况介绍如表 1 所示。大幅提升的电子战实力成为俄军“不
+0     引        言
+                                                                           对称战力”的重要组成部分，并在美俄黑海电子战事件、
+      2008 年 8 月，俄格战争之初，由于电子战作战力量                                          应对克里米亚危机和打击叙利亚境内极端势力中大放异
+                                                                            ［4］
+使用不合理及与其他部队配合不当，使得俄军遭受一定                                                   彩 。近年来，俄罗斯和以美国为首的北约出于自身战
+  ［1］
+损失 。同年 10 月，俄军进行“新面貌”军事改革，重点                                               略图谋，都有意无意宣传俄军电子战能力，使得俄军电
+                                                            ［2］                             ［5］
+建设电子战力量，试图以较小代价赢得现代战争                                             。自       子战装备逐步顶上“超级武器”的光环 。
+                         ［3］
+此，俄军逐步建立起旅、营、连三级电子战力量 ，其情                   2022 年 2 月 24 日，俄乌冲突爆发伊始，俄陆军四大
+                        表 1 俄军电子战力量介绍
+                 Table 1 Introduction to Ｒussian EW force
+          军种              军区 / 舰队 / 空防集团军                          隶属力量                                          备注
+                                  西部军区                            第 16 电子战旅
+                                                                                         电子战中心编制等同于电子战旅； 西部军区附加
+                                  东部军区                            第 17 电子战旅
+          陆军                                                                             1 个电子战 营； 陆 军集团 军编制 1 个电子战营；
+                                  中部军区                            第 18 电子战旅
+                                                                                         陆军师 / 旅编制 1 个电子战连
+                                  南部军区                       第 1270 电子战中心
+
+                                  北方舰队                        第 186 电子战中心
+                                                              第 471 电子战中心
+                                太平洋舰队
+          海军                                                  第 474 电子战中心                电子战中心编制等同于电子战旅
+                               波罗的海舰队
+                                                              第 841 电子战中心
+                                  黑海舰队                        第 475 电子战中心
+                                第 4 空防军                        第 540 电子战营
+                                第 6 空防军                        第 326 电子战营
+        空天军                                                                              独立的空降兵部队中空降师编制 1 个电子战连
+                                第 11 空防军                       第 541 电子战营
+                                第 14 空防军                       第 2226 电子战营
+
+
+
+    收稿日期： 2022 － 07 － 18
+    基金项目： 国家自然科学基金项目（ 61872123）
+    作者简介： 凌海风（ 1972 － ） ，女，浙江长兴人，教授。
+*
+    通信作者： 李瑞（ 1994 － ） ，男，湖北广水人，硕士研究生。
+                               凌海风，等： 俄乌冲突中俄罗斯电子战装备及运用研究                                           · 33·
+                                                    ［12］
+军区、海军黑海舰队、部分空天军力量及空降兵部队纷                          统        、等。电子战旅主要遂行战略级电子战任务。
+纷投入作战，由此可知有多个电子战旅（ 或中心） 及电子                            俄电子战营一般编制 350 人，通常装备大功率短波
+战营、连参战。随着冲突持续，俄罗斯电子战装备往日光                         干扰站 3 个、中功率短波干扰站 8 个、超短波干扰站 12
+环下的问题也逐渐暴露。                                       个、对空超短波干扰站 4 个以及引信干扰站 9 个，具体
+                                                  装备型号可根据集团军担负主要作战任务进行灵活编
+1   参战的俄罗斯主要电子战力量及其装备
+                                                  配，电子战营主要遂行战役级电子战任务，能够同时压
+  俄罗斯电子战主要用于电子干扰、电子防护、电子
+       ［6］
+                                                  制敌 44 条短波通信线路、48 条超短波通信线路以及 16
+侦察和反侦察等 。而实施电子战的力量主体则是俄陆
+                                                  条空中通信线路，还能干扰装有无线电引信的地雷、炮
+军电子战旅、营、连。下面按三个层级分别介绍其人员编
+           ［7 － 8］
+                                                  弹、航弹等弹药以保护已方人员。
+制、主要装备    及担负任务。
+                                                       俄电子战连一般编制 100 人，主要装备有鲍里索格
+    俄电子战旅一般编制 1 500 人，下辖 4 个电子战营                                                                   ［13］
+                                                  列布斯克 － 2（ Borisoglebsk － 2） 战术级电子战系统                    、Ｒ －
+和 1 个电子战连，主要装备有莫斯科 － 1（ Moskva － 1） 综                                              ［14］
+                                                  330Zh 居民（ Zhitel） 自动干扰系统                、水银 － BM（ Ｒtut －
+合指挥系统、摩尔曼斯克 － BN（ Murmansk － BN） 战略级
+        ［9］                                       BM） 近炸引信干扰系统、ＲP － 377U 小型便携式干扰发
+短波通信干扰系统 、里尔 － 3（ Leer － 3） 移动通信干扰
+  ［10］
+系统 、克拉苏哈 － S4（ Krasukha － S4） 及克拉苏哈 － 2O          射机等。电子战连主要遂行战术级电子战任务，保障己
+（ Krasukha － 2O，其中 O 为俄文字母，意为很好） 综合电              方摩步旅或坦克旅实现战术目标。
+子干 扰 系 统
+          ［11］
+                 、拜 利 纳 （ Bylina ） 自 动 化 指 挥 控 制 系               俄罗斯电子战装备基本功能如表 2 所示。
+                                          表 2 俄罗斯电子战装备基本功能
+                                  Table 2 Basic functions of Ｒussian EW equipment
+       装备名称                           基本功能                                       工作状态
+                         可实施无源探测、有源干扰、目标分配的侦察与指              车载，作用 距 离 400 km，工 作 频 率 30 MHz ～ 18
+       莫斯科 － 1
+                         控自动化系统                              GHz
+
+                         侦察无线电信号、地面及空中雷达信号，自主选择              车载，作用距离 5 000 km，发射功率 400 kW，工作
+     摩尔曼斯克 － BN
+                         最优方案实施干扰                            频率 3 MHz ～ 30 MHz
+
+                         干扰手机基站，阻断 2G、3G、4G 移动通信，发送虚         奥兰 － 10 无人机机载，作用距离 100 km，工作频
+        里尔 － 3
+                         假信息                                 率 30 MHz ～ 3GHz
+
+                         采用广谱强噪 声 干 扰 机 载 雷达、预 警 机、无人机、 车载，作用距离 300 km，工作频率 1 GHz ～ 2GHz、
+    克拉苏哈 － 2O 及 S4
+                         卫星数据链路                              8． 5 GHz ～ 18GHz
+        拜利纳              人工智能算法辅助决策，自主识别目标                   车载
+                                                             车载，工作距离 15 km（ 地面） 、200 km（ 空中） ，频
+         居民              干扰卫星及手机移动通信，压制悄导航设备
+                                                             率 100 MHz ～ 2 GHz
+
+                         保障己方通信，干扰敌方无线电通信及导航，实施              车载，工作频 率 1． 5 MHz ～ 100 MHz，20 MHz ～
+    鲍里索格列布斯克 － 2
+                         电子情报侦察                              2GHz（ 航电）
+
+                         干扰装有无线电近炸引信的弹药，使其提前引爆或              车载，作用范围 0． 5 km2 ，持续时间 6 h，工作频
+       水银 － BM
+                         哑火                                  率 95 MHz ～ 420 MHz
+       ＲP － 377U         发射干扰模块，压制敌方无线通信                     背负，工作频率 30 MHz ～ 3GHz
+                         压制 GPS、伽利略和北斗卫星导航，干扰巡航导弹、
+       波列 － 21                                               固定式
+                         智能炸弹、无人机
+
+                         实现点对点干扰无线电、卫星通信中继设备及手机
+        披肩 － k                                               车载，作用距离 20 km
+                         移动通信
+
+                         测频测向天线定位，指向干扰天线阻塞，精准干扰              车载，作用距离 20 km，工作在短波频段和超短波
+        帕兰庭
+                         电台，探测敌指挥所                           频段
+       杠杆 － AV           干扰精确制导武器、防空雷达、机载雷达                  米 － 8MTPＲ － 1 直升机，作用距离 600 km
+        希比内              对敌警戒、引导、目标指示雷达实施强噪声干扰               苏 － 34，工作在厘米波段
+
+                                                  线电通信、防空系统、机载雷达、移动基站等，使得俄军
+2   俄罗斯电子战装备运用及效果分析
+                                                  在冲突初期锐不可当，一举摧毁乌军大部分现代化装备、
+  在“特别军事行动”第一阶段分割包围作战中，俄军                         战机、军舰和雷达。但在第一阶段行动后期，由于战线过
+三路出击，摩尔曼斯克 － BN、鲍里索格列布斯克 － 2、克                    长，加之后勤保障乏力，使得电子战装备未能体系化运
+拉苏哈 － S4 等电子战装备靠前配置，压制、干扰乌军无                      用，俄军制电磁权部分丧失，出现先进战机被便携式地
+ · 34·                       航空兵器 2023 年第 30 卷第 6 期
+
+
+空导弹击落、高级指挥官被乌军无人机侦察发现并呼叫                 充分发挥。
+炮火击杀等不小损失，第一阶段行动目标未能完成。在                 3． 3    电子战装备体系运用效果欠佳
+“特别军事行动”第二阶段解放顿巴斯作战中，俄军充分                       占据俄罗斯电子装备战市场份额的厂商 / 公司主要
+吸取教训，电子战装备成体系运用乌东地区实施强电磁                 有俄罗斯国家技术集团旗下的“无线电电子技术”康采
+干扰，使乌军指挥协同困难，同时干扰阻塞北约卫星侦                 恩、俄罗斯电子控股公司旗下的“星座”康采恩、“金刚石 －
+察、无人机侦察，从而破坏乌军精确打击能力。此外，通                安泰”空天防御康采恩旗下的中央无线电科学技术研究
+过干扰导航定位、数据链路，使乌军进口土耳其的多架                 所、“防备系统”集团旗下的电子战科技中心，此外，还
+BayraktarTB － 2 无人机失控坠毁或被击落，有效保障俄        有一些私营企业如圣彼得堡特种技术中心、EGO 控股公
+                                                        ［17］
+军后方补给线安全。最终，俄军稳步推进战果，顺利完成                司旗下的 PＲOTEC 公司等 。这些厂商 / 公司各自为战，
+第二阶段行动目标。截止 2022 年 6 月 7 日，据俄罗斯国         存在重复研发、资源浪费的问题以及产品数据兼容性带
+防部发言人科纳申科夫介绍，俄军共摧毁 190 架飞机、              来的组网障碍问题。2019 年 6 月，俄军使用由“无线电电
+129 架直升机、1 139 架无人机、333 套防空导弹系统、         子技术”康采恩研发的克拉苏哈、由“星座”康采恩研发
+3 443辆坦克和装甲车、478 套多管火箭炮系统、1 807门         的鲍里索格列布斯克 － 2 和由 PＲOTEC 公司研发的居民
+                     ［15］
+野战火炮和迫击炮以及 3 464 辆军车        ，其电子战装备      电子战系统组网形成一个半径 30 km 的“电磁金钟罩”，
+可谓功不可没。                                  并在演习中致使来袭的航弹、无人机、装有无线电引领
+                                                           ［11］
+                                         的高爆炸弹及机载雷达作战效能无法发挥 。然而，在
+3      俄罗斯电子战装备问题分析                      此次冲突中，俄军的电子战装备协同组网却未能很好复
+       俄罗斯电子战装备的优点在前几次局部冲突中展露            现该次演习中的成效，暴露了其电子战装备在实战中的
+无遗，在此不作赘述。下面主要分析俄罗斯电子战装备                 组网和体系协同作战效果欠佳。
+在此次俄乌冲突中暴露出的问题。                          3． 4    低轨道卫星通信干扰能力不强
+3． 1   强噪声电磁压制理念落后                              2022 年 4 月 21 日，普京命令取消强攻亚速钢铁厂的
+  强噪声电磁压制，即用强度大于被干扰信号 30 dB              计划，改为 重 兵 围 困 厂 内 乌 军 及 乌 方 军 事 力 量“亚 速
+                  ［2］
+的噪声信号实施干扰以达到电磁压制效果 ，包括摩尔                 营”，直到 5 月 20 日俄军才完全控制亚速钢铁厂，不仅
+曼斯克 － BN 短波通信干扰系统、克拉苏哈 － S4 综合电          因为该厂抗打击能力强、易守难攻，还因为守军与基辅
+子战系统在内的俄军主要电子战装备都是基于强噪声电                 的指挥通信不曾中断。据 5 月 21 日俄罗斯红星电视台报
+磁压制理念设计生产的。强噪声往往意味着大功率，这                 道称，被俘的乌军国民卫队军官伊瓦先科和海军陆战队
+直接导致俄军电子战装备成为庞然大物，在“特别军事                 第 36 旅参谋长克尔缅科夫相继承认，在据守亚速钢铁厂
+行动”第一阶段末俄军从基辅快速回撤时，部分被遗弃                 期间，依靠美国太空技术探索公司（ SpaceX） 旗下“星链”
+的电子战装备恰好说明其过大过重，不利于战场机动。                 （ Starlink） 卫星互联网终端，与乌军后方总部始终有通信
+强噪声还意味着强电磁辐射，这使得俄军电子战装备战                 交互，这也表明俄军电子战装备未能有效干扰“星链”卫
+场辐射信号明显，易被敌侦察发现并遭反辐射武器打击，                星通信。虽然克拉苏哈 － S4、鲍里索格列布斯克 － 2 提拉
+导致其战场生存率下降。此外，俄军电子战部队作战模                 达 － 2S 等设计时具备干扰卫星链路的功能，但显然难以
+式也受强噪声电磁压制理念影响，擅长对集群目标实施                 高效应对“星链”低轨道卫星群与大量卫星互联网终端组
+压制、干扰。冲突中乌军正是利用这一点，反其道而行                 成的通信链路网。这种情况直到 6 月，俄军投入新研发
+之，化整为零，采用分布式作战，使俄军电子战装备有力                的披肩 － k 电子战系统才有所好转，前期“星链”能够规
+难使。                                      避俄军电子干扰是因为其采用了“软件定义无线电”技术
+3． 2   精细化电磁频谱管理能力不足                     改变其终端的频段参数，而披肩 － k 正好能针对性压制
+       电磁频谱是电磁空间内所有涉频行动依赖的战略资            其通信中继设备，实施精准干扰。但受限于俄罗斯国内
+源，是链接陆海空天网跨域协同作战的纽带，是信息化                 工业产能，披肩 － k 数量有限，且作用距离 20 km，而“星
+    ［16］
+战争之魂 。电磁频谱管理在时间、空间、频率和能量                 链”终端数量巨大且分散配置。整个乌东战场上“星链”
+四个维度对电磁资源进行有效管理，使部队既能高效实                 通信依旧难以充分屏蔽。
+施电子战，又不影响己方电磁资源使用。俄罗斯和乌克                 3． 5    国产化电子元器件供应链脆弱
+兰都曾是前苏联国家，两国都兼用 GPS 和 GLONASS 卫                 苏联曾经建立起了从原材料、设备、设计、制造等一
+星导航系统，无线电通信波段也存在部分重叠，客观上                 整套完整而独立的电子工业体系，但随着苏联解体，这
+给俄军电磁频谱管理增加了难度。此外，俄罗斯为减轻                 套体系支离破碎，散乱分布在曾经的各个加盟共和国中，
+国际舆论压力，尽量避免干扰民用通信，而乌军又利用                 再加上俄罗斯后来采取“休克疗法”使得经济遭受重创，
+民用通信传递军事信息。虽然俄军有莫斯科 － 1 和拜利              大量专家、教授、工程师失业外流，俄罗斯电子工业一落
+纳综合指挥系统进行频谱管理，但俄罗斯大部分电子战                 千丈，导致俄军用电子元器件较大程度上依赖进口。克
+装备是基于强噪声理念设计的。以上三种原因均使得俄                 里米亚危机后，欧美加大对俄制裁，俄罗斯只能从其他
+军电磁频谱管理困难重重，电子战装备的作战效能难以                 国家或二手市场补充部分所需的军用电子元器件，使其
+                                   凌海风，等： 俄乌冲突中俄罗斯电子战装备及运用研究                                                    · 35·
+
+包括电子战装备在内的一些俄军装备产能及部分性能受
+                                                     参考文献：
+限。俄乌冲突后，欧美等西方国家对俄极限施压，俄罗斯
+进口军用电子元器件来源大大减少，使其电子战装备的                             ［1］ 汪立萍，论海玲，赵霜，等． 俄格战争中的电子对抗情资分析
+战损率增加，而可靠性和战场修复能力进一步降低。                                 ［J］． 航天电子对抗，2009，25（ 1） ： 62 － 64．
+                                                         Wang Liping，Lun Hailing，Zhao Shuang，et al． Electronic Infor-
+4     启          示                                       mation Analysis about Conflict between Ｒussian and Georgia［J］．
+                                                         Aerospace Electronic Warfare，2009，25 （ 1 ） ： 62 － 64． （ in Chi-
+       针对未来可能面临的作战任务及其特点，深入分析
+                                                         nese）
+俄罗斯电子战装备及其运用的问题和教训，对未来电子                             ［2］ 陈方舟，张乃千，王鹏． 从叙利亚战区电磁对抗看俄罗斯电子
+战装备发展建议如下：                                               战发展运用［J］． 航天电子对抗，2018，34（ 6） ： 60 － 64．
+       一是强噪声干扰结合精确压制。当前战略急需为拒                            Chen Fangzhou，Zhang Naiqian，Wang Peng． The Development
+止强敌介入，加快建设大功率电子战装备必不可少，以                                 and Application of Ｒussia’s Electronic Warfare： A Case Study of
+形成电磁频谱区域拒止能力，但同时也要学习俄军的务                                 Electromagnetic Countermeasures in Syria Operations［J］． Aero-
+
+实做法，在强噪声干扰难以充分发挥效果时，果断实施                                 space Electronic Warfare，2018，34（ 6） ： 60 － 64． （ in Chinese）
+                                                     ［3］ 陆震，黄用华． 美俄电子战对抗的现状与分析［J］． 北京邮电
+精准 压 制，在 时 空 域、极 化 域、能 量 域 上 对 准 干 扰 目
+    ［18］                                                 大学学报，2020，43（ 5） ： 1 － 8．
+标          ，以较小功率达到电子战效果，从而降低电磁暴露
+                                                         Lu Zhen，Huang Yonghua． Electronic Warfare Confrontation be-
+特征，提高战场生存率。                                              tween the United States and Ｒussia［J］． Journal of Beijing Universi-
+       二是精细电磁频谱管理。要高效利用电磁频谱这一                            ty of Posts and Telecommunications，2020，43（ 5） ： 1 － 8． （ in Chi-
+无形资源，真正做到“干扰敌人”和“保障自己”一体融                                nese）
+    ［19］
+合          ，占领电磁空间的制高点，从而提高己方部队的作                    ［4］ 许登荣，翁呈祥，杨慧君，等． 从近几次局部冲突看俄军电子
+战效能。                                                     战能力的发展［J］． 航天电子对抗，2022，38（ 2） ： 59 － 64．
+                                                         Xu Dengrong，Weng Chengxiang，Yang Huijun，et al． The Devel-
+       三是加强体系建设运用。要加强顶层设计，推动电
+                                                         opment of Ｒussian Army’s Electronic Warfare Capability in Ｒecent
+子战装备体系化、型谱化发展，设计具有探测、识别、导
+                                       ［4］
+                                                         Local Conflicts［J］． Aerospace Electronic Warfare，2022，38（ 2） ：
+航、干扰、攻击等功能的综合电子战装备                           ，加强电子
+                                                         59 － 64． （ in Chinese）
+战装备体系化运用作战训练，夯实成体系运用电子战装                             ［5］ 黄学军，曹广为，高希皓． 俄军近几场局部冲突中的电子战能
+备的能力。                                                    力发展［J］． 舰船电子对抗，2018，41（ 1） ： 45 － 47．
+       四是探索低轨道卫星群应对措施。“星链”卫星在此                           Huang Xuejun，Cao Guangwei，Gao Xihao． EW Capability Deve-
+次俄乌冲突中展现出的高速率互联网通信、软件定义无                                 lopment of Ｒussian Military in Present Several Local Wars［J］．
+
+线电等优良性能
+                 ［20］
+                         ，必然促使美西方国家在未来可能的                Shipboard Electronic Countermeasure，2018，41（ 1） ： 45 － 47． （ in
+                                                         Chinese）
+地区冲突中广泛运用“星链”，因此探索对低轨道卫星群
+                                                     ［6］ 张乃千，马建光． 从叙利亚战争看俄罗斯电子战装备发展与运
+“软杀伤”和“硬杀伤”措施刻不容缓。
+                                                         用［J］． 国防科技，2016，37（ 4） ： 21 － 25．
+       五是促进电子元器件供应链自立自强发展。世界正                            Zhang Naiqian，Ma Jianguang． Development and Application of
+经历百年未有之大变局，部分国家出于自身利益考量可                                 Ｒussian EW Weapons［J］． National Defense Science ＆ Technolo-
+                            ［21］
+能随时断供精密电子元器件                       ，正如当下俄罗斯面临的           gy，2016，37（ 4） ： 21 － 25． （ in Chinese）
+军用电子元器件短缺问题，因而只有国产化电子元器件                             ［7］ Павел Румянцев． Наземные комплексы радиоэлектронной
+
+做大、做强、做精，才能在关键时刻无惧“卡脖子”风险，                               борьбы российской армии ［J］． Новый оборонный заказ
+                                                         стратегии，2016（ 4） ： 41 － 43．
+提高武器装备可靠性，确保受损装备有充足零部件可供
+                                                     ［8］ 刘都群，郭冠宇． 俄罗斯电子战领域发展现状与趋势分析［J］．
+修复。
+                                                         飞航导弹，2019（ 10） ： 16 － 19．
+5     结      束       语                                   Liu Duqun，Guo Guanyu． Development and Trend of Ｒussian Elec-
+                                                         tronic Warfare［J］． Aerodynamic Missile Journal，2019（ 10） ： 16 －
+       俄罗斯电子战装备在近几次局部冲突中经受实战考                            19． （ in Chinese）
+验，已成为俄军制胜无形空间的“电磁利剑”和掌握战场                            ［9］ 吴敏文． 俄军电子战利器： 摩尔曼斯克 － BN 短波通信干扰系
+主动的重要“不对称”手段，但在此次俄乌冲突中也暴露                                统［J］． 军事文摘，2021（ 13） ： 45 － 50．
+出其电子战理念不新、电磁频谱管理不精、零件自主供                                 Wu Minwen． Ｒussian EW Weapon： Murmansk-BN Short Wave
+                                                         Communication Countermeasures System［J］． Military Digest，2021
+应不强等问题。在学习借鉴俄罗斯电子战装备建设发展
+                                                         （ 13） ： 45 － 50． （ in Chinese）
+经验的基础上，要结合实际与军事斗争准备需求，创造
+                                                     ［10］顾国华，易芳． 从克拉苏哈 － 4 摧毁叙无人机看俄军电子战发
+性地吸收其长处，克服其短板，加强电子战理念创新和电
+                                                          展［J］． 军事文摘，2020（ 7） ： 42 － 46．
+子战装备顶层设计，努力建设具有自己特色的电子战装备                                 Gu Guohua，Yi Fang． Viewing the Development of Ｒussian Elec-
+体系，并在实战化演训活动中不断锤炼与改进，形成能在                                 tronic Warfare from the Destruction of Syrian UAV by Krasukha-4
+未来信息化战争中取得制电磁频谱权的作战能力。                                   ［J］． Military Digest，2020（ 7） ： 42 － 46． （ in Chinese）
+ · 36·                                              航空兵器 2023 年第 30 卷第 6 期
+
+［11］ 高松，陈健，段哲，等． 俄罗斯地面电子战装备现状及发展趋                                          rations for the Electromagnetic Spectrum Warfare［J］． Aerospace
+     势分析［J］． 飞航导弹，2021（ 10） ： 87 － 91．                                     Electronic Warfare，2017，33（ 5） ： 14 － 17． （ in Chinese）
+     Gao Song，Chen Jian，Duan Zhe，et al． Analysis of Current Situa-      ［17］ 王培美． 当代俄罗斯电子战产品主要研制单位及装备发展综
+     tion and Development Trend of Ｒussian Ground Electronic Warfare       述［J］． 国防科技，2020，41（ 6） ： 68 － 76．
+     Equipment［J］． Aerodynamic Missile Journal，2021 （ 10 ） ： 87 －          Wang Peimei． A Survey of the Main Ｒesearch and Development U-
+     91． （ in Chinese）                                                     nits for Electronic Warfare Products and Equipment Development
+［12］ Mcdermott Ｒ N． Ｒussia ’s Electronic Warfare Capabilities to           in Contemporary Ｒussia［J］． National Defense Technology，2020，
+      2025： Challenging NATO in the Electromagnetic Spectrum［Ｒ］．           41（ 6） ： 68 － 76． （ in Chinese）
+
+      Estonia： International Center for Defense Security，2017．          ［18］ 刘玲． 未来电子战展望［J］． 电子信息对抗技术，2021，36
+                                                                           （ 6） ： 30 － 33．
+［13］ 马浚洋． 俄军电子战武器： 从“暴力干扰”到“循循善诱”［J］．
+                                                                           Liu Ling． Look into the Future of Electronic Warfare［J］． Elec-
+     解放军报，2019 － 03 － 15．
+                                                                           tronic Information Warfare Technology，2021，36 （ 6 ） ： 30 － 33．
+     Ma Junyang． Ｒussian EW Weapon： From“Violent Interference”
+                                                                           （ in Chinese）
+     to“Persuasion”［J］． PLA Daily，2019 － 03 － 15． （ in Chinese）
+                                                                        ［19］ 姜福涛，赵禄达． 美军电磁频谱战发展及现状［J］． 航天电子
+［14］ Алексей Леонков． Запутают и собьют с курса： на что
+                                                                           对抗，2021，37（ 4） ： 60 － 64．
+      способны российские       комплексы     РЭБ ［ J ］．      Арсенал
+                                                                           Jiang Futao，Zhao Luda． Development and Current Situation of US
+      Отечества，2019（ 11） ： 35 － 37．
+                                                                           Military Electromagnetic Spectrum Warfare［J］． Aerospace Elec-
+［15］ 海外网． 俄国防部： 俄军一天消灭乌军 570 多人，摧毁 2 门美
+                                                                           tronic Warfare，2021，37（ 4） ： 60 － 64． （ in Chinese）
+     制榴弹炮［EB / OL］． （ 2022 － 06 － 07） ［2022 － 07 － 14］． https： ∥
+                                                                        ［20］ 远望智库． “星链”在俄乌冲突中的应用及启示［J］． 国防科
+     www． 163． com / dy / article / H99OＲJ3Q0514Ｒ9L4． html．
+                                                                           技工业，2022（ 6） ： 42 － 43．
+     Overseas Network． Ｒussian Defense Ministry： the Ｒussian Army          TECHXCOPE． The Application and Enlightenment of “Starlink”
+     Destroyed more than 570 Ukrainian Troops and 2 American Made          in Ｒussia-Ukraine Conflict［J］． Defence Science ＆ Technology In-
+     Howitzers in One Day［EB / OL］． （ 2022 － 06 － 07） ［2022 － 07 －         dustry，2022（ 6） ： 42 － 43． （ in Chinese）
+     14］． https： ∥ www． 163． com / dy / article / H99OＲJ3Q0514Ｒ9L4．     ［21］ 田素梅． 美国军用电子元器件供应链安全问题及其应对措施
+     html． （ in Chinese）                                                   ［J］． 中国集成电路，2021，30（ 12） ： 12 － 15．
+［16］ 张余，柳永祥，张涛，等． 电磁频谱战作战样式初探［J］． 航                                        Tian Sumei． Security Issues and Countermeasures in the Supply
+     天电子对抗，2017，33（ 5） ： 14 － 17．                                          Chain of US Military Electronic Components［J］． China Integrated
+     Zhang Yu，Liu Yongxiang，Zhang Tao，et al． The Patterns of Ope-          Circuit，2021，30（ 12） ： 12 － 15． （ in Chinese）
+
+
+
+
+                Ｒesearch on Ｒussian Electronic Warfare Equipment and
+                        Application in Ｒussia-Ukraine Conflict
+                                        Ling Haifeng1 ，Li Ｒui1* ，Bai Linyuan1 ，He Weixiong2
+                         （ 1． Field Engineering College，Army Engineering University，Nanjing 210007，China；
+                                    2． Academy of People’s Armed Police，Beijing 100012，China）
+
+          Abstract： After implementing the“New Look”military reform，Ｒussia focuses on constructing and developing e-
+     lectronic warfare equipment，which has become an important “asymmetric”weapon for acquiring information domi-
+     nance to gain battlefield initiative． In order to study the Ｒussian electronic warfare equipment and its operational appli-
+     cation in the Ｒussia-Ukraine conflict，the paper summarizes the compilation of Ｒussian electronic warfare force and the
+     technical characteristics of its equipment engaged in the war，and analyzes the application and effect of the electronic
+     warfare equipment since the conflict． The deficiencies of Ｒussian electronic warfare equipment are analyzed from the
+     aspects of electronic warfare concept，electromagnetic spectrum management，systematic application and domestic sup-
+     ply chain and so on，which provides reference to design and develop new electronic warfare equipment and innovate the
+     application of warfare training．
+          Key words： Ｒussia-Ukraine conflict； electronic warfare equipment； electronic warfare force； strong noise inter-
+     ference； systematic application； electromagnetic spectrum management
+

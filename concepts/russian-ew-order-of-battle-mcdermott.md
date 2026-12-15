@@ -3,9 +3,9 @@ title: 俄军电子战的编制实况：三个梯次与一份职务清单（据 
 type: concept
 concept_type: electronic-warfare
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [concept, electronic-warfare, russia, organisation, orbat, personnel]
-sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018]
+sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018, ling-haifeng-russia-ukraine-ew-2023, luzin-fpri-ew-russias-approach-2022, mcdermott-icds-2017]
 ---
 
 # 俄军电子战的编制实况
@@ -322,10 +322,41 @@ sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018]
 - **本页对账结论中，凡本库修正自身此前印象者已在正文写明**；
 - **本页未改 `SCHEMA`**。
 
+**ICDS 2017 前作补记（2026-12-15，[[sources/mcdermott-icds-2017|来源53]]）**：**2016-08 举行「Электрон-2016」**
+（**1979 年以来首次**，各军兵种电子战部队参加）；**2015-10 国防部长绍伊古设立电子战兵种军事科学委员会**，
+随后组建**两家科研生产公司**推动电子战装备现代化；**2009 年 КРЭТ 由松散的国内电子战企业垂直整合而成**
+（与 Колесов、Luzin 的 КРЭТ 叙述并读）；**2010 年在沃罗涅日组建 НТЦ РЭБ（电子战科技中心）**；
+**2018 年起引入首批模拟器、全军换装「Магний-РЭБ」训练综合体、计划引入 ИТОК 综合训练系统**；
+**2014-12 起军区电子战部队承担战斗值班**；**2009-12 俄白签双边国防协定合作电子战、拟建区域集团统一电子战系统**。
+**2017 年报告说五旅、每旅 4 营＋1 连，与 2022 书一致 ✓**；未给旅的兵力（2022 书「约 500 人」为推测）。
+
+**兵员总数（2026-12-15 补）**：[[sources/luzin-fpri-ew-russias-approach-2022|Luzin（FPRI 2022-02，来源52）]]
+记**俄电子战部队估计 9,000—12,000 名军官、军士与士兵**（引红星报 2019-04-15 与 IISS Military Balance 2021）——
+**本库此前无总数**；**该区间与凌海风等 2023「旅 1,500 人」在量级上不矛盾，本库不做算术推论**。
+
+## 八、2022 年再谈：与凌海风等（2023）表 1 的并列（2026-12-15 补）
+
+**来源**：[[sources/ling-haifeng-russia-ukraine-ew-2023|凌海风等 2023（来源51）]]表 1（→ 详见
+[[concepts/russia-ukraine-ew-order-of-battle-2022-ling]]）。
+**该表按"四军区＋四舰队＋四空防集团军"列出 2022 年俄军电子战部队，与本页清单的四处差异并列于此，
+本库不裁断哪份为真：**
+
+| 项 | 本页（McDermott 2022） | 凌海风等 2023 表 1 |
+|---|---|---|
+| 军区级陆军 | 5 旅（西部 2，其中一个属总参预备）；旅约 **500 人**（自承推测） | 4：**第 16 旅（西部）／第 17（东部）／第 18（中部）／第 1270 中心（南部）**；旅 **1,500 人** |
+| 海军中心 | 4：第 186／841／471／474 | **5：多一个"第 475 黑海舰队"** |
+| 空天军营 | 4 个（无番号，位置：佩索奇内／恩格斯／阿尔乔姆／新米哈伊洛夫斯基） | **有番号：第 540（第 4 空防军）／第 326（第 6）／第 541（第 11）／第 2226（第 14）** |
+| 第 2226 营 | —（本库 2018 文集页记其属"空军与防空第 14 集团军"） | **第 14 空防军 ✓ 与文集一致** |
+| в/ч 54298 | 本库 2018 文集记为南部军区某营——**与第 2226 不是同一单位**（本库 2026-12-15 曾误并、已改） | 未提 |
+
+**本库处理**：**两份清单并列，不改写本页"五旅"表**；**"第 16／17／18 旅 vs 第 15／第 19 旅"
+的番号冲突**与**"1,500 人 vs 约 500 人"**两处是硬冲突，均照录并标〔待核〕。
+
 ## 相关页面
 
 - 来源：[[sources/russia-high-tech-battlespace]] ·
-  [[sources/rew-rf-2018]] · [[sources/kolesov-nasenkov-rew]]
+  [[sources/rew-rf-2018]] · [[sources/kolesov-nasenkov-rew]] ·
+  [[sources/luzin-fpri-ew-russias-approach-2022]]
 - 同来源：[[concepts/russian-ew-definition-debate-mcdermott]]
 - 编制（既有）：[[concepts/russian-ew-troops-organisation-2018]] ·
   [[concepts/russian-ew-units-and-services-2018]] ·

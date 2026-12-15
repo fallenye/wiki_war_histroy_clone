@@ -3,9 +3,9 @@ title: 俄军电子战装备与两次实战验证：顿巴斯的三层距离与�
 type: concept
 concept_type: electronic-warfare
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [concept, electronic-warfare, russia, equipment, donbas, syria, combat-testing]
-sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, paliy-rew]
+sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, paliy-rew, luzin-fpri-ew-russias-approach-2022, xu-dengrong-russian-ew-local-conflicts-2022]
 ---
 
 # 俄军电子战装备与两次实战验证
@@ -313,10 +313,20 @@ sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, paliy-rew]
 - **参数表未与任何实测资料核对**，**本库不据此作能力排序**；
 - **本页未改 `SCHEMA`**。
 
+**2018-01 无人机群另一组数字（2026-12-15 补）**：[[sources/xu-dengrong-russian-ew-local-conflicts-2022|许登荣等 2022（来源55）]]
+记**2018—2019 两年俄军在叙利亚空军基地遭无人机与火箭弹袭击共 135 次**；**2018-01 13 架无人机分 2 组攻击 2 处基地，
+「铠甲-S」击落 7 架、夺取操控权 6 架、俘获 3 架**——**与本页「6/13 纯由电子战击落」并列，不裁断**。
+
+**季拉达-2（Тирада-2）补记（2026-12-15）**：[[sources/luzin-fpri-ew-russias-approach-2022|Luzin（FPRI 2022-02，来源52）]]
+记**季拉达-2С（及改型 2.3）在 2019 或 2020 年首次交付中部军区**，**是俄对标美 Counter Communication System
+（2004 年首装）的尝试**；**2018 年时仍有重大技术问题（2.3 设计文件测试后须改、进口高压电源模块替代失败并被取消）**。
+**与本库「2019 年首现顿巴斯」两说并列，不裁断。**
+
 ## 相关页面
 
 - 来源：[[sources/russia-high-tech-battlespace]] ·
-  [[sources/kolesov-nasenkov-rew]] · [[sources/paliy-rew]] · [[sources/rew-rf-2018]]
+  [[sources/kolesov-nasenkov-rew]] · [[sources/paliy-rew]] · [[sources/rew-rf-2018]] ·
+  [[sources/luzin-fpri-ew-russias-approach-2022]]
 - 同来源：[[concepts/russian-ew-definition-debate-mcdermott]] ·
   [[concepts/russian-ew-order-of-battle-mcdermott]]
 - 技术原理（既有）：[[concepts/jamming-burn-through-and-suppression-zone-paliy]] ·

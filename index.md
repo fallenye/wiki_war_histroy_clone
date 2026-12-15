@@ -2,7 +2,7 @@
 title: 战史知识库首页
 type: index
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-12-15
 tags: [index]
 sources: []
 ---
@@ -579,3 +579,9 @@ WWII 电子战线装备/单位：[[entities/equipment/window-chaff|Window/Chaff]
   （[[events/halabja-chemical-attack-1988-03-16|哈拉布贾]]、[[events/iran-iraq-war-1987-kurdistan-and-anfal|安法尔]]）
   只记伊方材料，定性判断待库尔德/联合国一手材料入藏后再作。
 - 资料层：raw/papers 保存原始 PDF 与提取文本；更新记录见 `log.md`。
+- **来源 51**：凌海风、李瑞、柏林元、贺伟雄《俄乌冲突中俄罗斯电子战装备及运用研究》，《航空兵器》2023，30（6）：32—36（→ `sources/ling-haifeng-russia-ukraine-ew-2023.md`，**中文军队院校综述、二手**；**本库第一篇以 2022 年俄乌冲突为对象的来源**）。新建：[[concepts/russia-ukraine-ew-order-of-battle-2022-ling|2022 年俄军电子战力量编成（表 1）]]、[[concepts/russia-ukraine-ew-lessons-2022-ling|运用·五条问题·五条启示]]、[[entities/equipment/plashch-k-pole-21-satcom-jammers|披肩-K 与波列-21]]；**未单开俄乌战争层**（见概念页说明）。
+- **来源 52**：Pavel Luzin《Electronic Warfare: Russia's Approach》，FPRI Eurasia Program，2022-02（→ `sources/luzin-fpri-ew-russias-approach-2022.md`，**美方智库、俄语背景学者；采购金额／兵员／产能**）。新建：[[concepts/russian-ew-industrial-base-and-procurement-luzin|工业基础与采购（表 1—3）]]、[[concepts/russian-ew-2030-issues-luzin|2030 年前问题与走向（9,000—12,000 人）]]；并补 [[concepts/russian-ew-service-status-debate-mcdermott|兵种地位之争]]、[[concepts/russian-ew-order-of-battle-mcdermott|编制]]、[[concepts/russian-ew-systems-and-combat-testing-mcdermott|装备]] 三页。
+- **来源 53**：Roger N. McDermott《Russia's Electronic Warfare Capabilities to 2025: Challenging NATO in the Electromagnetic Spectrum》，ICDS（塔林），2017-09（→ `sources/mcdermott-icds-2017.md`，**2022 年詹姆斯敦书的 2017 年前作**）。新建：[[concepts/russian-ew-myths-and-nato-response-icds-2017|「神话驳斥」与对 NATO 的建议（唐纳德·库克号）]]、[[concepts/russian-ew-donbas-ilovaysk-debaltseve-icds-2017|顿巴斯：伊洛瓦伊斯克与杰巴利采沃]]；补 [[concepts/russian-ew-order-of-battle-mcdermott|编制]] 页（Электрон-2016 等）。
+- **来源 54**：王证《俄格冲突后俄军电子战力量改革建设研究》（国防科技大学国际关系学院军事硕士论文，2019-03；→ `sources/wang-zheng-post-georgia-ew-2019.md`，**中文军队院校、2008—2018 改革回顾**）。新建：[[concepts/russian-ew-leadership-and-branch-status-wang|总参电子对抗局升格电子对抗兵主任局]]、[[concepts/russian-ew-brigades-and-centres-wang|17 团→9 旅／中心（含前身团番号）]]、[[concepts/russian-ew-reform-measures-and-problems-wang|改革举措与问题]]；补 [[concepts/russian-ew-service-status-debate-mcdermott|兵种地位]] 与 [[wars/russia-georgia-war-2008/index|2008 战争层]]。
+- **来源 55**：许登荣、翁呈祥、杨慧君、邓静《从近几次局部冲突看俄军电子战能力的发展》（《航天电子对抗》2022，38(2)：59—64；→ `sources/xu-dengrong-russian-ew-local-conflicts-2022.md`，**中文院校综述、以成绩为主**）。新建：[[concepts/russian-ew-local-conflicts-survey-xu-2022|四次冲突纵向综述＋体制装备清单]]；补 [[concepts/russian-ew-systems-and-combat-testing-mcdermott|2018-01 无人机群另一组数字]]。
+- **来源 56**：李晶、乔玉君、徐继伟、杨维民《俄美军电子战能力现状对比分析及启示》（《军事科学文摘》2025-11 转载《舰船电子对抗》2025(1)；→ `sources/li-jing-rus-us-ew-compare-2025.md`，**解放军 75737 部队，俄—美并列对比**）。新建：[[concepts/rus-us-ew-capability-comparison-2025|俄美军电子战对比（69.05 vs 43.24 营当量）]]；补 [[concepts/russian-ew-local-conflicts-survey-xu-2022|中文线俄体制清单再证]]。

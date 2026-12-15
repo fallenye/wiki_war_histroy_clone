@@ -3,9 +3,9 @@ title: 电子战该不该成为独立兵种：一场持续十年的内部游说�
 type: concept
 concept_type: electronic-warfare
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [concept, electronic-warfare, russia, doctrine, service-status, general-staff]
-sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018]
+sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018, luzin-fpri-ew-russias-approach-2022, wang-zheng-post-georgia-ew-2019]
 ---
 
 # 电子战该不该成为独立兵种
@@ -358,10 +358,36 @@ sources: [russia-high-tech-battlespace, kolesov-nasenkov-rew, rew-rf-2018]
   已在正文第一节明确写出，不掩盖原判断**；
 - **本页未改 `SCHEMA`**。
 
+## 八、第三方再证：Luzin（FPRI 2022-02）——「2009 年 1 月合并为战斗保障兵种」（2026-12-15 补）
+
+**来源**：[[sources/luzin-fpri-ew-russias-approach-2022|Luzin，FPRI 2022-02（来源52）]] p.6、p.16：
+> 「**2009 年 1 月，俄武装力量各独立电子战部队合并为电子战兵种——作为又一类「战斗保障」
+> （боевое обеспечение）**」（p.6）；
+> 「**俄政治与军事领导层当前主要讨论点之一：把电子战部队从「战斗支援」转变为**独立兵种**（род войск）
+> 的**可能性**」（引拉丝托奇金《军事思想》2020-12，p.16）。
+
+**本库判断**：**这是 McDermott 2022 之外的第二份美方文献，明确写「2009 年的兵种＝战斗保障」、
+且「升为独立兵种」到 2022 年还在讨论**——**与本页第一节对 Колесов「2009 独立兵种」的更正方向一致**；
+**「独立兵种」是两种说法的同义反复，不是新增事实**。**详见
+[[concepts/russian-ew-2030-issues-luzin]] 第二节（另记兵员 9,000—12,000 人）。**
+
+## 九、中文来源王证 2019：「2009 年升格为电子对抗兵主任局 → 正式成为一个兵种」（2026-12-15 补）
+
+**来源**：[[sources/wang-zheng-post-georgia-ew-2019|王证《俄格冲突后俄军电子战力量改革建设研究》
+（国防科技大学硕士论文，2019-03，来源54）]]§ 3.2.1：
+> **2009 年总参电子对抗局升格为「电子对抗兵主任局」**——
+> 「**俄军电子战力量从此正式成为一个兵种，取得了与通信兵、工程兵、三防兵等兵种同等的地位**」。
+
+**本库判断**：**王证 2019 与 Колесов 2015 同向（2009 年即已是兵种）、与 McDermott 2022／Luzin 2022 相左
+（只是战斗支援）**——**但它提供的是编制证据（主任局局长通常中将、与通信兵主任局同级），
+支持的是「建制兵种」这一层**；**「作战兵种（род войск）的游说」王证 2019 未提**。
+**四方并列，不裁断**。详见 [[concepts/russian-ew-leadership-and-branch-status-wang]] 第五节的四方对照表。
+
 ## 相关页面
 
 - 来源：[[sources/russia-high-tech-battlespace]] ·
-  [[sources/kolesov-nasenkov-rew]] · [[sources/rew-rf-2018]]
+  [[sources/kolesov-nasenkov-rew]] · [[sources/rew-rf-2018]] ·
+  [[sources/luzin-fpri-ew-russias-approach-2022]]
 - 同来源（第 6 章四页）：[[concepts/russian-ew-definition-debate-mcdermott]] ·
   [[concepts/russian-ew-order-of-battle-mcdermott]] ·
   [[concepts/russian-ew-systems-and-combat-testing-mcdermott]]

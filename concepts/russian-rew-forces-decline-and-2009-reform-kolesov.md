@@ -3,9 +3,9 @@ title: 俄电子战部队的衰落与 2009 年重建（Колесов 第 2 章�
 type: concept
 concept_type: electronic-warfare
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [concept, electronic-warfare, russia, units, organisation, reform]
-sources: [kolesov-nasenkov-rew]
+sources: [kolesov-nasenkov-rew, ling-haifeng-russia-ukraine-ew-2023]
 ---
 
 # 衰落与 2009 年重建
@@ -424,9 +424,20 @@ sources: [kolesov-nasenkov-rew]
     收尾句：**"克服落后于世界领先者——美国武装力量"**。
 15. **未读**：第 2 章美国段起、法国段、中国段。
 
+## 附：凌海风等 2023 对 2008 年转折的一句并列（2026-12-15 补）
+
+> 「**2008 年 8 月，俄格战争之初，由于电子战作战力量使用不合理及与其他部队配合不当，
+> 使得俄军遭受一定损失。同年 10 月，俄军进行"新面貌"军事改革，重点建设电子战力量**」
+> ——[[sources/ling-haifeng-russia-ukraine-ew-2023|凌海风等 2023（来源51）]]引言。
+
+**本库判断**：**这句与本页/Колесов 的"格鲁吉亚打醒→2009 年重建"方向一致**，
+**但该书把改革时间写作"同年 10 月"（2008 年 10 月）**，本库页面里写的是"2009 年 4 月第 15 旅组建"——
+**改革启动（2008-10）与首批部队组建（2009-04）是两个时点，不矛盾**；
+**"使用不合理及与其他部队配合不当"这一措辞是中方转述，比 Колесов 的"极不令人满意"更含蓄**。
+
 ## 相关页面
 
-- 来源：[[sources/kolesov-nasenkov-rew]]
+- 来源：[[sources/kolesov-nasenkov-rew]] · [[sources/ling-haifeng-russia-ukraine-ew-2023]]
 - 前页：[[concepts/soviet-rew-forces-organisation-kolesov]]（1942—1970 年代）
 - 概念层：[[concepts/reb-definition-and-taxonomy-kolesov]] ·
   [[concepts/rew-reconnaissance-and-communications-ecm]] ·

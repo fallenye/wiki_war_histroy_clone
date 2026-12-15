@@ -2,9 +2,9 @@
 title: 俄格战争 2008（八月战争 / 五日战争）
 type: war-index
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [war, russia, georgia, south-ossetia, abkhazia, 2008]
-sources: [tanki-avgusta-cast-2009]
+sources: [tanki-avgusta-cast-2009, kolesov-nasenkov-rew, ling-haifeng-russia-ukraine-ew-2023, wang-zheng-post-georgia-ew-2019]
 ---
 
 # 俄格战争 2008（八月战争）
@@ -91,4 +91,13 @@ sources: [tanki-avgusta-cast-2009]
 
 - 来源：[[sources/tanki-avgusta-cast-2009]]
 - 电子战：[[concepts/georgia-2008-russian-ew-kolesov]]
+- 电子战（2023 中文转述）：**凌海风等 2023 记"2008 年 8 月俄格战争之初，俄军电子战作战力量使用不合理及
+  与其他部队配合不当，遭受一定损失；同年 10 月俄军进行'新面貌'军事改革，重点建设电子战力量"**
+  （→ [[sources/ling-haifeng-russia-ukraine-ew-2023]]，来源51）——**与 Колесов 的"极不令人满意"方向一致**
+- 电子战（2008 年俄格编成与问题清单）：**王证 2019（来源54）**——**战前派出第 97 独立电子对抗旅、
+  第 58 集团军第 71 独立电子对抗团、第 20 摩步师第 539 电子对抗营**；**阿布哈兹方向第 131 摩步旅第 127 连／
+  第 34 摩步旅一个连**；**南奥塞梯方向第 19 摩步师第 1077 电子对抗营＋第 71 团**；装备安-12ПП、米-8СМВ-ПГ、
+  米-8ППА、СПН-2、СПН-4、Р-934Б、Р-330Ж、РП-377А；**五条问题**；
+  **第 58 集团军司令赫鲁廖夫中将因卫星电话被格军定位遭炮击受伤** → 详见
+  [[concepts/russian-ew-reform-measures-and-problems-wang]]
 - 俄军事改革：[[concepts/russian-rew-forces-decline-and-2009-reform-kolesov]]
