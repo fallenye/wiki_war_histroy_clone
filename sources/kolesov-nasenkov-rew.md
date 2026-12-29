@@ -136,7 +136,7 @@ tags: [source, electronic-warfare, russia, rew, kret, cast]
 `russian-rew-forces-decline-and-2009-reform-kolesov`、
 `us-ew-three-stages-and-trichotomy-kolesov`、`us-eighth-air-force-ew-effectiveness-kolesov`、
 `us-ew-cold-war-rebuild-kolesov`、`french-ew-reconnaissance-focus-kolesov`、
-`chinese-ew-doctrine-and-industry-kolesov`、`soviet-airborne-ew-origins-kolesov`、
+`chinese-ew-doctrine-and-industry-kolesov`、`chinese-ew-from-russian-perspective-kolesov-2015`、`soviet-airborne-ew-origins-kolesov`、
 `soviet-self-protection-jammers-kolesov`、`soviet-dedicated-jammer-aircraft-kolesov`、
 `russian-airborne-ew-systems-in-service-kolesov`、`soviet-ground-based-ew-lineage-kolesov`、
 `russian-ground-ew-modern-kolesov`、`russian-communications-and-fuze-jamming-kolesov`、

@@ -253,6 +253,15 @@ sources: [kolesov-nasenkov-rew]
 > 而是让军工研究所与已经世界领先的民用电子公司协作。**
 > 本库据此指出：**Gansler 提出的"军民一体"，在中国是以另一种方式成立的。**
 
+## 四·补  重读：研究所名录与结语四句（2026-12-29 补）
+
+- **原页读到「第 10 研究所……其产品范围包括……」处被页界截断**；**重读补齐到节末**，
+  另建一页专收「俄方判断」：**[[concepts/chinese-ew-from-russian-perspective-kolesov-2015]]**
+  （**包括 НИИ-56（无锡，人工智能/分布式数据处理/军用专用软件）、НИИ-57（成都，军用电子文献）、
+  НИИ-54（北京）**，**「60% 人员年龄在 35 岁以下」**，**以及结语四句：「不能基于公开信息评估中国技术成就」
+  「中国缺冷战底蕴、强在民用电子与 IT 人才」**）。
+- **本页不重复那四句**——**本页是「他写了什么」，那一页是「他怎么判断」**。
+
 ## 五、本库的处理
 
 1. **概念换词**：**1990 年代初"现代技术条件下的局部军事冲突"→
@@ -312,6 +321,7 @@ sources: [kolesov-nasenkov-rew]
   [[concepts/french-ew-reconnaissance-focus-kolesov]] ·
   [[concepts/soviet-rew-forces-organisation-kolesov]] ·
   [[concepts/russian-rew-forces-decline-and-2009-reform-kolesov]]
+- 俄方判断（重读页）：[[concepts/chinese-ew-from-russian-perspective-kolesov-2015]]
 - 概念层：[[concepts/reb-definition-and-taxonomy-kolesov]] ·
   [[spectrum-warfare-ems]]（赛博战与 EW 的边界）·
   [[ew-against-communications]] · [[topics/electronic-warfare-technical-foundations]]
