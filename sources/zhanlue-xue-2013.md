@@ -101,3 +101,13 @@ language: zh-CN
   「空天一体、攻防兼备」**／第二炮兵·战区；战略空间；「联合、远战、多能」）
 
 **全书结案（3 批）**：1 来源页 ＋ 5 概念页；**未建 person／机构／战事页**（按用户「不重复摄入战史」口径）。
+
+## 六、补批表（2026-12-30，我军理论详摄）
+
+用户 2026-12-30 纠正「不重复摄入指外军战例，我军自己的理论也要详细摄入」。来源 72 原批 3 页为跨章提纲（每页多章合并），
+本补批把第二章与第七—九章的细目建页：
+
+| 补批 | 范围 | 新建页 | 状态 |
+|---|---|---|---|
+| **补1** | 第二章第二节（积极防御沿革）＋第三节（大国战略）＋第七章第三节（威慑指导）＋第九章（核·网络） | [[concepts/zhanlue-xue-2013-ch2-positive-defense-history]] · [[concepts/zhanlue-xue-2013-ch2-top-powers-military-strategies]] · [[concepts/zhanlue-xue-2013-ch9-nuclear-and-nonwar-ops]] · [[concepts/zhanlue-xue-2013-ch7-9-deterrence-and-cyber]] | ✅ |
+| **补2** | 第八章（非战争军事行动三节）＋第九章第二节（空间） | **已收口**：[[concepts/zhanlue-xue-2013-ch8-nonwar-military-ops]] · [[concepts/zhanlue-xue-2013-ch9-space-strategy-detail]] | ✅ |

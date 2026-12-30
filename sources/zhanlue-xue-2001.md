@@ -88,3 +88,17 @@ language: zh-CN
   [[concepts/zhanlue-xue-shangbian-definition-and-factors]]（上编：战略学定义／决定战略六要素／新军事革命）
 
 **全书结案（3 批）**：1 来源页 ＋ 5 概念页；**未建 person／机构／战事页**（按用户「不重复摄入战史」口径）。
+
+## 六、补批表（2026-12-30，按用户纠正「我军自己理论也要详细摄入」）
+
+用户 2026-12-30 纠正：「**不重复摄入是指对外军战例的不重复摄入，不包括我军的，以及我军的自己理论也要详细摄入**」。
+据此对来源 71（及来源 72）补出中编／上编主体页：
+
+| 补批 | 范围（raw） | 新建页 | 状态 |
+|---|---|---|---|
+| **补1** | 第一章—第三章（250—3900） | [[concepts/zhanlue-xue-2001-ch1-definitions-and-structure]] · [[concepts/zhanlue-xue-2001-ch2-factors-and-ch3-evolution]] | ✅ |
+| **补2** | 第六—十三章＋第十四—十九章（3900—10610） | [[concepts/zhanlue-xue-2001-ch6-13-war-control-and-principles]] · [[concepts/zhanlue-xue-2001-ch14-19-maneuver-airwar-infoo]] · [[concepts/zhanlue-xue-2001-ch14-19-maneuver-info-detail]] | ✅ |
+| **补3** | 第二十—二十四章细目（下编） | **已收口**：[[concepts/zhanlue-xue-2001-ch20-24-xia-bian-detail]] | ✅ |
+
+**说明**：原批 1—3 只做了下编（第二十—二十四章）；**中编 6—19 与上编 4—5 此前完全未建页**，
+本表补齐（第四章「战略思维规律」、第五章「战略学研究方法」并入补 1 页处理）。
