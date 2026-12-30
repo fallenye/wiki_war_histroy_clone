@@ -379,6 +379,8 @@ sources: [paliy-rew]
 - 技术层：[[topics/electronic-warfare-technical-foundations]] ·
   [[concepts/soviet-jamming-classification-paliy]] ·
   [[concepts/tracking-loop-jamming-paliy]]
+- 舰载机保障（来源 69·2008）：[[concepts/carrier-aircraft-us-practice-and-key-techniques]]（EA-6B 的 28 天检查→综合维修方案／RCM）·
+  [[concepts/carrier-aircraft-ils-and-us-four-stages]]
 - 苏方对照：[[concepts/soviet-dedicated-jammer-aircraft-kolesov]] ·
   [[concepts/us-eighth-air-force-ew-effectiveness-kolesov]] ·
   [[concepts/uav-and-ew-two-directions-kolesov]]

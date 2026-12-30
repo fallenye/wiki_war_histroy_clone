@@ -3,9 +3,9 @@ title: 张履谦的晚年（1990s—2011）：科普、带研究生、空军院�
 type: concept
 concept_type: other
 tags: [concept, china, biography, education, air-force, 1990-2011]
-sources: [zhang-lvqian-biography-2011]
+sources: [zhang-lvqian-biography-2011, qiangguo-kongjun-zhilu-2014]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 张履谦的晚年（1990s—2011）
@@ -209,6 +209,14 @@ updated: 2026-12-29
    罗升和、钟山、邓昌友、张毅——照录并标存疑；**不据以建 person 页**。
 5. **「文革」段与 1975 年心脏病的年份**——**照录**（**与第 6 章「1973 年湖南选点病发」是两个说法，
    两说并列：1973 vs 1975，不裁断**——**本书未统一**）。
+
+## 八、跨线补注（来源 68《强国空军之路》）
+
+〔来源68·本书观点〕**2000 年后中国空军正式确立「空天一体，攻防兼备」战略**（本书第五章：**「2004 年，根据中央军委新时期战略方针，空军确立了『空天一体，攻防兼备』战略」**；另处作「进入 21 世纪」）——**与本页所记张履谦 2000 年 3 月受聘空军首届「科技发展和人才建设顾问」、并在空军院士顾问全会上作「发展我国空天一体防御建议」发言（本页第三节）在时间上同段**。
+
+⇒ **本库只作两条并列，不作「张的建议→即成为空军战略」的因果推断**（本书未提张履谦其名）。
+⇒ 本书第六章对此的知识史判断：**「上个世纪 90 年代中期，中国空军在决定空军建设方向与发展途径的『攻防兼备』发展战略的重大课题研究中，遇到的最大问题是如何认识空军。」** 于是有「空军观」的重新确立。
+⇒ 详见 [[concepts/strong-air-force-road-zhilu-jiansi-and-factors]] · [[concepts/qiangguo-air-force-road-cn-air-force-views]] · [[concepts/strong-air-force-road-us-soviet-comparative-lessons]]。
 
 ## 相关页面
 

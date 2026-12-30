@@ -3,9 +3,9 @@ title: "空权决定性之争（1991）：五问五答"
 type: concept
 concept_type: strategy
 tags: [concept, air-power, doctrine, gulf-war, debate]
-sources: [hallion-storm-over-iraq]
+sources: [hallion-storm-over-iraq, guowai-jianzai-ji-shiyong-baozhang-2008]
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-30
 ---
 
 # 空权决定性之争（1991）
@@ -138,6 +138,13 @@ updated: 2026-11-18
 - 对海军的批评（作者本人明确站队）：航母在"远程力量投送"上远不如陆基空军；
   海军尚未拥抱精确与隐形两场革命（A-12 被切尼取消）；"是时候重新评估航母在对深远内陆目标
   打击中的角色"。
+
+## 跨线补注（来源 69《国外舰载机使用保障》）
+
+〔来源69·本书〕**本页末节所引「对海军的批评」**（航母在远程力量投送不如陆基空军、「是时候重新评估航母」）是 1991 年 Hallion 的立场；**来源 69（海军装备部＋航空工业研究中心，2008）给的是另一组事实**：**美军舰载机联队 11 个／每联队 9 个飞行中（分）队、约 75 架**，**航母每年腐蚀费用 20—50 亿美元、上舰载机部件占维修费用 1/3**，**CVN-21 目标 24h 270 架次（尼米兹 12h 120 架次）、人员 3000→2000**——**即「航母能不能做」这个问题，在本库另有一份 2008 年从「保障工程」角度写的材料**。
+
+⇒ 本库只作两条并列，**不用来源 69 去裁 Hallion 的立场**。
+⇒ 详见 [[concepts/carrier-aircraft-ils-and-us-four-stages]] · [[concepts/carrier-aircraft-it-maintenance-and-supply]] · [[sources/guowai-jianzai-ji-shiyong-baozhang-2008]]。
 
 ## 相关页面
 
