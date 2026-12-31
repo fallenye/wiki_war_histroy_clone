@@ -1,0 +1,940 @@
+第7卷
+
+第6期
+
+新一代信息技术
+
+2024 年 6 月
+
+NEW GENERATION OF INFORMATION TECHNOLOGY
+
+Vol. 7
+
+No. 6
+
+Jun. 2024
+
+DOI: 10.12263/newIT.2024.06.006
+
+智能化电子战：传统规则方法现状与
+人工智能发展趋势
+高由兵 1,2,3，张 伟 1,2,3，顾 杰 1,2
+（1. 中国电子科技集团公司第二十九研究所，四川成都 610036；2. 电磁空间安全全国重点实验室，四川成都 610036；
+3. 电子科技大学信息与通信工程学院，四川成都 611731）
+
+摘
+
+要：本文首先分析了现有电子战系统中，在面对当前复杂密集电磁环境及先进雷达威胁对象时，传统专家知识规
+
+则方法在辐射源信号分离、辐射源识别、干扰效果预估、干扰样式选择等方面存在的局限性。然后，针对这些传统方法
+面临的挑战，借鉴以深度学习为代表的新一代人工智能方法在其他领域的大规模成功应用，思考将其引入电子战解决相
+关问题的可能类比性以及当前的应用研究情况。最后，以围棋 AI 程序 AlphaGo 为具体案例，深入探讨了智能化电子战
+在系统架构构建和波形样式表征建模两方面的未来应用展望。
+关键词：人工智能；电子战；感知；决策；专家规则；深度学习；强化学习；AlphaGo
+本文著录格式：高由兵, 张伟, 顾杰 . 智能化电子战:传统规则方法现状与人工智能发展趋势[J]. 新一代信息技术, 2024, 7(6):
+33-40
+中图分类号：TN971
+
+文献标识码：A
+
+Intelligent Electronic Warfare：Status Quo of Traditional Rule-Based
+Approaches and AI Development Trends
+GAO You-bing1,2,3, ZHANG Wei1,2,3, GU Jie1,2
+(1. Southwest China Research Institute of Electronic Equipment, Chengdu, Sichuan 610036, China; 2. National Key Laboratory of
+Electromagnetic Space Security, Chengdu, Sichuan 610036, China; 3. School of Information and Communication Engineering, University of
+Electronic Science and Technology of China, Chengdu, Sichuan 611731, China)
+
+Abstract: This paper first analyzes the limitations of traditional expert knowledge-based rule methods in existing electronic
+warfare (EW) systems. These limitations manifest in critical areas such as the separation of emitter signals, emitter identification,
+jamming effectiveness prediction, and jamming waveform selection when confronted with the current complex dense
+electromagnetic environment and advanced radar threats. Then, addressing the challenges faced by these conventional
+methodologies, the paper explores the potential analogies for introducing new-generation artificial intelligence approaches—
+represented by deep learning—into electronic warfare to solve the related problems. This exploration is inspired by the largescale success of these AI methods in other domains. The current status of relevant applied research is also discussed. Finally,
+taking the AlphaGo AI program as a concrete case study, this paper conducts an in-depth exploration of its future application
+prospects in both system architecture construction and waveform pattern representation modeling within intelligent electronic
+warfare.
+Key words: artificial intelligence; electronic warfare; perception; decision making; expert rules; deep learning; reinforcement
+learning; AlphaGo
+Citation: GAO You-bing, ZHANG Wei, GU Jie. Intelligent Electronic Warfare: Status Quo of Traditional Rule-Based
+Approaches and AI Development Trends[J]. New Generation of Information Technology, 2024, 7(6): 33-40
+
+基金项目：
+：国家自然科学基金 （No.U20B2070，No.U23B2013）
+通讯作者：
+：顾杰
+
+34
+
+1
+
+新一代信息技术
+
+2024 年
+
+引言
+
+辐射源分离、辐射源识别、干扰效果预估和干扰样式
+
+电子战是为确保我方使用电磁频谱，同时阻止敌
+
+（Deep Learning，DL）为代表的人工智能方法在辐射
+
+方使用电磁频谱所采取的战术与技术［1］。它是一个敌
+我双方动态博弈的过程，涉及电磁频谱领域的感知与
+
+决策问题。电子战的概要性处理流程［2］如图 1 所示，
+可描述为：首先，对电磁环境中的信号进行参数测量
+（也称特征提取），得到关于电磁信号的表征描述；其
+次，在先验的辐射威胁库和对抗样式策略知识库的支
+撑下，基于电磁信号表征描述，实现辐射源信号的分
+离（包括片段内的去交错和片段间的合批）、辐射源识
+别和干扰效果预估等，以及依据对辐射源的上述感知
+判断，进一步给出对抗措施；最后，在对抗措施的控制
+下，释放对抗信号作用于电磁目标对象。一方面，随
+
+选择等方面存在的不足；第 3 节分析了以深度学习
+
+源分离、辐射源识别、干扰样式选择方面的应用现状
+及面临的问题与挑战；第 4 节以 AlphaGo 为例，结合
+
+电子战应用的特点，讨论了人工智能在电子战领域
+
+的应用展望；第 5 节从电子战领域问题的输入表征
+
+建模和逼真电子对抗仿真模拟环境的搭建两个方
+面，指出了人工智能在电子战领域应用的未来发展
+方向。
+
+2
+
+传统电子战的特点及其局限性
+传统电子战在辐射源分离、辐射源识别、干扰效
+
+着微波集成工艺和数字信号处理技术的进步，有意、
+
+果预估、干扰样式选择等四个方面存在不足。其中，
+
+无意辐射的军民用频设备倍增，如 5G 通信、渔船导航、
+
+干扰效果预估能力一直都是开环电子战系统面临的
+
+电磁迷雾、电磁诱饵等，使得当前及未来战场的电磁
+
+大难题，至今都处于缺失状态。本文从以下三个方面
+
+频谱环境变得拥塞和密集；另一方面，现代战场中预
+
+阐述传统电子战的局限性。
+
+警探测、目标指示、火控制导等关键重要雷达威胁对
+
+2.1
+
+象，因采用有源相控阵（Active Electronically Scanned
+
+Array，AESA）、数字固件编程、自适应信号处理等先进
+技术，其探测波形样式越发呈现复杂多变的特点，如
+
+多频率分集、探干一体波形等。面对电磁环境和威胁
+对象的上述变化，现有电子战的适应能力明显变差。
+未来“万物互联”的物联网时代的战场上，更加密集复
+杂的电磁环境和智能化加持的雷达威胁对象，会进一
+步加剧电子战面临的挑战。
+
+传统辐射源分离
+传统辐射源分离通常采用“统计直方图+PRI 序列
+
+搜索”之类的方法，最为经典便是累积差值直方图
+算 法（Cumulative DIFference histogram，CDIF）［5］和 序
+
+列 差 值 直 方 图 算 法（Sequence DIFference histogram，
+［6］
+SDIF）
+。该方法可描述为：先对给定节拍内采集的交
+
+织脉冲描述字（Pulse Description Word，PDW）进行多
+
+维度聚类统计，再执行假设检验——以选定的参考脉
+冲重复间隔（Pulse Repetition Interval，PRI）为基准搜索
+脉冲到达时间（Time Of Arrival，TOA）差值满足特定分
+
+布的 PDW 序列，如图 2 所示。该方法的实现过程依赖
+
+于 各 种 人 为 设 定 的“ 硬 ”门 限 ，如 多 维 聚 类 的 载 频
+
+（Radio Frequency，RF）容差、脉宽（Pulse Width，PW）容
+
+差、到达角（Direction Of Arrival，DOA）容差以及序列搜
+索命的 PRI 容差等。这就对图 1 中前级提取 PDW 的参
+
+图 1 电子战的概要性处理流程
+
+近十年来，以深度学习［3-4］为代表的新一代人工智
+
+能 技 术 在 自 动 语 音 识 别 （Automatic Speech
+Recognition，ASR）、自 然 语 言 处 理（Natural Language
+
+Processing，NLP）、自动驾驶（AutoPilot System，APS）等
+
+数测量提出了高要求，PDW 的误差稍微增大就极易导
+
+致分选增批或漏批。该类方法可用的假设前提是被
+分选的雷达对象的波形数据需要满足 PRI 固定或抖动
+
+分布的要求。对于先进数字雷达对象的复杂多变波
+形 样 式 ，如 单 脉 冲 捷 变 ，该 类 方 法 的 性 能 将 严 重
+恶化。
+
+领域大规模应用，已取得了惊艳的表现，使得相关功
+能从实验室走向了工业应用。借鉴人工智能技术在
+其他领域的应用思路，在电子战中应用人工智能相关
+技术，用于解决电子战在感知和决策时面临的上述
+挑战。
+
+本文的组织结构为：第 2 节介绍了传统电子战在
+
+图 2 统计直方图+PRI 序列搜索示意图
+
+6期
+
+2.2
+
+35
+
+高由兵等：
+智能化电子战：
+传统规则方法现状与人工智能发展趋势
+
+传统辐射源识别
+传统辐射源识别可进一步分为静态的型号识别
+
+和动态的状态识别，其本质性方法都是采用专家规则
+类似方法［7］。该类方法可描述为，以抽样之后的 PDW
+序列为输入，也称之为波形描述字（Wave Description
+
+Word，WDW），依靠领域专家采用特征工程方法，一方
+
+面提取 RF、PRI、PW 等波形参数，通过与先验型号库
+
+匹配实现型号识别；另一方面提取回访率等包络分析
+特征，通过与先验状态库匹配实现状态识别。假设
+R F,F16、P RI,F16、P W,F16 为先验型号库中 F 16 的一组波形
+
+参数，
+则可将基于专家规则的型号识别方法建模为
+I type = F 16
+
+|
+
+|
+
+|
+< ∆P RI ∩ | R F,F16 - R F | < ∆R F
+
+s.t. P W,F16 - P W < ∆P W ∩ P RI,F16 - P RI
+
+|
+
+（1）
+
+式中，R F、P RI、P W 为当前被截获辐射源的波形参数，
+∆P W、∆P RI、∆R F 为型号识别依赖的波形容差。这类方
+
+法有着与前述传统辐射源分离方法类似的问题，依赖
+匹配特征参数的硬门限，且对参数质量要求高。这类
+
+专家规则方法本身对 PDW 序列中蕴含的区分性特征
+
+捕捉有着先天性缺陷。在面对具备自适应资源调度、
+波形伪装探测能力的数字化雷达对象时，因波形参数
+特征模糊且不再固定，其识别性能严重恶化。
+
+2.3
+
+传统干扰样式选择
+
+图3
+
+数字化乃至智能化雷达对象时，在辐射源分离、辐射
+源识别、干扰效果预估和干扰样式选择方面采用的专
+家规则方法及其存在的局限性。基于专家的规则方
+法通常会利用电子战领域专家的知识经验，先对问题
+进行假设简化，如满足单高斯分布或均匀分布，再利
+用似然估计方法计算相似度，进而实现感知与决策的
+相 关 功 能 。 被 截 获 波 形 样 式 表 征 或 特 征 参 数（如
+
+PDW、WDW 等）的真实分布与似然估计的假设分布之
+间的差异程度，
+可用式（2）所示的 KL 散度描述。
+
+(
+
+D KL p data||p model
+
+传统干扰样式选择方法主要基于离线的人工选
+
+择方法实现，如图 3 所示。该方法可大概描述为，先将
+
+在线记录的 PDW 数据从设备上卸载下来并带回实验
+
+室，资深领域专家凭借其长期积累的丰富知识经验对
+数据进行深度分析。再依托室内模拟对抗验证环境
+构建等效对抗场景和威胁对象，以备份装备作为参试
+
+基于离线的对抗样式及策略的人工选择流程
+
+= Ex ～ p
+
+选出最佳的干扰样式及策略，将其带回外场并加载到
+装备上进行对抗。这种将战场波形带回实验室研究
+并将研究成果带到外场的离线方法，因闭环验证周期
+长，难以适应未来数字化雷达的未知捷变波形样式情
+况。干扰样式及策略的制定与选择，涉及干扰信号在
+
+[ lg p data (x) - lg p model (x,Θ) ]
+
+（2）
+
+式中，p data (x) 表示参数 x 产生的真实分布；p model (x,Θ)
+表示假设该参数服从的某个由模型参数 Θ 决定的分
+布。KL 散度越大，说明领域专家假设的简化分布与参
+数 x 真实分布之间的误差就越大。
+
+对象，针对领域专家根据分析结果预置的不同干扰样
+式及策略，开展室内对抗验证的对比性研究。最终挑
+
+data
+
+)
+
+表1
+功能
+
+传统电子战的特点及局限性
+局限性
+
+基于专家知识的规则方法，假设电磁环境相对干
+净且雷达威胁对象的波形样式相对固定，难以适
+辐射源分离
+应复杂电磁环境下数字化乃至智能化雷达对象的
+“快速捷变”波形样式情况
+辐射源识别
+
+基于专家知识的规则方法，假设雷达威胁对象的
+波形样式相对固定，难以适应数字化乃至智能化
+雷达对象的
+“未知”
+“模糊”波形样式情况
+
+时域、
+频域、
+空域、
+能量域等各维度参数设置，
+其本身就
+
+干扰效果预估 缺失
+
+是一个巨大动作空间的组合爆炸问题。领域专家只能
+
+基于专家知识的规则方法，假设雷达威胁对象的
+波形样式相对固定，难以适应数字化乃至智能化
+干扰样式选择
+雷达对象的“多变抗干扰”波形样式情况，且难以
+做到优选干扰样式及策略
+
+根据自己的主观经验，
+利用有限的时间和精力，
+在动作
+空间中有限地遍历并验证几种干扰样式及策略。该方
+法不能保证选出的干扰样式及策略是最优的。
+
+2.4
+
+传统电子战方法
+表 1 归纳总结了传统电子战面对复杂电磁环境下
+
+这类专家规则方法的优点在于算法模型的计算
+复杂度非常小，对算力要求低，便于工程实现，但也存
+在着难以对感知与决策问题进行有效捕捉建模的缺
+
+36
+
+新一代信息技术
+
+2024 年
+
+点。因此，迫切需要探索以数据驱动为特点的人工智
+
+技术也是旨在解决感知与决策方面的相关问题。这
+
+能相关技术途径，以应对拥塞电磁环境下数字化乃至
+
+意味着，人工智能作为一种技术途径，可将其引入电
+
+智能化雷达对象复杂多变波形样式带来的新挑战。
+
+子战领域，
+用于解决电磁领域的感知与决策。
+
+3
+
+智能化电子战的当前发展概况
+人工智能自 1950 年达特茅斯会议诞生以来，其技
+
+术实现途径大致经历了三个起伏发展阶段［8］：从最初
+以逻辑推理为代表的专家系统，到 20 世纪 90 年代初
+
+以浅层神经网络感知机为代表的传统机器学习兴起，
+再到近 10 年以深度神经网络（Deep Neural Network，
+DNN）为代表的深度学习巅峰发展。以数据驱动的机
+器学习技术是综合利用概率论、统计学、计算机科学
+
+图4
+
+等知识，通过训练的方式，学习数据的分布、规律和模
+式，从而实现对测试数据的预测分类或回归。机器学
+习按训练方式的不同，
+如图 4 所示，
+可分为［9］：
+
+（1）有 监 督 学 习 ，如 浅 层 神 经 网 络（Neural
+
+3.1
+
+机器学习的划分
+
+深度学习
+深度学习作为有监督学习的一个分支。在数据
+
+Network，NN）、支 持 向 量 机（Support Vector Machine，
+
+标签的牵引下，利用多层神经网络层的非线性变换，
+
+深度学习也属此类，可用于感知数据的分类判断和数
+
+与标签的非线性映射关系，最终给出数据的分类或回
+
+值回归；
+
+归 结 果 。 典 型 代 表 有 卷 积 神 经 网 络（Convolutional
+
+SVM）、随机森林（Random Forests，RFs）等，新兴发展的
+
+自动提取数据中蕴含的区分性特征，并建立特征分布
+
+（2）无监督学习，如 K-均值（K-means）、基于密度
+
+Neural Network，CNN）、递 归 神 经 网 络（Recursive
+
+with Noise，DBSCAN） 、主 成 分 分 析 （Principal
+
+可分别对渐变特征和序列特征进行建模与捕捉。
+
+谱聚类（Density-Based Spatial Clustering of Applications
+
+Component Analysis，PCA）等，可用于感知数据的归类
+判断；
+
+（3）强化学习（Reinforcement Learning，RL），如 Q
+
+Neural Network，RNN）及其混合、衍生出的各种变种，
+RNN 因其串行处理的效率不高，而逐级被可并行化的
+Transformer 替代。
+
+深度学习相关方法已在 ASR、NLP、计算机视觉
+
+学 习（Q-Learning）、SARSA（State-Action-Reward-State-
+
+（Computer Vision，CV）等领域广泛应用，其性能远超以
+
+动作的寻优选择。
+
+脸不同层次纹理特征时的可视化分析示意图［10］，可以
+
+Action）、演员-评论家（Actor-Critic，AC）等，可用于决策
+前述电子战发展的目标是致力于解决电磁领域
+的感知与决策问题，而以机器学习为代表的人工智能
+
+往的其他传统处理方法。图 5 给出了 CNN 网络提取人
+看出，CNN 网络具备很强的抽象特征提取能力，能有
+效模拟人类的直觉判断。
+
+图 5 CNN 网络提取人脸不同层次纹理特征的示意图
+
+电子战分离和识别中使用的传统方法本质上可
+
+的主观知识，难以对复杂情况进行有效拟合而逐渐被
+
+归纳为基于专家知识规则的方法。对照人工智能的
+
+机器学习尤其是深度学习方法替代。例如，可将辐射
+
+发展历程，这类方法本质上隶属于早期的专家系统。
+因其存在规则制定或模型的选择太过依赖领域专家
+
+源的波形表征描述序列（如 PDW）转换为信号流或视
+频流。以此信号流或视频流为输入，便可借鉴语音分
+
+6期
+
+高由兵等：
+智能化电子战：
+传统规则方法现状与人工智能发展趋势
+
+37
+
+离/识别或图像分割/识别方面的智能处理方法，从而
+开辟辐射源分离和识别的全新研究思路。
+
+文 献［11-14］分 别 采 用 RNN、去 噪 自 编 码 器
+
+（Denoising AutoEncoder，DAE ）、层次 DNN、神经机器
+
+翻译（Neural Machine Translation，NMT）等深度神经网
+
+络，通过对单辐射源 PDW 序列中蕴含的脉间调制特征
+和驻留序列特征的捕捉，以“识别促分离”的有监督方
+
+式，有效实现了 PRI 脉间复杂调制和非理想噪声情况
+下交织 PDW 的去交错处理。文献［15-17］进一步将
+PDW 序列描绘成图像，采用基于 U 网络（U-Net）图像
+
+语义分割和基于端到端语义分割网络的方法，实现交
+
+图6
+
+强化学习框架示意图
+
+据当前时刻观测的环境状态表征和前一时刻动作的
+
+织 PDW 的去交错处理。
+
+立即奖赏为输入，采用指定的强化学习算法决策出当
+
+忆（Long Short-Term Memory，LSTM）等网络，同样是通
+
+择中，与智能体相对应的领域专家仅能在非常有限的
+
+复杂多变的多功能雷达（MultiFunctional Radar，MFR）
+
+可 识 别 电 子 战 的 常 规 干 扰 ，进 而 启 动 抗 干 扰 措 施
+
+文献［18-19］采用深度 RNN、序列到序列长短时记
+
+前时刻的优化动作。相比之下，干扰样式室内验证选
+
+过捕捉脉间调制特征和驻留序列特征，实现波形样式
+
+几种预置干扰样式中进行择优。当前先进雷达对象
+
+的型号类型和工作模式识别。针对电子战领域容
+
+易 缺少数据且纯数据驱动方法收敛速度慢的问题，
+
+（Electronic Counter-Counter Measures，ECCM），使得后
+
+续的干扰变得愈加困难。具备序贯优化能力的强化
+
+文献［20］提出了一种基于深度学习与人工特征融合
+
+学习非常适合对这种情况进行建模。因此，一个强化
+
+的辐射源识别方法，
+以增强方法的领域适应性。
+
+学习框架便可统一离线时的干扰样式及策略验证选
+
+上述文献提到的各种智能辐射源分离识别方法，
+
+择，以及在线时根据对象波形样式的变换实时调整干
+
+均是以 PDW 的信息表征为输入。在面对非理想情况
+
+扰样式及策略。
+
+征的信息容量及误差将限制算法发挥性能的上限。
+
+式）和干扰样式为状态和动作，采用 Q-Learning 方法实
+
+下波形样式复杂多变的雷达威胁对象时，PDW 信息表
+
+部分研究者已开始尝试这方面的研究，提出了一种面
+
+文献［23-28］以有限种类的离散雷达任务（工作模
+
+现了认知干扰决策，但存在状态和动作数量增多而性
+
+向下游识别任务的基于迁移学习的辐射源智能表征
+
+能下降的问题。为适应更大的动作空间，文献［26］将
+
+方法。针对电磁频谱空间环境和数据往往存在未知、
+
+干扰样式动作空间分解为干扰模式和干扰参数两个
+
+动态变化等不确定性因素，文献［21］更是提出了电磁
+频谱空间机器学习新范式：认知学习，试图在“认知”
+的层面使用机器学习技术。
+
+3.2
+
+子空间，采用双 Q-Learning 实现干扰决策，其收敛速度
+优于 Q-Learning 方法。文献［29-30］则采用了深度 Q
+
+学习（Deep Q-Network，DQN）方法，通过深度神经网络
+
+强化学习
+
+近似拟合 Q 表、查询输出 Q 值，
+相比 Q-Learning，
+能更好
+
+强化学习作为机器学习的三大核心分支之一。
+
+干扰样式，
+尤其是庞大干扰参数选择的连续空间问题，
+
+智能体通过与外部环境的反复试错交互，利用探索和
+利用策略，以累积奖赏为反馈，逐步学习建立表征外
+部环境的状态空间与动作空间的映射关系，最终针对
+指定的状态描述直接给出优化动作，如图 6 所示。相
+
+比常用的即时优化算法［22］，如遗传（Genetic Algorithm，
+
+地适应雷达任务数量增多的情况。针对仍然不能适应
+文献［31-32］进一步采取了 AC 架构的异步优势行动者-
+
+评 论 家（Asynchronous Advantage Actor-Critic，A3C）算
+
+法和近似测量优化（Proximal Policy Optimization，PPO）
+算法，
+实现组合爆炸动作空间优化搜索的快速收敛。
+
+上述文献提到的各种强化学习干扰样式决策方
+
+GA）、蚁 群（Ant Colony Optimization，ACO）、粒 子 群
+
+法都是建立在离线雷电对抗仿真平台上，通过雷达和
+
+调序贯决策优化，它主要应用于游戏竞技、自动驾驶、
+
+平台上训练好的智能决策模型，难以适应在线真实环
+
+互联网营销及推广等。
+
+境下的雷电对抗情况。
+
+电子战中干扰样式及策略室内验证选择流程的整体
+
+4
+
+（Particle Swarm Optimization，
+PSO）等，
+强化学习更多强
+
+对比图 3 和图 6 后会发现，强化学习框架与目前
+
+相似度很高。不同的是，强化学习中的智能体，能依
+
+电子战的动态博弈训练得到，经常会面临在离线仿真
+
+智能化电子战的未来发展
+棋类游戏是人类智慧的象征，围棋又是最为复杂
+
+38
+
+新一代信息技术
+
+2024 年
+
+的棋类游戏。2016 年 3 月的世纪人机大战巅峰对决
+
+中，围棋 AI 程序 AlphaGo［33］大比分击败了世界排名第
+二的李世石。本文以其为例，结合电子战应用的特
+点，
+讨论人工智能在电子战领域的应用展望。
+
+4.1
+
+系统架构的构建
+众所周知，围棋有“千古不同局”的说法。每回走
+
+棋落子都有 250 种选择，每局对弈要持续 150 个回合，
+便构成了比宇宙原子数（约 1080）还多的庞大盘面搜索
+［33］
+空间（约 10761）
+，
+如图 7 所示。
+
+图 8 对抗样式及策略选择空间
+表2
+
+AlphaGo 的组成
+
+电子战的组成
+
+强化学习框架（如 MCTS）
+
+强化学习框架
+
+启发式
+规则
+
+图7
+
+电子战与 AlphaGo 的类比组成
+
+基于直觉的胜负预估
+（如 DCNN）
+
+基于直觉的干扰
+效果预估
+
+基于直觉的走棋选择
+（如 DCNN）
+
+基于直觉的干扰
+样式选择
+
+围棋庞大的博弈树盘面搜索空间
+
+面对如此庞大的盘面搜索空间，AlphaGo 首先利
+
+用蒙特卡罗树搜索（Monte Carlo Tree Search，MCTS）强
+
+化学习方法，构建盘面的空间搜索框架，执行充分次
+
+数的自我复棋推演（每走一步要模拟 10 万次对局）。
+然后，在复棋推演过程中，利用基于深度卷积神经网
+络（Deep Convolutional Neural Network，DCNN）的启发
+
+式规则方法选择走棋和预估胜负，模拟棋感直觉判
+
+断，加快收敛速度。最后，在 MCTS 模拟后涌现的可能
+
+落 子 方 案 中 ，根 据 指 定 的 选 择 策 略 选 择 最 优 落 子
+方案。
+电子战干扰样式及策略的选择空间由时域、频
+域、能量域、空域、极化域等多维度的参数构成，同样
+
+是一个组合爆炸空间，如图 8 所示。面对组合爆炸的
+
+庞大空间，电子战可以借助对抗经验直觉和自我博弈
+的模拟，选择最优的干扰样式及策略。
+
+参考图 6 的强化学习通用框架，将辐射源识别、干
+
+扰效果预估作为启发式规则纳入其中，可绘制出电子
+战的类似处理流程框架，如图 9 所示。类比 AlphaGo
+
+的组成，电子战的对应组成如表 2 所示。AlphaGo 中的
+
+强化学习框架可根据威胁对象的状态表征和干扰效
+果预估，在庞大空间中搜索最优干扰样式及策略。基
+
+图 9 基于强化学习的电子战组成
+
+4.2
+
+波形样式的表征建模
+AlphaGo 将棋局盘面图像化［34］，如图 10 所示，为
+
+采用深度学习方法模拟棋感直觉奠定了基础。为表
+征建模棋局盘面，AlphaGo 构建了 19 × 19 × 49 大小的
+
+特征张量 s ∈ R19 × 19 × 49。其中，19 × 19 表示棋盘的纵、
+横维数；49 表示领域专家根据围棋的特点和规则构造
+的特征平面数，比如执子颜色、气数、征子、提子、引征
+
+等。将棋局盘面图像化后，便可采用计算机图像或视
+觉领域常用的相关深度学习方法，如 DCNN 方法，模拟
+
+基于直觉的走棋选择和胜负预估。其后开发的
+
+AlphaGo Zero［34］也是采用类似的表征方法，只是特征
+平面数缩减为 17。
+
+电子战同样可将波形样式的表征图像化［35］，如
+
+于 DCNN 的胜负预估和走棋选择方法可用于模拟领域
+
+图 11 所示，进而引入图像处理相关的深度学习方法，
+
+略，作为启发式规则加快收敛。
+
+最直接的做法是，在 PDW 的基础上，按照一定的时间
+
+专家依靠其直觉预估干扰效果和选择干扰样式及策
+
+以全新的视角解决传统分离、识别方法面临的挑战。
+
+6期
+
+高由兵等：
+智能化电子战：
+传统规则方法现状与人工智能发展趋势
+
+39
+
+训练所需的大量数据以及增强对真实对抗环境的可
+迁移性，
+就需要构建高逼真的仿真模拟对抗环境。
+参考文献
+［1］ DAVID A. 电子战原理与应用[M]. 王燕, 朱松, 译 . 北京: 电子
+工业出版社, 2017.
+［2］ RICHARD A P. 电子战与信息战系统[M]. 兰竹, 常晋聃, 译 . 北
+图 10
+
+AlphaGo 的棋局盘面图像化
+
+和维度特征分辨率，将 PDW 各维特征序列图像化。这
+
+样做有两方面优势：一是图像的宏观性有利于辐射源
+波形样式规律的描述，可避免少量 PDW 误差乃至错误
+
+的影响，鲁棒性更强；二是图像的直觉性有利于基于
+DCNN 方法对宏观规律的捕捉建模，模拟人类的直觉
+经验认识。
+
+京: 国防工业出版社, 2017.
+［3］ IAN G, YOSHUA B, AARON C. 深度学习[M]. 赵申剑, 译 . 北
+京: 人民邮电出版社, 2017.
+［4］ LECUN Y, BENGIO Y, HINTON G. Deep learning[J]. Nature,
+2015, 521(7553): 436-444.
+［5］ MARDIA H K. New techniques for the deinterleaving of repeti‐
+tive sequences[J]. IEE Proceedings F: Radar and Signal Process‐
+ing, 1989, 136(4): 149-154.
+［6］ MILOJEVIC D J, POPOVIC B M. Improved algorithm for the
+deinterleaving of radar pulses[J]. IEE Proceedings F: Radar and
+Signal Processing, 1992, 139(1): 98-104.
+［7］ 刘海军, 柳征, 姜文利, 等 . 基于联合参数建模的雷达辐射源识
+别方法[J]. 宇航学报, 2011, 32(1): 142-149.
+［8］ 尼克 . 人工智能简史[M]. 北京: 人民邮电出版社, 2017.
+［9］ 周志华 . 机器学习[M]. 北京: 清华大学出版社, 2016.
+［10］ TAIGMAN Y, YANG M, RANZATO M, et al. DeepFace: Clos‐
+ing the gap to human-level performance in face verification[C]//
+2014 IEEE Conference on Computer Vision and Pattern Recog‐
+nition. IEEE, 2014: 1701-1708.
+
+图 11
+
+5
+
+［11］ LIU Z M, YU P S. Classification, denoising, and deinterleaving
+电子战的波形样式表征图像化
+
+结论
+本文将人工智能引入电子战解决感知和决策相
+
+关问题，这应该是未来发展的必然趋势。因类比功能
+需求的相似性，其他领域的成功应用案例可给电子战
+带来借鉴意义，但不能直接完全照抄照搬。未来将人
+工智能引入电子战应用的细化研究中，主要关注以下
+两方面的问题：
+（1）聚 焦 电 子 战 领 域 问 题 的 输 入 表 征 建 模 。
+
+AlphaGo 的棋局盘面输入表征建模，充分考虑了围棋
+
+领域的知识，电子战的波形样式输入表征同样需要自
+己的领域知识，如微秒级、毫秒级、秒级等不同时间尺
+度上的特征完全不同。另外，图像化表征电子战的波
+形样式输入后得到的线条形状图像，其信息密度远比
+具有丰富纹理特征的普通人脸图像小，不利于学习算
+法模型收敛。
+（2）聚 焦 逼 真 电 子 对 抗 仿 真 模 拟 环 境 的 搭 建 。
+
+AlphaGo 通过与早期版本的成千上万次对弈模拟，以
+
+对弈结果的胜负为反馈，不断积累训练数据。依赖强
+化学习的干扰样式及策略选择同样需要对抗环境来
+提高经验能力。AlphaGo 仅需在计算机上模拟即可构
+建博弈环境，而电子战的真实对抗机会很少。为解决
+
+of pulse streams with recurrent neural networks[J]. IEEE Trans‐
+actions on Aerospace and Electronic Systems, 2019, 55(4): 16241639.
+［12］ LI X Q, LIU Z M, HUANG Z T. Deinterleaving of pulse streams
+with denoising autoencoders[J]. IEEE Transactions on Aero‐
+space and Electronic Systems, 2020, 56(6): 4767-4778.
+［13］ LIU Z M. Pulse deinterleaving for multifunction radars with hi‐
+erarchical deep neural networks[J]. IEEE Transactions on Aero‐
+space and Electronic Systems, 2021, 57(6): 3585-3599.
+［14］ ZHU M T, WANG S F, LI Y J. Model-based representation and
+deinterleaving of mixed radar pulse sequences with neural ma‐
+chine translation network[J]. IEEE Transactions on Aerospace
+and Electronic Systems, 2022, 58(3): 1733-1752.
+［15］ 刘玉伟 . 一种基于图像语义分割的雷达信号分选方法[D]. 长
+春: 吉林大学, 2022.
+［16］ 刘洪嘉 . 基于语义分割的雷达信号分选方法研究[D]. 长春: 吉
+林大学, 2024.
+［17］ WANG C, SUN L T, LIU Z M, et al. A radar signal deinterleav‐
+ing method based on semantic segmentation with neural net‐
+work[J]. IEEE Transactions on Signal Processing, 2022, 70:
+5806-5821.
+［18］ LI Y J, ZHU M T, MA Y H, et al. Work modes recognition and
+boundary identification of MFR pulse sequences with a hierar‐
+chical seq2seq LSTM[J]. IET Radar, Sonar & Navigation, 2020,
+14(9): 1343-1353.
+［19］ LIU Z M. Recognition of multifunction radars via hierarchically
+mining and exploiting pulse group patterns[J]. IEEE Transac‐
+tions on Aerospace and Electronic Systems, 2020, 56(6): 46594672.
+
+40
+
+新一代信息技术
+
+［20］ 康政宇 . 基于深度学习的雷达辐射源型号识别[D]. 成都: 电子
+科技大学, 2024.
+［21］ 阮天宸, 吴启晖, 赵世瑾, 等 . 认知学习: 电磁频谱空间机器学
+习新范式[J]. 电子学报, 2023, 51(6): 1430-1442.
+［22］ 邹晔 . 启发式优化算法理论及应用[M]. 北京: 清华大学出版
+社, 2023.
+［23］ 李云杰, 朱云鹏, 高梅国 . 基于 Q-学习算法的认知雷达对抗过
+程设计[J]. 北京理工大学学报, 2015, 35(11): 1194-1199.
+［24］ 邢强, 贾鑫, 朱卫纲 . 基于 Q-学习的智能雷达对抗[J]. 系统工
+程与电子技术, 2018, 40(5): 1031-1035.
+［25］ WANG L L, PENG J L, XIE Z D, et al. Optimal jamming frequency
+selection for cognitive jammer based on reinforcement learning[C]//
+2019 IEEE 2nd International Conference on Information Communi‐
+cation and Signal Processing (ICICSP). IEEE, 2019: 39-43.
+［26］ 张柏开. 基于Q-Learning的多功能雷达认知干扰决策方法[J].
+电讯技术, 2020, 60(2): 129-136.
+［27］ IU H D, ZHANG H T, HE Y, et al. Jamming strategy optimiza‐
+tion through dual Q-learning model against adaptive radar[J].
+Sensors, 2022, 22(1): 145.
+［28］ 彭进霖, 韩素丹, 韩寒 . 一种基于强化学习的雷达压制式干扰
+决策方法: 中国, CN114415126A[P]. 2022-04-29.
+［29］ 张 柏 开 , 朱 卫 纲 . 对 多 功 能 雷 达 的 DQN 认 知 干 扰 决 策 方
+法[J]. 系统工程与电子技术, 2020, 42(4): 819-825.
+
+2024 年
+
+［30］ 饶鲜 . 基于深度强化学习的雷达干扰决策方法: CN111199127A
+[P]. 2022-09-06.
+［31］ 娄雨璇 . 基于深度强化学习的多功能雷达干扰决策[D]. 杭州:
+杭州电子科技大学, 2023.
+［32］ 邹玮琦, 牛朝阳, 刘伟, 等 . 基于 A3C 的多功能雷达认知干扰
+决策方法[J]. 系统工程与电子技术, 2023, 45(1): 86-92.
+［33］ SILVER D, HUANG A, MADDISON C J, et al. Mastering the
+game of Go with deep neural networks and tree search[J].
+Nature, 2016, 529(7587): 484-489.
+［34］ SILVER D, SCHRITTWIESER J, SIMONYAN K, et al. Master‐
+ing the game of Go without human knowledge[J]. Nature, 2017,
+550(7676): 354-359.
+［35］ 姜道安, 石荣, 程静欣, 等 . 从电子战走向电磁频谱战: 电子对
+抗史话[M]. 北京: 国防工业出版社, 2023.
+
+作者简介
+高由兵（1982—），男，高级工程师，硕士。主要研究方向为电
+子侦察。E-mail：474244922@qq.com
+张
+
+伟（1985—），男，研究员级高级工程师，博士。主要研究
+
+方向为电子对抗。E-mail：zhangwei1103@163.com
+顾
+
+杰（1974—），男，研究员级高级工程师，博士。主要研究
+
+方向为自适应信号处理。E-mail：13558699175@qq.com
+
+

@@ -111,3 +111,6 @@ language: zh-CN
 |---|---|---|---|
 | **补1** | 第二章第二节（积极防御沿革）＋第三节（大国战略）＋第七章第三节（威慑指导）＋第九章（核·网络） | [[concepts/zhanlue-xue-2013-ch2-positive-defense-history]] · [[concepts/zhanlue-xue-2013-ch2-top-powers-military-strategies]] · [[concepts/zhanlue-xue-2013-ch9-nuclear-and-nonwar-ops]] · [[concepts/zhanlue-xue-2013-ch7-9-deterrence-and-cyber]] | ✅ |
 | **补2** | 第八章（非战争军事行动三节）＋第九章第二节（空间） | **已收口**：[[concepts/zhanlue-xue-2013-ch8-nonwar-military-ops]] · [[concepts/zhanlue-xue-2013-ch9-space-strategy-detail]] | ✅ |
+| **补3** | 第五章第二、三节（raw 3445—3860）＋第十—十二章（raw 6050—8258） | **已收口**：[[concepts/zhanlue-xue-2013-ch5-effective-control-and-diverse-use]] · [[concepts/zhanlue-xue-2013-ch10-12-service-and-space-detail]] | ✅ |
+
+**补批共 8 页**（ch2-positive-defense／ch2-top-powers／ch9-nuclear／ch7-9-deterrence／ch8-nonwar／ch9-space／ch5-effective-control／ch10-12-service）；连同原批 5 页，**全书 1 来源页 ＋ 13 概念页**。

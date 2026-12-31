@@ -1,0 +1,1303 @@
+电子信息对抗技术
+
+90
+
+40( 2)
+2025，
+
+Electronic Information Warfare Technology
+
+中图分类号: TN975
+
+文献标志码: A
+
+文章编号: 1674－2230( 2025) 02－0090－09
+
+2025，
+40( 2) : 90－98．
+引用格式: 高伟杰，谢世珺，韩晨，等．多域智能抗干扰决策技术综述［J］．电子信息对抗技术，
+
+多域智能抗干扰决策技术综述
+1，
+2
+2
+高伟杰 ，谢世珺 ，韩
+
+2
+
+2
+
+晨 ，熊锦添 ，梁
+
+2
+
+豪 ，凌
+
+*
+
+耀
+
+1，
+2
+
+( 1．南京信息工程大学 电子与信息工程学院，南京 210044; 2．国防科技大学 第六十三研究所，南京 210007)
+
+摘 要: 随着电磁频谱战干扰手段的多样化与智能化，具有更强灵活性的多域联合抗干扰决策
+技术愈加重要。为把握多域联合抗干扰决策研究现状，
+总结其发展趋势并捕捉其未来发展方向，
+首先从博弈论、
+机器学习等技术手段的角度进行分析，梳理了单域智能抗干扰决策技术的发展。
+然后分别从频功联合、
+调制编码联合、
+时频联合以及其他多域联合智能决策方向介绍了近年来的
+剖析了关键技术并对未来多域智能抗干扰决策的发展方向进行展望。
+研究工作。最后，
+关键词: 通信抗干扰; 智能决策; 多域协同; 深度强化学习
+DOI: 10．3969 / j．issn．1674 － 2230．2025．02．014
+
+Overview of Multi － Domain Intelligent Anti － Jamming
+Decision Technology
+GAO Weijie 1，2 ，XIE Shijun 2 ，HAN Chen 2 ，XIONG Jintian 2 ，LIANG Hao 2 ，LING Yao 1，2
+( 1．School of Electronics and Information Engineering，Nanjing University of Information Science and
+Technology，Nanjing 210044，China;
+2．63rd Ｒesearch Institute，National University of Defense Technology，Nanjing 210007，China)
+
+Abstract: With the diversification and intelligence of electromagnetic spectrum warfare jamming
+methods，multi － domain joint anti － jamming decision － making technology with greater flexibility
+becomes increasingly important． In order to grasp the current research status of multi － domain
+joint anti －jamming decision －making and summarize its development trends to capture its future
+development direction，the development of single － domain intelligent anti － jamming decision －
+making technology is sorted out first．Then the technological progress in recent years is introduced
+from the aspects of frequency －power joint，modulation and coding joint，time －frequency joint and
+other multi －domain joint decision － making directions．Finally，the key technologies of multi － domain intelligent anti －jamming decision － making are analyzed and the future development direction of multi －domain intelligent anti －jamming decision －making is prospected．
+Key words: communication anti －jamming; intelligent decision －making; multi －domain collaboration; deep reinforcement learning
+
+1
+
+引
+
+言
+
+近年来，通信攻防技术不断交互发展，资源管
+
+*
+
+控逐渐从粗放走向精细化。通信抗干扰技术从早
+期的盲抗干扰，逐渐发展为综合使用信道质量评
+
+收稿日期: 2023－11－09; 修回日期: 2024－03－18
+通信作者: 谢世珺
+作者简介: 高伟杰( 2000—) ，男，硕士研究生; 谢世珺( 1980—) ，女，硕士，副研究员; 韩晨( 1993—) ，男，博士，副研究员; 熊锦添
+( 1986—) ，男，博士，助理研究员; 粱豪( 1993—) ，男，博士，副研究员; 凌耀( 2000—) ，男，硕士研究生。
+
+电子信息对抗技术·第 40 卷
+2025 年 3 月第 2 期
+
+高伟杰，谢世珺，韩
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+91
+
+多域智能抗干扰决策技术综述
+
+估、反馈体系等方法的自适 应 抗 干 扰。MITOLA
+［1］
+在 1999 年首先提出了认知无线电的概念 ，此
+后，广 大 学 者 广 泛 使 用 观 察、定 位、决 策、行 动
+( Observation，Orientation，Decision，Action，OODA)
+［2］
+
+概念研究通信抗干扰技术。 与此同时，人工
+智能在摆脱了硬件算力限制后，迎来新一轮的研
+环
+
+能够智能化数据处理，拟合出最优解方案。此外，
+博弈论与人工智能的结合等其它技术也得到了研
+究与应用。
+智能决策框架如图 1 所示，由脆弱性分析、方
+案决策、最优参数搜索三步组成。
+
+究热潮，世界各国不断提高对人工智能的重视程
+度。自适应抗干扰在与 AI 结合后进入了新的阶
+段———智能抗干扰。智能抗干扰包括认知、决策、
+重构、评估四个环节。
+区别于非人为主动的干扰 ( Interference) ，恶
+意人为干扰 ( Jamming) 经过不断研究发展，已逐
+
+图1
+
+智能决策框架
+
+渐走向多域化与智能化，因此以单一域抗干扰技
+
+2．1
+
+术对抗所有类型干扰的策略已逐渐到达其性能上
+限而逐渐淘汰。 能够根据干扰的强度与种类，在
+
+博弈论有多种分类方式，根据参与方在每次
+迭代中，是否能够观察其他参与方信息按次序做
+
+频、码、调制、功率等多域选择最优解，自适应调整
+波形的智能抗干扰决策能够挖掘最大效能，已成
+
+出决策，可分为同时博弈和序贯博弈。 前者所有
+参与方同时做出决策，后者中，至少部分参与方可
+
+为主流的研究方向。
+
+以在做出自己的决定之前观察到其他参与方的一
+［3］
+些行动。2020 年，李明 等验证了基于博弈论分
+
+抗干扰智能决策需要以干扰感知信息为基
+，
+础 以约束条件、通信要求为限制，决定智能波形
+重构的最佳方案。智能决策框架至少需要经过三
+个环节。其中，脆弱性分析根据感知信息，分析干
+扰策略弱点，为决策提供方向与依据。 如面向智
+能水平较弱的动态适变干扰，针对干扰规律相对
+固定、硬件容差无法篡改等特点，可尝试干扰规律
+挖掘、主动吸引诱导等方案; 面向预测学习的智能
+干扰，可分类其学习模式，针对不同干扰决策机理
+特点主动防御，如干扰基于神经网络则具有高度
+非线性特征，基于强化学习则行动 － 回报模式固
+定，基于迁移学习则受到源域和目标域共性特征
+的局限。分别可尝试构造对抗样本、破坏学习环
+路、降低共性特征等方案。
+基于以上必要性分析、抗干扰智能决策框架
+阐述，本文在近几年抗干扰决策技术文献的基础
+上，从智能抗干扰决策的作用域出发进行综述，同
+时对未来的决策技术研究进行展望。
+
+2
+
+基于博弈论的单域抗干扰决策技术
+
+析变换域抗干扰的可行性，将快速傅里叶变换、分
+数阶傅里叶变换、离散小波变换和离散小波包变
+换加入策略集构建了基于变换域优选的算法设
+计，得到了动态对抗中的纳什均衡解。
+Stackelberg 博弈是序贯博弈中一类在通信抗
+［4］
+
+干扰中得到广泛使用的模型。2021 年，ZHANG
+等使用有次序的多领头单随从 Stackelberg 博弈探
+
+讨了多用户场景下的通信抗干扰信道接入问题，
+其中跟踪干扰机追踪接收功率最大的信道。假设
+用户是博弈的领导者，每个用户在每个时隙开始
+时选择一个信道进行传输。 传输完成后，每个用
+户在时隙末端更新自己的信道访问策略。领导者
+的目的是达到纳什均衡，以提高网络的总传输速
+率。相反，干扰者作为博弈的跟随者，试图找到获
+得最大效用的最佳响应干扰策略。 此外，如果没
+有传输活动，干扰机将保持沉默，以节省能量。团
+队设计了基于斯坦伯格均衡 ( Stackelberg Equilibrium，SE) 的抗干扰信道接入算法，希望通过牺牲
+
+单域抗干扰决策技术
+
+被干扰用户，为其他用户创造了接入机会。
+
+目前在各个单独的作用域中，通信抗干扰决
+策技术日渐发展。 其中，博弈论与机器学习技术
+
+2．2
+
+得到了学者们的重视与使用。前者提供了对抗双
+方的分析框架，均衡解成为稳定状态的基础; 后者
+
+数据指导学习) 、无监督学习 ( 无标签数据自主发
+［5］
+现) 和半监督学习。 在 2021 年，FAＲES 等按照
+
+基于机器学习抗干扰决策技术
+IBM 将机器学习技术分为监督学习 ( 有标签
+
+高伟杰，谢世珺，韩
+
+92
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+网址: eiwt．swiee．com
+
+多域智能抗干扰决策技术综述
+
+邮箱: eiwt@ cetc．com．cn
+
+模型结构特征分为了传统非深度学习、多层网络
+的深度学习( Deep Learning，DL) 与强化学习 ( Ｒeinforcement Learning，ＲL) 。 在 通 信 抗 干 扰 决 策
+中，使用较多的是深度学习、强化学习，以及混合
+的深度强化学习技术 ( Deep Ｒeinforcement Learning，DＲL) 。
+2．2．1
+
+深度学习
+
+2019 年，LIANG［6－7］ 团 队 介 绍 了 一 种 基 于
+图3
+
+DNN( Deep Neural Network) 的多用户干扰信道功
+
+GＲU 神经网络单元结构图
+
+率控制方法。作者首先开发了一个以信道系数为
+
+2．2．2
+
+输入输出的全连接多层神经网络，由于缺乏训练
+样本，作者改为无监督学习模型 PCNet +，并且加
+
+深度学习适合对样本进行独立预测分类，但
+受限于离线训练和数据集，而强化学习可通过与
+
+入了噪声因素以增强泛化性。 此外，通过集成多
+
+环境交互达到动态调整的目的。马尔科夫决策过
+程( Markov Decision Process，MDP) 是深度学习的
+基础。文献［9 － 10］都使用 MDP 来研究强化学习
+
+个独立训练的 PCNet，超越了传统的方法，提高了
+求和速率的性能。 然而，神经网络很难优化离散
+目标函数来处理一般约束，并且模型基于理想信
+［8］
+
+道估计。2022 年，何雨桐
+
+等对比了 LSTM( Long
+
+Short Term Memory) 网 络、GＲU ( Gated Ｒecurrent
+Unit) 在对抗干扰方使用神经网络预测跳频图案
+时，通过自适应同步频率集切换来提高抗截获能
+力。LSTM 网络构建了状态记忆单元和门结构，
+拥有对信息的长时间传递能力，解决了传统 ＲNN
+
+强化学习
+
+在最佳频点选择中的应用，但文献［9］不关心最
+佳信道的选择，也不识别有过多噪声的损坏信道，
+文献［10］只考虑了单用户与单干扰器的情况。
+当状态空间和动作集较大时，Q － learning 在
+线学习速度较慢，从而导致性能下降。 为了解决
+速度与维灾问题，深度强化学习通过使用神经网
+
+( Ｒecurrent Neural Network) 训练中存在的梯度消
+
+络替代 Q 表学习状态值函数的映射关系，这赋予
+了深度强化学习模型处理高维观测空间、连续状
+
+失问题。单元结构图如图 2 所示，由遗忘门、输入
+
+态或动作空间的能力。 宋佰霖
+
+门、输出门组成。
+
+部最优解，在起始阶段与收敛阶段，引入经验回放
+和基于爬山策略的动态 ε 策略，其动作更新策略
+
+［11］
+
+等为了避免局
+
+如式( 1) 所示。 按照反馈的决策成果不断修正 ε
+的动态值，若决策成功则保持 ε 值不变，失败则减
+小 ε 值。
+a=
+
+{
+
+0＜x≤1 －ε
+argmax Q( s，a) ，
+1 －ε ＜x＜1
+随机选择，
+
+( 1)
+
+式中: a 为选取的动作; Q( s，a) 为奖励函数，表示
+在状态 s 下采取动作 a 所得到的累积奖励; x 为在
+图2
+
+LSTM 神经网络单元结构图
+
+门控循环单元 ( Gate Ｒecurrent Unit，GＲU) 是
+
+0 ～ 1 内随机生成 数; ε =
+
+{
+
+ε －t ×ε t ，r≤0
+ε，r＞0
+
+，表 示 有 ε
+
+LSTM 的一种变体，只有重置门和更新门，GＲU 也
+
+的概率随机选择动作; t 为回合数; ε t 为 t 回合时
+的 ε 值; r 为即时奖励。
+
+能解决梯度消失问题，同时减少了“门 ”的数量，
+
+2．3
+
+其他单域抗干扰决策技术
+
+可节省更多训练时间。GＲU 神经网络单元结构
+
+2020 年，XU［12］等将协作学习与博弈论结合，
+
+如图 3 所示。 其中，重置门决定隐藏状态是否忘
+
+基于“化害为利”的思想，将通信抗干扰问题表述
+为多 用 户 接 入 博 弈，并 证 明 了 NE 的 存 在 性。
+
+记，更新门决定是否更新隐藏状态。
+
+电子信息对抗技术·第 40 卷
+
+高伟杰，谢世珺，韩
+
+2025 年 3 月第 2 期
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+93
+
+多域智能抗干扰决策技术综述
+
+2021 年，ZHOU［13］等研究了无线传感器网络中的
+通信抗干扰问题，使用随机博弈建模了传感器节
+
+进行深度强化学习网络和奖励函数设计时同时考
+虑了能量效率与吞吐量，面对动态梳状干扰、扫频
+
+点间竞争引起的内部相互干扰和外部智能多通道
+阻塞干扰。但对于文章中实时所提出的快速收敛
+
+干扰与全频带干扰，使用两层卷积层、两层全连接
+层构建模型，提出了一种适用于动态干扰模式的
+
+要求与多用户传感器网络计算资源有限的矛盾还
+需要进一步讨论。
+
+抗干扰算法。2022 年，LI 等考虑使用双动作网
+络，用来并行选取频率动作与功率动作。此外，提
+
+一般来说，跳频技术、功率分配技术是较常见
+的抗干扰技术。跳频技术通过在多个信道间跳变
+
+出的改进深度强化学习算法中考虑并评估了能量
+消耗和频率切换开销，并且证明模型确定性最优
+
+来提高抗干扰能力，但同步难度大; 功率分配技术
+通过合理分配信号功率来提高信号质量; 这两种
+
+策略的存在性。2023 年，WANG 提出一种基于
+双深 度 Q 网 络 优 先 经 验 回 放 ( Double Deep
+Q －Network with Prioritized Experience Ｒeply，PD-
+
+技术各有优劣，需要根据具体的应用环境和需求
+来选择。单域通信抗干扰决策技术优缺点对比如
+表 1 所示。
+表1
+
+单域通信抗干扰决策技术对比
+方法
+
+优点
+
+缺点
+
+频域
+
+跳频频点
+决策
+
+抗干扰能力强
+截获概率低
+
+跳频控制
+难度大
+
+功率域
+
+功率控制、
+分配决策
+
+动态调整
+能效较高
+
+多用户接入
+调整难
+
+DQN) 的技术对抗具有响应频谱侦察和智能决策
+
+存在静态和动态环境下的 NE 策略。
+［19］
+此外，ZHOU 提出将域内知识复用来帮助
+强化学习加快频率、功率选择收敛速度。 通过比
+较抗干扰能力的相似度，在不同“状态动作对 ”之
+间建立联系以提供复用参考。 仿真结果表明，与
+基准算法相比，该算法在应对未知、动态干扰时显
+
+多域联合抗干扰决策技术
+
+多域联合抗干扰决策技术利用人工智能算
+法，以实时监测、识别和应对干扰源、优化资源分
+配，关键技术在于使用博弈论与机器学习智能算
+法选择灵活适变的功率控制技术、频谱分配技术、
+快速转变的编码调制技术等，以最大程度地提高
+通信性能。通过将不同领域的信息集成到一个统
+一的决策框架中，能够实现更智能的通信抗干扰
+策略。
+
+3．1
+
+［18］
+
+能力的智能干扰机。作者将对抗描述为分层动态
+博弈模型，以最大化吞吐量为目标，证明了博弈中
+
+作用域
+
+3
+
+［17］
+
+基于频、功域的联合决策技术
+频功联合指在功率域和频域上进行统一规
+［14］
+
+划，以取得更好的抗干扰效果。2018 年，JIA
+
+著加快收敛速度，提高了网络归一化吞吐量，并具
+有显著的敏捷性和抗干扰性。
+现有的大多数方法都是针对特定的无线网络
+场景来解决基于强化学习的无线通信问题，泛化
+［20］
+
+能力往往较弱。KAFLE 通过模型融合不同的
+智能体训练结果，来增强泛化性能。 通过嵌入式
+设备在实际场景中实验测试有源干扰中功率控制
+和频率选择的联合问题，验证了该方案的有效性，
+训练效果如图 4 所示。三张图分别清晰地展示了
+低、中、高三种功率控制概率，2 个信道选择概率，
+网络间聚合传输成功概率。
+
+等
+
+提出了一种异构无线网络中频谱功率域的抗干扰
+方案，采用基于多臂老虎机的方法，在多信道中提
+出了 Stackelberg 功率博弈来对抗干扰，证明了多
+域 抗 干 扰 方 案 优 于 单 域 方 案。 2021 年，
+ZHANG［15］引入信道重构技术和睡眠机制，采用
+基于联合优化抗干扰的多智能体 Q － learning 方
+法，避免了信道接入冲突和干扰。
+由于决策空间的增大，深度强化学习的应用
+也 在 多 域 抗 干 扰 决 策 中 得 到 越 来 越 多 的 重 视。
+2019 年，LI［16］将抗干扰问题表述为 MDP 模型，在
+
+( a) 功率控制概率图
+
+高伟杰，谢世珺，韩
+
+94
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+网址: eiwt．swiee．com
+
+多域智能抗干扰决策技术综述
+
+邮箱: eiwt@ cetc．com．cn
+
+样本进行多回合训练，成功地克服了策略梯度算
+法中难以确定步长和更新差异过大的挑战。验证
+表明，该方法在扫频干扰、随机扫频干扰和智能阻
+塞干扰环 境 都 表 现 优 于 Q － learning 算 法。2023
+［24］
+
+年，GAO
+
+提出了一种基于量子算法优化的进化
+
+神经网络抗干扰决策方法，来得到调制、编码速率
+和传输功率的最优组合。通过引入算术优化算法
+和量子演化机制，增强了算法的收敛和优化能力。
+( b) 信道选择概率图
+
+利用量子自旋门来演化量子解的量子态，并通过
+映射将量子态映射到正常状态，利用个体过去的
+历史信息来完成个体的进化，加速超参数最优解
+的搜索速度。 与传统的启发式算法相比，他具有
+更快的收敛速度和更高的收敛精度，并能很好地
+跳出局部最优解。
+
+3．3
+
+基于时、频域联合决策技术
+时频信息的利用是通信抗干扰中最重要的手
+［25］
+
+段之一。2019 年，PEI
+
+3．2
+
+( c) 网络间聚合传输成功概率图
+
+化目标，将决策问题表述为马尔可夫决策过程，提
+出了一种基于 Q －learning 的信道选择和传输时长
+
+图4
+
+调度算法。
+
+聚合模型的训练效果
+
+基于编码、调制域的多域决策技术
+2021 年，对 于 低 延 迟 视 频 传 输 的 抗 干 扰 问
+［21］
+
+题，XIAO
+
+以长期累积吞吐量为优
+
+使用深度强化学习，根据信号强度指
+
+文献［26 － 27］都关注了历史时隙间的频谱差
+异，并且在设计即时奖励时考虑了策略调整成本，
+前者使用 ＲNN 替代了第一全连接层，以理解之前
+
+标、视频包的误码率、接收到的干扰功率和缓冲区
+
+改进的状态空间信息。 仿真结果表明，与传统的
+
+排队长度来选择压缩编码率、调制编码方案、发射
+
+基于 CNN ( Convolutional Neural Network) 的 深 度
+
+信道和功率。作者在 DNN 架构使用四层全连接
+
+强化学习抗干扰方法相比，改进后的方法可以获
+
+网络取代了深度 Q 网络中的卷积神经网络，可以
+
+得更好的性能和更低的计算复杂度。后者更进一
+
+降低视频流方案的计算复杂度，并通过评估策略
+
+步，为了表示环境状态，设计了二维时频空谱矩
+
+熵以 避 免 选 择 局 部 最 优 策 略。 同 年，UAV 通
+
+阵，将 LSTM 层引入深度强化学习网络记忆了历
+
+［22］
+
+信
+
+中使用了强化学习来决定视频压缩量化参
+
+数、信道编码速率、调制和功率控制策略。该方案
+
+史信息。
+此外，深度学习与迁移学习的结合也被使用
+［28］
+
+根据观察到的视频任务优先级、无人机控制器信
+
+于跳频序列抗干扰，2023 年，ZHU
+
+道状态和接收到的干扰功率，应用强化学习选择
+
+跳频序列的智能接收方案，将时频分析与深度学
+
+无人机视频压缩和传输策略。
+
+习相结合，实现了跳频序列的智能估计。 将可压
+
+提出了一种
+
+2022 年，潘筱茜［23］ 等联合了调制编码域、功
+
+缩提取的 CNN 与 GＲU 相结合，提高了网络的特
+
+率域、频域进行抗干扰决策，使用基于剪裁的近端
+策略优化 ( Proximal Policy Optimization － Clip，PPO
+
+征提取和表达能力。针对具有不同跳频集的通信
+
+－Clip) 算法，在包含信道切换、功率控制、改变调
+
+明，该方法具有较强的泛化能力和鲁棒性，智能接
+
+制编码方案( Modulation and Coding Scheme，MCS)
+
+收的误码率性能接近理想条件下的接收性能。多
+
+的动作空间中求解最优策略。该方法通过使用小
+
+域通信抗干扰决策技术优缺点对比如表 2 所示。
+
+系统，进一步提出了迁移学习方案。 仿真结果表
+
+电子信息对抗技术·第 40 卷
+
+高伟杰，谢世珺，韩
+
+2025 年 3 月第 2 期
+
+表2
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+多域智能抗干扰决策技术综述
+
+多域通信抗干扰决策技术对比
+
+95
+
+明，与 DDQN 和 DQN 方案相比，所提出的联邦深
+度强化学习方案的可达率分别提高了 19．39% 和
+
+作用域
+
+优点
+
+缺点
+
+频功联合
+
+多信道博弈
+能力强
+
+每跳频功同时
+控制难度大
+
+23．85%。2023 年，YUAN［35］ 将 可 重 构 智 能 表 面
+
+时频联合
+
+灵活性高
+
+时间精度要求高、
+同步难度大
+
+调制编码
+联合
+
+数据吞吐
+量高
+
+调制编码匹配度要求高、
+对信道质量要求高
+
+域联合抗干扰，使用双延迟深度确定性策略梯度
+( Twin Delayed Deep Deterministic，TD3) 学习 ＲIS
+
+( Ｒeconfigurable Intelligent Surface，ＲIS) 加入了多
+
+配置，并采用赢者通吃的策略来评估奖励，从而减
+少了行动空间。 该方法将连续的 ＲIS 配置从用
+
+除了 3．1 ～ 3． 3 节提到的几种常见联合角度
+
+户、数据流、子信道和调制编码模式的离散选择中
+［36］
+解耦，并最大化了求和速率。同年，YUAN 等针
+
+外，还有以下三作用域或更多联合决策的研究成
+［29］
+果。2018 年，HAN 将路由选择、信道分配和功
+
+对正 交 频 分 复 用 ( Orthogonal Frequency Division
+Multiplexing，OFDM) 系统的抗干扰问 题，将 所 有
+
+率控制的联合问题表述为干扰者领导的 Stackelberg 博弈。用户选择最优节点和信道，调整发射
+功率以满足需求。作者提出了一种基于 Q － learn-
+
+子载波划分为子带，结合自适应调制与编码技术，
+采用子带和调制联合抗干扰决策方案，使发射机
+
+3．4
+
+其他联合决策技术
+
+ing 的跨层算法来获取 SE。2019 年，DOU［30］研究
+
+能够选择最优的子带和传输速率。作者提出了一
+种基于上置信度界的 Q － learning 抗干扰算法，用
+
+了物联网节点低功耗、带宽受限时的资源分配问
+题，提出了联合逐步极值递归 ( Joint Stepwise Ex-
+
+于获得联合子带和传输速率选择策略。仿真结果
+表明，该算法具有较快的速度和较高的平均吞吐
+
+tremal Ｒecursion，JSEＲ) 算法来确定目标函数的次
+
+量。
+
+优解，求解由子载波分配和联合扩时码功率分配
+［31］
+两步完成。 同年，PENG 等在无人机抗干扰通
+信中使用改进的 Q － learning 模型联合考虑了频
+
+频功联合适用于频率和功率干扰较复杂的环
+境，其优点在于多信道博弈能力强。 时频联合适
+
+率、移动轨迹和天线角度优化。 作者引入成本控
+制因子，限制了无人机动作的大幅改变，更加贴近
+［32］
+
+现实对抗情况。NGUYEN 等联合考虑环境反
+向散射、能量收集和速率自适应技术来对抗智能
+
+用于时域和频域干扰同时存在的情况，具有适应
+多种干扰的优势，但需要提取历史信息特征。 编
+码调制域联合抗干扰通过优化编码和调制方式提
+高系统抗干扰性能，适用于编码调制域上存在潜
+
+和无功干扰器。 当信道受到干扰时，发射机可以
+
+在干扰的环境，其优势在于可根据干扰特性选择
+适当的编码调制方式。
+
+利用干扰信号环境后向散射通信技术传输信息或
+从干扰信号中获取能量，或者选择调整传输速率
+
+4
+
+来主动传输数据。
+2022 年，PU［33］提出一种基于三维 Q －learning
+
+多域联合决策实质上是在预设范围内，对于
+不同干扰寻找最优抑制方法。传统决策算法研究
+
+的多参数抗干扰方法。 系统通过学习信道、时隙
+和干扰功率的变化规律，引导发射机在每个时隙
+
+集中于遗传算法等启发式算法以及支持向量机等
+优化算法。然而，由于传统方法无法自动设计提
+
+选择最优信道和功率，达到最优决策精度和时隙
+利用率的效果。
+
+取特征等问题，多域智能干扰的发展对传统决策
+算法提出了严峻挑战。
+
+5G 异构网络面临着来自具有高度动态性的
+
+近年来，发展迅速的深度强化学习技术逐渐
+
+恶意干扰者的攻击，尤其带来了对求解速度的高
+［34］
+要求。2022 年，SHAＲMA 提出了一种基于毫米
+波和 Sub － 6 GHz 两层 5G HetNets 的联邦深度强
+
+成为多域智能抗干扰决策任务的关键技术研究热
+点。深度强化学习结合了深度学习的特征提取能
+
+化学习抗干扰技术。为了解决干扰下波束形成和
+功率分配的联合优化问题，作者利用双深度 Q 网
+络与联邦学习和竞争架构加强性能。仿真结果表
+
+多域智能决策关键技术剖析
+
+力和强化学习的环境交互优化决策能力，能够满
+足智能化、动态化和实时性的要求，已逐渐成为多
+域智能抗干扰决策的关键技术。
+目前基于深度强化学习的智能抗干扰决策方
+
+高伟杰，谢世珺，韩
+
+96
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+多域智能抗干扰决策技术综述
+
+网址: eiwt．swiee．com
+邮箱: eiwt@ cetc．com．cn
+
+法，按照策略优化方式的不同，可以分为基于价
+值、基于策略以及价值 － 策略结合三类，三类方法
+
+通信决策进行了探讨。多域联合的抗干扰方法在
+无线通信中得到了广泛的关注，但仍有许多问题
+
+对比如表 3 所示。
+
+需要解决。以下是未来的几个研究方向:
+( 1) 挖掘信号空间全域性能: 目前多域协同
+
+表3
+
+基于 DＲL 抗干扰决策方法性能对比分析
+
+方法
+
+代表性
+算法
+
+收敛性
+
+离散 /
+连续
+
+稳定性
+
+基于价值
+
+DQN
+
+较差
+
+离散
+
+一般
+
+基于策略
+
+PPO
+
+较好
+
+连续
+
+较差
+
+价值 －
+策略结合
+
+TD3
+
+一般
+
+连续
+
+较好
+
+( 1) 基于价值。基于价值的方法通过选择价
+值函数中价值最大的动作来进行动作决策。基于
+价值迭代的方法适用于不连续的、离散的环境，不
+适合动作集合规模庞大、动作连续的场景。
+如文献［18］，使用了 PDDQN，在 DQN 的基础
+上改善了经验回放机制的使用，通过价值函数的
+选择间接优化了功率分配和跳速的执行策略。
+( 2) 基于策略。基于策略的方法直接使用神
+经网络拟合策略函数，通过定义最大化累积回报，
+计算策略梯度来最大期望总奖励。 相较而言，基
+
+抗干扰研究多集中在时域、频域、功率域、编码域、
+调制域等，抗干扰策略空间仍然较为有限，可以考
+虑如何更好地与空域、极化域抗干扰手段协作。
+( 2) 增强信道空间、语义空间作用域协同能
+力: 目前信道空间中能够实现信道控制的基于可
+重构智能超表面天线技术、语义空间中目标突破
+香农极限的语义通信方兴未艾，信道空间、信号空
+间和语义空间的跨空间多域抗干扰技术是从智能
+抗干扰向“N + 1”维内生抗干扰思路转变的体现。
+( 3) 提高多域协同耦合程度: 在保留各域单
+独调控自由度的前提下，需要通过提高耦合程度，
+促进多域协作水平提高，突破传统方法理论性能。
+参考文献:
+［1 ］ MITOLA J，MAGUIＲE G Q． Cognitive radio: making
+software radios more personal ［J］． IEEE Personal
+1999，
+6( 4) : 13－18．
+Communications，
+
+于策略的方法具有策略参数化简单、收敛速度快
+的优点，适用于连续或者高维动作空间。
+
+［3 ］ 李少谦，程郁凡，董彬虹，等．智能抗干扰通信技术
+
+如文献［23］，使用基于剪裁的近端策略优化
+技术，直接对决定信道、功率和调制编码方式的策
+
+［4 ］ 李明，任清华，吴佳隆． 基于有限零和博弈和变换
+
+2012，
+38( 1) : 1－4．
+研究［J］．无线电通信技术，
+域优选 的 智 能 抗 干 扰 策 略 研 究［J］． 信 号 处 理，
+
+略梯度函数进行调整，而不是改变值函数来影响
+策略函数的映射。
+( 3) 基于价值 －策略结合。 此类方法中，智能
+
+［5 ］ ZHANG X，WANG H，XU Y，et al． Put others before
+
+体会根据策略做出动作，而价值函数会对做出的
+动作给出价值评价，从而加速学习过程，取得更好
+
+Communications，
+2021，
+18( 11) : 168－181．
+
+的效果。这种方法的优点是可以处理连续动作空
+间的问题，并且可以通过调整策略和价值函数的
+学习速率来平衡探索和利用。缺点是需要同时学
+习策略和价值函数，增加了学习的复杂性。
+
+2020，
+36( 8) : 1253－1262．
+itself: a multi － leader one － follower anti － jamming
+Stackelberg game against tracking jammer［J］． China
+［6 ］ FOUＲATI F，ALOUINI M S．Artificial intelligence for
+satellite communication: a review［J］． Intelligent and
+Converged Networks，
+2021，
+2( 3) : 213－243．
+［7 ］
+
+LIANG F，SHEN C，YU W，et al． Towards optimal
+power control via ensembling deep neural networks
+
+如文献［35］，使用了 TD3 模型，其内同时包
+含了一重行动网络和双重评价网络，行动网络是
+
+［J］．IEEE Transactions on Communications，2019，68
+
+基于策略的，而评价网络是基于价值的。 通过延
+迟更新机制，使得评价网络的多次更新能够降低
+
+［8 ］ LIANG F，SHEN C，YU W，et al．Power control for in-
+
+最大化造成的过估计影响。
+
+( 3) : 1760－1776．
+terference management via ensembling deep neural
+networks［C］/ /2019 IEEE / CIC International Conference on Communications in China ( ICCC ) ． Chang-
+
+5
+
+总结与讨论
+本文从不同作用域的角度对智能通信抗干扰
+
+chun: IEEE，
+2019: 237－242．
+［9 ］ 何雨桐，朱立东，施文军．基于 GＲU 神经网络的自
+适应跳频技术研究［J］． 无线电通信技术，2022，48
+
+电子信息对抗技术·第 40 卷
+
+高伟杰，谢世珺，韩
+
+2025 年 3 月第 2 期
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+多域智能抗干扰决策技术综述
+
+( 6) : 1074－1079．
+［10］ LICHTMAN M，ＲEED J H．Ｒeinforcement learning for
+
+97
+
+［20］ QUAN Z，NIU Y，PENG X，et al．Intra－domain knowledge reuse assisted reinforcement learning for fast anti
+
+reactive jamming mitigation［J］． Journal of Cyber Se-
+
+－jamming communication［J］． IEEE Transactions on
+
+curity and Mobility，
+2014，
+3( 2) : 213－230．
+
+Information Forensics and Security，2023，18: 4707 －
+
+［11］ SLIMENI F，SCHEEＲS B，CHTOUＲOU Z，et al． Jam-
+
+4720．
+
+ming mitigation in cognitive radio networks using a
+
+［21］ KAFLE S，JAGANNATH J，KANE Z，et al． Generali-
+
+modified Q－learning algorithm［C］/ /2015 Internation-
+
+zation of deep reinforcement learning for jammer－re-
+
+al Conference on Military Communications and Infor-
+
+silient frequency and power allocation［J］．IEEE Com-
+
+mation Systems( ICMCIS) ．Cracow: IEEE，
+2015: 1－7．
+
+munications Letters，
+2023，
+27( 7) : 1789－1793．
+
+［12］ 宋佰霖，许华，蒋磊，等． 一种基于深度强化学习的
+
+［22］ XIAO Y，XIAO L，LV Z，et al． Learning －based low －
+
+通信抗干扰智 能 决 策 方 法［J］． 西 北 工 业 大 学 学
+
+latency VIoT video streaming against jamming and in-
+
+2021，
+39( 3) : 641－649．
+报，
+
+terference［J］．IEEE Wireless Communications，2021，
+
+［13］ XU Y F，XU Y H，DONG X，et al． Convert harm into
+
+28( 4) : 12－18．
+
+benefit: a coordination－learning based dynamic spec-
+
+［23］ XIAO L，DING Y，HUANG J，et al． UAV anti － jam-
+
+trum anti － jamming approach［J］． IEEE Transactions
+
+ming video transmissions with QoE guarantee: a rein-
+
+on Vehicular Technology，2020，69 ( 11 ) : 13018 －
+
+forcement learning－based approach［J］． IEEE Trans-
+
+13032．
+
+2021，
+69( 9) : 5933－5947
+actions on Communications，
+
+［14］ ZHOU Q，LI Y，NIU Y．Intelligent anti－jamming com-
+
+［24］ 潘筱茜，张姣，刘琰，等． 基于深度强化学习的多域
+
+munication for wireless sensor networks: a multi － a-
+
+联合干扰规避［J］．信号处理，2022，38( 12) : 2572－
+
+gent reinforcement learning approach［J］．IEEE Open
+2021，
+2: 775－
+Journal of the Communications Society，
+784．
+
+2581．
+［25］ GAO H Y，LIU T H，ZHANG Z Y，et al．Evolutionary
+neural network based on quantum arithmetic optimiza-
+
+［15］ JIA L，XU Y，SUN Y，et al．A multi－domain anti－jam-
+
+tion algorithm for adaptive anti － jamming decision
+
+ming defense scheme in heterogeneous wireless net-
+
+［C］/ /2023 11th International Conference on Intelli-
+
+works［J］．IEEE Access，
+2018，
+6: 40177－40188．
+［16］ ZHANG X B，WANG H，ＲUAN L，et al． Joint chan-
+
+gent Computing and Wireless Optical Communications
+( ICWOC) ．Chongqing: IEEE，
+2023: 31－37．
+
+nel，power and bandwidth optimization for anti －jam-
+
+［26］ PEI X F，WANG X M，YAO J N，et al．Joint time－fre-
+
+ming communications: a multi－agent Q －learning ap-
+
+quency anti － jamming communications: a reinforce-
+
+proach［C］/ /2021 13th International Conference on
+
+ment learning approach［C］/ /2019 11th International
+
+Wireless Communications and Signal Processing
+
+Conference on Wireless Communications and Signal
+
+( WCSP) ．Changsha: IEEE，
+2021: 1－6．
+
+Processing( WCSP) ．Xi'an: IEEE，
+2019: 1－6．
+
+［17］ LI Y Y，XU Y T，WANG X M，et al． Power and fre-
+
+［27］ CHANG X，LI Y，ZHAO Y，et al． An improved anti－
+
+quency selection optimization in anti － jamming com-
+
+jamming method based on deep reinforcement learn-
+
+munication: a deep reinforcement learning approach
+
+ing and feature engineering［J］． IEEE Access，2022，
+
+［C］/ /2019 IEEE 5th International Conference on
+Computer and Communications ( ICCC ) ． Chengdu:
+［18］
+
+10: 69992－70000．
+［28］ LIU S Y，LI W，CUI L，et al． Flexible channel access
+
+IEEE，
+2019: 815－820．
+
+against unknown dynamic jamming attack: a reinforce-
+
+LI X，CHEN J，LING X，et al． Deep reinforcement
+
+ment learning approach［C］/ /2023 IEEE / CIC Inter-
+
+learning － based anti － jamming algorithm using dual
+
+national Conference on Communications in China( IC-
+
+action network［J］． IEEE Transactions on Wireless
+Communications，
+2022，
+22( 7) : 4625－4637．
+
+CC) ．Dalian: IEEE，
+2023: 1－6．
+［29］ ZHU J W，WANG A Q，WU W，et al．Deep－learning－
+
+［19］ WANG Ｒ D，WANG S L，ZHANG W．Joint power and
+
+based recovery of frequency － hopping sequences for
+
+hopping rate adaption against follower jammer based
+
+anti－ jamming applications［J］． Electronics，2023，12
+
+on deep reinforcement learning［J］． Transactions on
+Emerging Telecommunications Technologies，2023，34
+( 2) : 1－10．
+
+( 3) : 496．
+［30］ HAN C，NIU Y．Cross－layer anti－jamming scheme: a
+hierarchical learning approach ［J］． IEEE Access，
+
+高伟杰，谢世珺，韩
+
+98
+
+晨，熊锦添，梁
+
+豪，凌
+
+耀
+
+多域智能抗干扰决策技术综述
+
+2018，
+6: 34874－34883．
+［31］ DOU Z，SI G，LIN Y，et al．An adaptive resource allo-
+
+网址: eiwt．swiee．com
+邮箱: eiwt@ cetc．com．cn
+
+2022: 205－210．
+Beijing: IEEE，
+［35］ SHAＲMA H，KUMAＲ N，TEKCHANDANI Ｒ．Mitiga-
+
+cation model with anti－jamming in IoT network［J］．
+
+ting jamming attack in 5G heterogeneous networks: a
+
+2019，
+7: 93250－93258．
+IEEE Access，
+
+federated deep reinforcement learning approach［J］．
+
+［32］ PENG J，ZHANG Z，WU Q，et al．Anti－jamming com-
+
+IEEE Transactions on Vehicular Technology，
+2022，
+72
+
+munications in UAV swarms: a reinforcement learning
+
+( 2) : 2439－2452．
+
+approach［J］．IEEE Access，
+2019，
+7: 180532－180543．
+
+［36］ YUAN X，HU S，NI W，et al．Joint user，channel，mod-
+
+［33］ HUYNH N V，NGUYEN D N，HOANG D T，et al．
+
+ulation － coding selection，and ＲIS configuration for
+
+“Jam me if you can: ”defeating jammer with deep du-
+
+jamming resistance in multiuser OFDMA systems［J］．
+
+eling neural network architecture and ambient back-
+
+IEEE Transactions on Communications，2023，71
+
+scattering augmented communications［J］．IEEE Jour-
+
+( 3) : 1631－1645．
+
+nal on Selected Areas in Communications，2019，37
+( 11) : 2603－2620．
+
+［37］
+
+YUAN X，YU L，LI Y，et al． Joint sub － band and
+transmission rate selection for anti － jamming non －
+
+［34］ PU Z M，NIU Y T，ZHANG G L． A multi－parameter
+
+contiguous orthogonal frequency division multiplexing
+
+intelligent communication anti － jamming method
+
+system: an upper confidence bound based reinforce-
+
+based on three － dimensional Q － learning［C］/ /2022
+
+ment learning approach ［J］． Electronics，2023，12
+
+IEEE 2nd International Conference on Computer
+
+( 21) : 1－10．
+
+Communication and Artificial Intelligence ( CCAI ) ．
+
+

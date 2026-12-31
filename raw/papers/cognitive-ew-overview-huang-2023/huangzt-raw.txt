@@ -1,0 +1,1794 @@
+第 45 卷 第 5 期
+2023 年 10 月
+
+国 防 科 技 大 学 学 报
+JOUＲNAL OF NATIONAL UNIVEＲSITY OF DEFENSE TECHNOLOGY
+
+doi： 10． 11887 / j． cn． 202305001
+
+Vol． 45 No． 5
+Oct． 2023
+
+http： / / journal． nudt． edu． cn
+
+认知电子战综述
+1，
+2
+黄知涛 ，王
+
+*
+
+翔 ，赵雨睿
+1
+
+1
+
+（ 1． 国防科技大学 电子科学学院，湖南 长沙 410073； 2． 国防科技大学 电子对抗学院，安徽 合肥 230037）
+摘
+
+要： 认知电子战通常被定义为以具备认知性能的电子战装备为基础，注重自主交互式的电磁环境学
+
+习能力与动态智能化的对抗任务处理能力的电子战形态。自其被首次提出以来，以其感知准、推理强、决策
+快的优势备受国内外研究学者广泛关注。随着人工智能新理念、新技术、新应用的不断涌现，认知电子战步
+入崭新的发展阶段。为捕捉其未来发展方向，从人工智能角度出发，总结并丰富了认知电子战概念内涵，梳
+理认知电子战的发展脉络及外国典型项目，搭建认知电子战系统框架及架构，
+从感知、
+判断、
+决策等方面对认知
+电子战关键技术进行了全面系统综述，
+并总结了认知电子战面临的挑战和发展趋势。
+关键词： 认知电子战； 电子战； 人工智能
+中图分类号： TN97
+
+文献标志码： A
+
+开放科学（ 资源服务） 标识码（ OSID） ：
+
+文章编号： 1001 － 2486（ 2023） 05 － 001 － 11
+
+■■
+
+■听 ■
+与
+■语
+音 作■
+■聊 者
+■
+互
+■科 动■
+研 ■
+■■
+■
+
+Overview of cognitive electronic warfare
+HUANG Zhitao1，2 ，WANG Xiang1 ，ZHAO Yurui1
+（ 1． College of Electronic Science and Technology，National University of Defense Technology，Changsha 410073，China；
+2． College of Electronic Engineering，National University of Defense Technology，Hefei 230037，China）
+Abstract： Cognitive electronic warfare is usually defined as a form of electronic warfare that is based on electronic warfare equipment with
+cognitive performance and focuses on autonomous interactive electromagnetic environment learning capability and dynamic intelligent confrontation
+task processing capability． Since it was first proposed，it has attracted extensive attention from researchers and scholars at home and abroad for its
+advantages of accurate perception，strong reasoning and fast decision-making． With the continuous emergence of new concepts，technologies and
+applications of artificial intelligence，cognitive electronic warfare has stepped into a brand new stage of development． In order to capture its future
+development direction，the connotation of the concept of cognitive electronic warfare was summarized and enriched from the perspective of artificial
+intelligence，the development of cognitive electronic warfare and typical foreign projects were sorted out，the framework and architecture of cognitive
+electronic warfare system was built，a comprehensive and systematic review of the key technologies of cognitive electronic warfare was conducted
+from the aspects of perception，judgment，decision-making，etc． ，and the challenges and development trends of cognitive electronic warfare were
+summarized．
+Keywords： cognitive electronic warfare； electronic warfare； artificial intelligence
+
+电子战是争夺制电磁权的关键，其旨在利用
+电磁能、定向能等实现对电磁频谱的控制 ，包括掌
+
+态，具备推理、学习等认知能力，能够对未知的目
+标和环境进行分析并自主做出有效的对抗决策 。
+
+握、攻击敌方电子信息系统和电子系统等 ，以及保
+［1］
+护己方电子信息系统和电子系统等 。 电子战
+
+催生电子战形态改变的关键因素是人工智能
+技术的蓬勃发展。 在 20 世纪 70 年代时期，电子
+
+的发展经历了三个演变过程，即传统电子战、自适
+应电子战以及认知电子战。传统电子战是指采用
+
+战系统高度依赖以特征工程为主导的专家系统 。
+进入 21 世纪以来，数据规模和算力的急剧增加促
+
+预置的干扰方式破坏敌方雷达、通信等电子信息
+系统的正常工作； 自适应电子战则是融合自适应
+
+使以深度学习等为代表的人工智能学习模型不断
+涌现，电子战系统中的关键算法从特征工程走向
+
+技术，使电子战系统具备适应电磁环境变化的能
+力； 而认知电子战则代表了电子战演变的最新形
+
+机器学习。自今年以来，以生成式大语言模型为
+代表的新一代人工智能技术突起，为认知电子战
+
+*
+
+收稿日期： 2023 － 06 － 30
+基金项目： 国家自然科学基金面上资助项目（ 62271494）
+作者简介： 黄知涛（ 1976—） ，男，湖北荆州人，教授，博士，博士生导师，E-mail： huangzhitao@ nudt． edu． cn；
+王翔（ 通信作者） ，男，福建福州人，副教授，博士，硕士生导师，E-mail： christopherwx@ 163． com
+
+· 2·
+
+国防科技大学学报
+
+第 45 卷
+表1
+
+的发展提供了进一步的机遇。
+美国最先意识到人工智能技术给电子战发
+展带来的机遇 。 从 2008 年起 ，美军以提高电子
+
+Tab． 1
+
+战装备认 知 能 力 为 核 心 ，陆 续 启 动 和 开 展 了 多
+［2］
+个认知 电 子 战 项 目 的 研 究 。 中 国 从 2013 年
+
+年份 文献
+
+本文结合人工智能领域的最新研究进展，对
+认知电子战系统从概念内涵、典型项目、系统架
+
+自适应对抗—感知”的不断循环过程，同时
+2010 ［6］
+
+认知电子战概念
+
+也是将先验知识和经验进行运用和更新的
+智能化过程，也是通过组网与其他领域和
+系统进行信息共享并自适应地做出决策的
+分布式协同工作过程
+认知电子战是一种在软件无线电技术基础
+上实现的智能化、网络化（ 知识共享） 、多功
+
+能电子战理念，除可以对抗传统电子信息
+2014 ［7］ 系统以外，还可以对抗新兴的认知电子信
+息系统（ 认知无线电台、认知网络、认知雷
+达等） 。其核心技术包括软件无线电技术、
+
+构、关键技术与未来挑战五个方面进行全面总结
+及深入分析，进而为领域研究垫下基石。
+
+1
+
+定义
+认知电子战的过程是一个“感知—学习—
+
+随着人工智能技术的快速发展，学术界对认
+知这一概念已经迈进了崭新的阶段。 因此，重新
+梳理认知电子战的发展脉络，剖析其核心技术原
+理，进一步捕捉其发展趋势就显得尤为重要 。
+
+Summary of the definition of cognitive
+
+electronic warfare at home and abroad
+
+开始跟踪 研 究 认 知 电 子 战 技 术 ，主 要 团 队 包 括
+中国电子科技集团公司第三十六研究所的杨小
+［3］
+牛院 士 团 队 、军 事 科 学 院 的 王 沙 飞 院 士 团
+［4］
+队 等。
+
+国内外认知电子战定义总结
+
+机器学习技术、行为建模技术等
+认知电子战技术，有望使电子战在威胁系
+2016 ［8］
+
+传统电子战系统主要基于人工经验知识，缺
+乏足够的自学习能力，长期面临着“新型电磁目
+
+统面前领先一步，这些系统在更宽的带宽
+上运行，并具有比上一代威胁好得多的射
+频敏捷性
+认知电子战是以具备认知性能的电子战装
+
+标”“未知目标难以识别”“难以生成干扰措施 ”
+“对抗效果难以评估 ”等问题。 新一代雷达、通信
+
+备为基础，注重自主交互式的电磁环境学
+2018 ［4］ 习能力与动态智能化的对抗任务处理能力
+
+等电子信息系统正在向智能化方向发展，急需电
+子战系统提升智能化水平，实现“以智对智 ”。 认
+
+知”向机器“自动认知”升级
+
+知电子战正是在这个背景下应运而生，其具备对
+电磁环境和辐射源目标深层次的“认知 ”能力，能
+够在极短的时间内自主地生成最佳对抗策略 ，通
+［5］
+过实时在线评估对抗效果不断优化对抗策略 。
+1． 1
+
+的电子战作战行 动，是 电 子 战 从“人 工 认
+
+认知电子战将人工智能与电子战技术相结
+2021 ［5］
+
+先进电磁目标的精准感知能力和敏捷对抗
+能力
+
+定义与内涵
+
+目前，国内外对认知电子战尚未有统一的定
+，
+义 研究人员先后给出过不同定义，总结如表 1 所
+
+合，目的是提高电子战系统对复杂环境下
+
+认知电子战技术旨在改进电子战系统的工
+作模式，发展具有认知能力的自适应电子
+2022 ［9］
+
+战技术。目前以提高电子战系统智能化水
+平为核心，具备自主感知、实时反应、精准
+
+示。虽然不同研究人员对认知电子战定义的侧重
+不同，但是核心都在强调对环境和目标的自主认
+
+对抗以及在线评估能力的认知电子战技术
+
+知和理解，从而持续实现对目标辐射源的高效干
+扰策略生成与优化。 然而，对目标辐射源究竟要
+
+认知电子战系统可以学习和适应不断变化
+
+认知什么、理解什么，才能有助于高效对抗，这方
+面国内外公开文献都没有深入研究 。
+
+已成为电子战领域的重要发展方向
+
+的环境和敌人战术。这些系统可以使用人
+2023 ［10］ 工智能来分析来自电子传感器和其他来源
+的数据，以检测、跟踪和分类电子信号，并
+
+虽然不同研究人员对认知电子战的定义侧重
+不同，但是核心都在强调对环境和目标的自主认
+
+预测敌方电子战系统的行为
+
+知和理解，从而持续实现对目标辐射源的高效干
+扰策略生成与优化。但是已有定义并未充分考虑
+
+从目标变化程度的角度出发，认知电子战可
+以分为三个层次： 一是当辐射源目标信号参数以
+
+目标不同特性给认知以及策略优化带来的差异
+性。综合已有研究成果，并结合人工智能的新发
+
+及工作模式不变或者缓慢变化时，认知电子战核
+
+展，本文结合不同目标变化特性详细阐述不同等
+级的认知电子战。
+
+心是如何基于尽可能少的侦测数据做出高效决
+策； 二是当辐射源目标信号采用事先设定的规则
+实现变化时，认知电子战的核心是基于历史侦测
+
+第5 期
+
+· 3·
+
+黄知涛，等： 认知电子战综述
+
+数据实现对目标辐射源工作规则的认知，并基于
+认知结果实现干扰策略生成与预测； 三是当辐射
+
+在系统架构研究方面，DAＲPA 资助的“宽带
+传感器系统的处理器重构 ”项目聚焦开发高吞吐
+
+源目标是智能化目标，即其参数或工作模式能够
+自主随环境动态变化时，认知电子战的核心是如
+
+量、流数据处理器，大幅提升硬件反应速度和处理
+能力，为认知电子战提供实时运算平台支持； “射
+
+何基于历史侦测数据和实时侦测数据完成对目标
+智能学习模型的在线认知，实现“以智对智 ”，并
+
+频机器学习系统 ”聚焦研究如何将机器学习等人
+工智能理念与方法应用于射频系统设计 。美国空
+
+形成智能对抗决策模型对目标智能规划模型的
+“先发制人”优势。
+
+军针 对 认 知 电 子 战 面 临 新 威 胁 的 特 点 ，实 施 了
+“电子支援关键试验”项目，试验具有新目标适应
+
+可见，
+认知电子战最大的优势是实现对未知目
+标的认知与对抗。从目标未知属性的角度出发，认
+
+能力的开放式机载电子攻击系统 。
+在应用集成和演示验证方面，美国工业界在
+
+知又可以进一步细分为两个部分： 一是当目标采用
+未知波形时，
+认知电子战需要实现对波形的认知以
+
+DAＲPA 的资助下分别针对雷达对抗、通信对抗等
+
+及最佳干扰波形的生成； 二是当目标采用未知工作
+模式时，
+认知电子战需要实现对目标工作模式规律
+的认知以及针对该模式最佳干扰策略的生成。
+1． 2
+
+能力
+
+认知电子战能够实时感知电磁环境，高效自
+主地调整系统以适应目标和环境的变化，提高系
+统的反应力、精确性和适应水平等综合效能。 结
+合 1. 1 节中的定义与内涵，本文从感知、判断、决
+策三个方面对电子战系统的能力进行描述 。
+一是感知能力，即实现对复杂电磁环境中雷
+达、通信等不同辐射源的精确检测、分析、识别、测
+向定位等能力，并能对辐射源的工作模式进行智
+能分析； 二是判断能力，即实现对敌辐射源行为规
+律的精确建模及异常检测，从较长时间尺度上对
+目标进行深层次认知，并能推断辐射源及所在平
+台的意图的能力； 三是干扰决策能力，即实现最佳
+干扰决策并生成最佳干扰波形，能基于实时评估
+
+开展了验证。在雷达对抗方面，主要代表项目是
+“自适应雷达对抗”项目； 在通信对抗方面，主要代
+表性项目包括“自适应电子战行为学习”“认知干
+扰机”“城市军刀”等。而“极端射频频谱条件下的
+通信”项目则聚焦认知通信防御问题，提高在遭受
+干扰压 制 情 况 下 的 通 信 自 适 应 能 力 和 灵 活 性。
+2022 年，
+美国空军发布的“怪兽”项目是美军公开
+的认知电子战最新项目，其包括了数据框架、硬软
+件架构（ 软件无线电研究） 、多频谱模拟仿真环境、
+可重构的电子攻击处理、实时算法开发、关键技术
+分选、识别、去模糊和跟踪等） 、分布
+重编程（ 检测、
+实现机载认知电子战能力的全面验证。
+式对抗等，
+
+3
+
+认知电子战系统架构
+
+综合国内外研究，认知电子战系统架构一般
+由可重构射频模块、侦察感知模块、干扰生成模
+块、推理学习模块、动态知识库等组成，如图 1 所
+示。可重构射频模块主要负责与电磁环境的交
+
+干扰效果实现干扰策略优化，具备先发致人式、预
+测性干扰能力。
+
+2
+
+典型认知电子战项目
+
+自 2008 年起，美国军方和工业界就陆续启动
+了多个认知电子战项目，分别从关键技术攻关、系
+统架构、应用集成和演示验证等方面推动认知电
+［11］
+子战的发展 。
+在关键技术攻关方面，
+美国海军实施的反应式
+电子攻击措施项目重点聚焦雷达信号探测和分类
+技术，
+用于识别敏捷雷达威胁目标，并计划应用于
+EA － 18G“咆哮者”电子战飞机； 美国国防部建立的
+“算法战跨职能小组”开展基于人工智能的海量光
+电侦察数据态势分析、目标识别、光电对抗等技术
+研究； 美 国 DeepSig 公 司 于 2020 年 开 发 了 一 套
+OmniSIG 人工智能软件，开展信号检测、
+识别、
+推理
+等关键技术验证，
+为动态频谱感知与决策提供支撑。
+
+图1
+Fig． 1
+
+通用的认知电子战系统体系结构
+
+General architecture of cognitive electronic
+warfare system
+
+· 4·
+
+国防科技大学学报
+
+互，包括接收环境中的射频信号与发射干扰信号 。
+侦察感知模块主要负责射频信号接收与智能分析
+识别、信息提取以及辐射源行为分析、意图识别
+等，为对抗决策提供输入依据，同时也为在线干扰
+效果评估提供输入依据； 干扰生成模块主要负责
+对抗策略以及干扰波形的实时生成； 推理学习模
+块为整个系统提供运算条件，支撑离线学习以及
+在线运算等，充当认知电子战系统的大脑； 动态知
+识库存储感知判断得到的目标辐射源波形 、模式
+规律等知识并能够进行动态更新 。认知电子战系
+统的核心特征是通过智能赋能，动态适应电磁环
+
+图2
+Fig． 2
+
+4
+
+第 45 卷
+
+境和目标变化，敏锐发现、精确识别和高效干扰威
+胁目标，并能自适应实现资源动态调度，通过学习
+不断优化策略。
+在系统架构的基础上，认知电子战系统还可
+以进一步根据不同的功能层次进行详细设计与
+划分。
+根据自顶向下的设计原则，采用分层架构将
+认知电子战系统划分为用户层、应用层、算法层、
+数据层和硬件层，如图 2 所示。层次越向上，其抽
+象层次就越面向业务、面向用户； 层次越向下，其
+抽象层次就变得越通用、面向设备。
+
+认知电子战系统的分层架构
+
+Layered architecture of cognitive electronic warfare system
+
+C eq （ ·） 、C non － eq （ ·） 分别代表优化问题中的等式
+
+认知电子战关键技术
+
+限制条件与不等式限制条件，即表示认知电子战
+
+认知电子战的核心是感知能力、判断能力、决
+策能力。考虑到感知、判断、决策每个方面具有不
+
+系统在学习优化控制参数过程中需要遵循的约束
+条件。例如，电子战系统的干扰样式集、侦察与干
+
+同评价方式，认知电子战的效能函数可以表示为
+max U（ m ob （ c ob ） ，m or （ c or ） ，m de （ c de ） ，w）
+
+扰的开窗时间限制等。
+
+c
+
+s． t．
+
+{
+
+C eq （ c ob ，c or ，c de ） = 0
+C non － eq （ c ob ，c or ，c de ） ≥0
+
+（ 1）
+
+其中： m ob 、m or 、m de 分别表示感知、判断、决策三个
+方面的性能指标向量； c ob 、c or 、c de 分别表示感知 、
+判断 、决策三个方面的控制参数 ； U（ ·） 表示系
+
+从每个功能模块的角度出发，效能函数可以
+进一步表示为
+U（ m ob （ c ob ） ，m or （ c or ） ，m de （ c de ） ，w）
+= U［U ob （ m ob （ c ob ） ，w ob ） ，U or （ m or （ c or ） ，w or ） ，
+U de （ m de （ c de ） ，w de ） ，w］
+（ 2）
+其中，U ob （ ·） 、U or （ ·） 、U de （ ·） 分别表示感知、
+
+统效能函数 ，将多个性能指标 m 合成单一标量
+值 ，w 是不同模块对应指标的权重系数 。 通过寻
+
+判断、决策模块的效用函数，U［·］代表三个效用
+函数的耦合函数。下文将从感知、判断、决策三个
+
+找最优的 c ob 、c or 、c de ，使得认知电子战系统的效
+能函数最大化 。m ob 、m or 、m de 等每一个指标的提
+升都应该 会 带 来 认 知 电 子 战 系 统 性 能 的 提 升 ，
+
+4． 1
+
+但是单一的指标提升只能在一定程度范围内提
+升认 知 电 子 战 系 统 的 效 能 ，而 不 能 无 限 提 高。
+
+感知的目标是对截获到的信号进行处理，获
+取信号的基本参数、信号样式、个体身份等信息，
+
+方面分别介绍其涉及的关键技术 。
+4． 1． 1
+
+感知技术
+问题模型
+
+第5 期
+
+黄知涛，等： 认知电子战综述
+
+· 5·
+
+能够为对抗波形生成提供基础参数 。其核心在于
+如何根据不同的需求，构造不同的特征提取模型，
+
+如何应对时间频域尺度差异较大的不同类型信号
+的检测成为亟待解决的难题。
+
+可以表示为
+max U ob （ m ob （ c ob ） ，w ob ）
+
+4． 1． 3
+
+c
+
+s． t．
+
+{
+
+C eq （ c ob ） = 0
+
+（ 3）
+
+C non － eq （ c ob ） ≥0
+
+为了完成对目标的感知任务，需要对接收到
+的信号进行分步骤处理，包含信号检测、测向、信
+号识别、个体识别等，从而实现从复杂电磁环境中
+发现、识别辐射源目标，为后续干扰决策提供目标
+指引。控制参数 c ob 中核心控制变量为特征提取
+函数 f（ ·） ，f（ ·） 在很大程度上决定了感知模块
+的效能。 目前，在认知电子战感知技术研究中，
+f（ ·） 一般采用不同的深度学习模型。 下面分别
+对感知技术中涉及的检测、测向、信号识别和个体
+识别技术进行介绍。
+4． 1． 2
+
+检测技术
+
+测向技术
+
+空 间 信 号 波 达 方 向 （ direction of arrival，
+DOA） 估计，也称为阵列测向，其主要目的是对空
+间某区域目标信源进行精确的测向 。
+经典的 DOA 估计方法，即模型驱动类方法，
+通过预先建立的阵列观测数据与信号角度之间的
+数学模型，计算出相应准则下的信号方向。 该类
+方法需要经过特征值分解、多维搜索、迭代运算等
+计算过程，会产生巨大的计算量，并且当预设模型
+与实际情况不匹配或存在较大偏差时，该类方法
+的性能将会出现急剧恶化甚至完全失效，难以满
+足日益复杂的电磁环境下对测向准确性、实时性
+和稳健性的要求。
+近年来，很多国内外研究者开始引入了机器
+［23 － 24］
+、径 向 基 函
+学习 技 术，如 支 持 向 量 回 归
+［25 － 26］
+
+［27 － 29］
+、
+深度神经网络
+等来解决 DOA 估计
+
+信号检测的目的是从接收的无线电数据中检
+测出潜在的目标信号，是实现认知电子战感知技
+
+数
+
+术的第一步。传统信号窄带检测方法主要分为匹
+［12 － 13］
+、循 环 平 稳 法［14］、特 征 值 检 测
+配滤 波 法
+
+直接基于对数据的学习提取特征与入射角度之间
+的非线性映射关系，可表示为 f（ s） → θ'，对难以建
+
+问题。以机器学习为代表的数据驱动类方法能够
+
+法
+
+和能量检测法四大类。 但是这些经典检
+测方法重点关注的是信号存在性判定问题 ，大都
+
+模的复杂环境具有较强的适应性。 同时，其在线
+测试过程能够被硬件高效地并行实现，在计算效
+
+未对信号参数估计进行研究，而全面准确的信号
+参数获取对于后续盲处理是至关重要的 。
+
+率方面也具备显著优势。但对该类方法的研究目
+前还处于探索阶段，仍然面临着很多问题，如问题
+
+近几年随着深度学习技术的飞速发展和巨大
+性能突破，将其引入宽带信号检测效果十分显著 。
+
+条件理想化、先验信息挖掘不充分、少样本问题以
+及在线学习问题等。
+
+基本思路是以时频图作为输入，预测信号在时频
+图上的边界框和类型； 再将预测的边界框进行简
+
+4． 1． 4
+
+［15 － 18］
+
+单的转换，即可得到信号的起止时间、中心频率、
+带宽以及信号类别等参数。Yuan 等在时频图上
+利用能 量 检 测 方 法 获 取 感 兴 趣 区 域 （ regions of
+interest，ＲoI ） ，然 后 利 用 多 层 卷 积 神 经 网 络
+（ convolutional neural networks，CNN） 组成的分类
+［19］
+
+器对 ＲoI 进行识别以检测 Morse 信号
+
+。 该方
+
+信号识别技术
+
+信号识别是指对接收到的电磁信号进行特征
+测量，识别信号规格或者信号样式，具体包括雷
+达、通信信号的调制方式等。
+目前，智能信号识别算法根据数据预处理阶
+段所使用的信号表示技术可以划分为基于序列表
+示、特征表示、图像表示或它们的组合表示的智能
+信号识别四类方法。
+
+法的性能瓶颈主要在于能量检测在信道环境复杂
+时鲁棒性较差。Prasad 等认为信号检测任务复杂
+
+序列表示是最直观的信号表示，常用的方法
+是使用同相正交 （ inphase and quadrature，IQ） 序
+
+性低 于 通 用 目 标 检 测，因 此 采 用 了 一 个 简 化 的
+Faster Ｒ-CNN 模 型 来 从 含 干 扰 时 频 图 中 检 测
+
+列、幅度相位（ amplitude and phase，AP） 序列和快
+速傅里叶变换 （ fast Fourier transform，FFT） 序列
+
+Wi-Fi信号，并且对模型不同超参数进行了详细讨
+。Zha 等采用单阶段目标检测器从
+
+等 表 示 信 号。 文 献 ［30］ 基 于 相 同 CNN 和
+ＲadioML2016． 10a［31］ 中的相同数据集研究了 IQ
+
+［21］
+宽带时频图中检测多种调制类型的信号 。Li
+等采用 YOLOv3 针对宽带时频图中检测多调制类
+
+序列、AP 序列和 FFT 序列表示对识别性能的影
+响，实际应用中应根据具体的场景和信号特点进
+
+［20］
+
+论和优化
+
+［22］
+
+型信号开展了实验验证
+
+。
+
+随着新体制信号的出现，信号带宽范围大，一
+次通联涉及多种不同突发宽度、多频点、多带宽，
+
+行综合考虑以选择合适的序列表示方法 。
+基于特征表示的智能信号识别算法由传统的
+基于特征提取算法发展而来。它通过提取多个特
+
+· 6·
+
+国防科技大学学报
+
+第 45 卷
+
+征来表示接收信号，再输入深度学习模型完成识
+别。常使用的特征有高阶累积量、瞬时特征、循环
+
+入深度学习模型，以降低训练难度，进而提高 SEI
+系统识别准确率和鲁棒性。
+
+统计量、小波变换特征和近似熵特征等。 因为提
+取的特征数目通常小于接收信号的长度，故可以
+
+4． 2
+
+使用具有较少神经元的简单神经网络 。但也存在
+以下几点不足： 一是信号特征的计算导致额外的
+计算复杂度； 二是需要根据候选信号样式选择适
+当的特征，依赖于专业知识和经验； 三是提取信号
+的某些特征，可能丢失一些关键信息，并影响调制
+识别的性能。
+基于图像表示的智能信号识别算法是在数据
+预处理阶段将接收信号转换为星座图、特征点图
+像、模糊函数图像、眼图、谱相关函数图像等，通过
+图像识别来完成信号识别。
+由于单一一种信号表示方式均存在片面性，
+很难仅利用某一种表示技术完整地表征信号全部
+特性。因此，现有研究中也有考虑使用多个特征 、
+图像或序列的组合来表示接收信号，作为深度学
+习模型的输入用于信号智能识别 。通过综合运用
+多种信号表示，多种表示优势互补，解决了单一表
+示对信号反映不完整的问题，可以提高识别的鲁
+棒性和准确率。
+4． 1． 5 个体识别技术
+
+判断技术
+
+4． 2． 1
+
+问题模型
+
+判断的目标是对感知模型输出的信号基本参
+数、信号样式等特征进行时间维度上建模 ，分析目
+标的行为规律，检测是否异常并识别目标意图，能
+够为对抗策略生成与优化提供支撑 。判断模型的
+效用函数可表示为
+max U or （ m or （ c or ） ，w or ）
+c
+
+s． t．
+
+{
+
+C eq （ c or ） = 0
+C non － eq （ c or ） ≥0
+
+（ 4）
+
+判断过程包括行为建模、异常检测和意图识
+别。其输入为侦察感知模块的输出，包括信号识
+别结果、个体识别结果、信号方向、信号参数等。
+式（ 4） 中的判断模块控制参数 c or 由建模模型
+f Model （ ·） 、异常检测模型 f AD （ ·） 和意图识别模
+型 f IＲ （ ·） 决定。 针对行为建模，当 f Model （ ·） 提
+取的行为描述特征 c Model 足够代表一个目标或者
+事件的真实特征 c Model 时，建模效果越好。 这是一
+个逐渐逼近不断优化的过程。该行为描述特征也
+Ture
+
+能与后续干扰决策进行联合学习 。
+在提取行为描述特征后，通过异常检测计算
+
+特 定 辐 射 源 个 体 识 别 （ specific emitter
+identification，SEI） 技术，又称辐射源指纹识别技
+
+f AD （ ·） 进行判断，根据经验误差设定阈值 ρ 判别
+
+术，是指对接收的电磁信号进行特征测量 ，并根据
+
+是否为异常行为。
+
+已有的先验信息确定产生信号的辐射源的个体识
+别过程。现有 SEI 技术根据特征提取方式可以划
+
+当检测到目标信号波形或工作模式等的异常
+行为后，可以进一步分析并确定其对应的事件或
+
+分为基于特征工程的辐射源个体识别技术与基于
+［32］
+深度学习的辐射源个体识别技术 两大类。 人
+
+意图 Y IＲ ，构建意图识别函数 f IＲ （ ·） 与事件 Y IＲ 作
+对应，即可得到意图识别结果。
+
+工设计指纹特征面临的挑战主要表现在两个方
+面： 一是特征设计函数复杂度较低导致指纹特征
+
+4． 2． 2
+
+表征能力较弱； 二是随着加工工艺不断进步，辐射
+源个体差异日益缩小，同时新体制辐射源信号日
+［32］
+
+益复杂，导致 SEI 特征设计难度显著增加 。
+因此，研究人员提出采用深度学习技术代替
+人工设计指纹特征步骤，即在损失函数的约束下，
+通过不断优化网络结构参数，自动提取有效的指
+［32 － 33］
+
+。根据网
+纹特征，并完成个体身份识别任务
+络输入的数据格式不同，该类技术可以划分为两
+类，即基于原始 IQ 数据的指纹特征提取与基于信
+号变换域的指纹特征提取。 基于原始 IQ 数据的
+指纹特征提取技术的优势在于原始数据无信息丢
+失，可以为深度学习模型提供全部可用的信息 ，但
+却同时带来了冗余信息干扰训练的问题 。针对这
+一问题，部分学者首先将信号映射至变换域再输
+
+行为建模
+
+行为建模是通过对特定辐射源的长期行为观
+察、描述和统计分析，从数据中获取目标的行为描
+述和规律特征。电磁目标行为是指目标面对任务
+需求及外界环境时做出的决策反应 。通过建立电
+磁目标在信号参数和工作状态等方面的行为模
+型，便于对后续的行为进行判别。
+随着智能化认知设备的发展，电磁目标行为
+［34］
+分析相关的研究逐渐兴起 ，相 继 提 出 雷 达 行
+［35］
+
+、电磁辐射源行为学［36］ 等相关概念。 根据
+现有研究，电磁目标行为可分为个体行为和群体
+为
+
+行为。个体行为通常表现为辐射源信号参数的变
+化、所搭载平台运动规律的改变，以及环境因素等
+其他能够引起个体行为发生反应并可被非合作单
+位识别的变化等，例如辐射源扫描方式的改变、电
+磁目标工作时间段的变化等； 群体行为则需要注
+
+第5 期
+
+· 7·
+
+黄知涛，等： 认知电子战综述
+
+重空间相互关系的影响，包括电磁密度、电磁频谱
+占用度的划分，群体阵列的结构构成，以及任务事
+
+息综合提炼、依靠经验数据支持的推理分析和概
+率计算过程。
+
+件的进程等。 要建立庞大的行为知识体系，行为
+建模不仅要包含个体行为和群体行为，还要考虑
+
+由于智能算法在处理复杂大数据的优越表
+现，意图识别的研究已经逐渐从基于模板匹配 、贝
+
+时间粒度、空间粒度的划分。 目前关于电磁目标
+
+叶斯网络
+
+行为建模一般采用人工或机器学习的方法提取行
+为描 述 特 征，也 有 采 用 多 层 级 语 义 建 模 的 方
+
+家知识的传统方法转为深度学习的方法 。因为作
+战意图具有时间关联性，目前意图识别中深度学
+
+［37］
+
+法
+
+，还有学者构建实时动态的频谱行为知识图
+
+谱，利用采集频谱数据中提取的语义与知识进行
+［38］
+建模 。通过行为建模来获得电磁目标的内部
+决策 机 制，进 而 为 后 续 干 扰 策 略 优 化 提 供 基 础
+参数。
+4． 2． 3
+
+异常检测
+
+异常检测就是将被视为正常的活动定义与观
+察到 的 事 件 进 行 比 较，以 识 别 显 著 偏 差 的 过
+［39］
+
+程
+
+。深度学习未发展之前，异常检测分析主要
+［39］
+
+基于统计的方法
+
+。 但随着数据量呈指数型增
+
+长且参数灵活多变，过时的模型导致误报率更高，
+文献［40］证明基于统计的算法在检测图像和序
+列数据集上的异常值方面性能是次优的 。而深度
+学习的方法可以学习大规模数据的深层特征 ，从
+而获得良好的性能。
+以标签数据划分，基于深度学习的异常检测
+可分为有监督、无监督和半监督三类。 有监督的
+异常检测使用标注的正常和异常数据来训练深度
+分类器，尽管相对于传统方法性能有所提高 ，但数
+据类别不平衡，即正类标签的总数远远多于负类
+标签的总数的问题常常导致性能次优。 此外，在
+电子战领域的辐射源行为特征数据通常难以准确
+完善地标注，因此有监督的方法不如无监督或半
+监督的方法有效。无监督的异常检测仅基于数据
+的内在分布特性来区分异常，大多采用聚类的方
+
+［42］
+
+以及隐马尔可夫模型等依靠领域专
+
+习的方法多采用门控循环单元、长短时记忆网络
+等时间序列网络模型。但是考虑到认知电子战中
+决策的时效性，网络模型的快速性同样不可忽视 。
+而且现有方法的参数选择多从信号层面，环境建
+模较为理想化，要构建更为完善的意图识别系统 ，
+还需要综合考虑信号、时间、空间层面，甚至舆论
+层面的各种因素影响。 最终通过不断改进完善，
+在保证准确率和误判代价的前提下，逐步发展为
+［43］
+
+更具先进性的意图预测
+
+。
+
+决策技术
+
+4． 3
+
+决策技术，即干扰决策，其目标是基于感知和
+判断的结果实时生成最佳的干扰策略与波形 。
+4． 3． 1
+
+问题模型
+
+最佳干扰策略的关键是最佳干扰波形序列的
+生成，包括干扰样式、干扰时刻、干扰能量等。 在
+此基础上，根据干扰目标不同状态变化情况 ，对干
+扰效能进行评估，进而优化干扰策略，对后续的干
+扰资源调度进行引导，从而保证干扰持续有效。
+核心 目 标 是 基 于 可 观 测 参 数 向 量 ［o （ 0 ） ，…，
+o（ t） ］（ 如目标信号特征、干扰信号特征、接收机
+状态、环境因素、任务目标等 ） 、不可观测参数向
+量［z（ 0） ，…，z（ t） ］（ 如未知环境因素、未知辐射
+源状态等 ） 和控制参数向量［c（ 0） ，…，c（ t － 1） ］
+（ 如干扰信号 j（ t） 生成参数、干扰模式、发射机参
+
+法。而半监督的异常检测通常采用正类的单类标
+签来分离异常，利用异常数据与正常数据的特征
+
+数、节点部署方式等） 来确定控制参数向量 c（ t） ，
+使得效用函数 U（ t + 1） 最大，目标函数表示为
+
+差异性，在模型训练时学习正类数据特征 ，在测试
+时对包含有正常和异常的数据进行分类，进而识
+
+s（ t） = arg max U（ t + 1）
+
+别出异常数据。
+4． 2． 4 意图识别
+［41］
+
+也被称为目的识别，是通过分析
+目标的部分或所有行动，或者分析其行动导致的
+意图识别
+
+状态或环境变化来识别意图的任务，而行为预测
+更侧重于通过分析历史数据来预测未来的行为 ，
+这是两个相关但不完全相同的概念 。在认知电子
+战中，既要考虑对方意图具备的欺骗性 、动态性以
+及对抗性等诸多特性，同时还要考虑意图误判的
+代价敏感性。识别对方意图是一个由诸多细微信
+
+c（ t）
+
+= ζ（ o（ 0） ，
+…，
+o（ t） ，
+c（ 0） ，
+…，
+c（ t） ，
+z（ 0） ，
+…，
+z（ t） ）
+（ 5）
+其中满足条件的 c（ t） 构成 t 时刻最佳干扰策略
+s（ t） 。
+认知干扰策略生成
+在传统对抗过程中，获取目标信号侦察信息
+
+4． 3． 2
+
+后主要依靠从预设干扰策略库中或凭借经验制定
+干扰策略，选取预存储的干扰波形进行对抗 ，而当
+目标先验缺失、目标信号参数动态变化或出现新
+目标时，传统基于“剧本 ”的对抗方式无法自适应
+地调整干扰策略以完成有效干扰，对抗效果将会
+
+· 8·
+
+国防科技大学学报
+
+被极大地削弱甚至完全失效。
+现有的认知干扰重点是基于侦察中获取的目
+标特征信息进行最优化干扰决策，其能够适应数
+据库中有类似波形对抗策略的未知目标对抗
+问题。
+目前，认知干扰策略生成的主要方法是基于
+强化学习的决策方法。常用的强化学习算法主要
+［44］
+
+包括动态规划、时序差分学习、Q-Learning 等
+
+。
+
+但该类方法实现的前提是实时获取并修正干扰奖
+励函数，而对于快速变化的对抗场景，奖励函数的
+定义本身就是一个难题。 因此，该类方法目前只
+能针对特定缓慢变化目标的干扰任务，当目标信
+号参数快速变化时，仍然难以发挥作用。另外，对
+于多种已有波形组合或者是全新波形的对抗问
+题，一般性的推理和决策也难以找到最优的干扰
+波形。
+认知干扰决策难题在于如何基于对威胁目标
+未知波形的认知实现实时高效对抗策略的优化 。
+［45 － 46］
+、零样本学习技术［47］
+生成式深度学习技术
+［48］
+以及知识 － 数据联合驱动学习技术 的兴起为
+
+解决这个问题提供了新的思路。面对潜在未知目
+标波形，由于学习过程中数据样本的缺失 ，需要融
+合领域知识进行联合驱动，使系统具有对信号的
+“深度”理解能力，进而缩短对未知威胁的干扰反
+应时间，提升电子战系统干扰成功率。
+4． 3． 3 在线效果评估
+传统电子战不能实时评估干扰效果，感知—
+判断—决策—行动环始终是“侦察—干扰 ”的开
+环模式，无法实现“侦察—干扰—侦察 ”的闭环模
+式。闭环对抗要实时获取干扰效果信息，即要能
+够做到基于干扰方的干扰效果评估 。以雷达对抗
+为例，雷达在受到干扰后，在工作模式、行为特征、
+
+第 45 卷
+
+“认知能力”还具有一定的差距，本节将阐述认知
+电子战所面临的挑战与其关键技术发展方向 。
+未来挑战
+
+5． 1
+
+虽然人工智能技术已经在计算机视觉、自然
+语言处理领域得到了广泛应用，但是在与电子战
+结合的过程中依旧面临诸多挑战，主要表现为开
+放性电磁环境带来的变化引起的智能学习过程的
+非鲁棒性。
+一是未知目标。 认知电子战中的信号识别、
+个体识别、行为建模、意图识别等环节都面临着新
+增的未知目标的挑战。 一方面，随着电子信息系
+统的数量与种类不断增加，新的波形层出不穷，信
+号识别与个体识别等任务必须具有开集识别和新
+目标认知能力； 另一方面，不同目标执行的任务多
+导致信号工作模式等更加多样化，未知行为分析
+和意图识别挑战大。
+二是未知环境。现代战场的电磁空间斗争激
+烈，多种电磁信号、干扰和噪声相互交织。 检测、
+测向、信号识别、个体识别等环节均易受到复杂多
+变环境的影响，即复杂多变的电磁环境使平时积
+累的数据分布特性与模型应用时实时接收到的数
+据分布特性存在不同程度的差异，从而导致学习
+训练模型失配，性能大幅度下降。
+三是频谱对抗。现实中大部分侦察活动面临
+着干扰的挑战。干扰技术旨在破坏或掩盖原始信
+号，通常采用高功率、捷变频等手段，使侦察系统
+难以检测和区分所需的信号和干扰信号 。现有列
+装的设备大多依赖于时域或频域分离信号 。如何
+应对时频混叠干扰信号的威胁，保证干扰条件下
+侦察系统的可靠性、稳定性、准确性 （ 即扰中侦 ） ，
+已成为重中之重。
+关键技术发展
+
+信号特征等方面会存在一定的变化 ，主要包括： 工
+
+5． 2
+
+作模式切换如跟踪模式受到干扰后会切换到搜索
+模式，或者采用一些抗干扰措施如频率捷变 、重频
+
+5. 2. 1
+
+抖动、功率管控等。 通过工作模式、行为特征、信
+号特征等的变化能评估雷达受到干扰的效果 。
+
+以针对未知目标进行分析识别，这一过程所涉及
+的关键技术为零样本学习。
+
+目前，在线干扰效果评估是认知电子战领域
+的研究难题。 学术界的研究成果较少，其核心在
+
+零样本学习允许人工智能模型识别以前从未
+见过的目标或概念。 与传统的监督学习不同，模
+
+于构建目标电子系统的状态变化集、状态变化集
+如何与干扰决策过程进行耦合，以及修正干扰目
+
+型从训练实例中学习，只能在它所训练的类别中
+对物体进行分类，零样本允许人工智能模型使用
+
+标奖励函数并共同引导决策过程在线优化 。
+
+语义属性和关系来建模所学的目标 。
+在零样本学习中，模型学习信号数据和特征
+
+5
+
+未来挑战与发展
+
+认知电子战概念自提出以来，已经经历了十
+多年 的 发 展，但 现 有 的 系 统 距 离 真 正 意 义 上 的
+
+基于零样本学习的信号与目标认知
+如前文所述，认知电子战的最大优势在于可
+
+语义信息之间的映射，如信号不同特征描述、信号
+属性的层次和关系。根据这些语义属性为新的未
+知目标预测一个标签。 因此，在认知电子战关键
+
+第5 期
+
+黄知涛，等： 认知电子战综述
+
+技术研究中，面对潜在的未知目标与未知波形 ，需
+要融合关于辐射源信号领域知识进行语义建模与
+关联，实现对未知波形的特征提取。
+5. 2. 2
+
+鲁棒性学习推理
+
+认知电子战技术发展和系统研制离不开多样
+化数据的支撑，这就要求研究人员以及工程师们
+高度重视电子战数据工程问题。 但是，现有研究
+揭示了以深度学习为代表的人工智能模型存在明
+［49 － 50］
+，以对抗样本为代表的攻击技术
+显的脆弱性
+将会制约未来智能化手段部署到电子战装备中的
+安全性。因此，认知电子战模型的鲁棒性和安全
+性不容忽视。 近年来，世界各主要军事强国在智
+能化电磁频谱对抗样本攻防领域的研究飞速
+［51 － 60］
+。
+发展
+自 2019 年始，对抗样本的研究成果开始应用
+于电磁信号领域。Sadeghi 等首次在基于深度学
+
+括机器人、优化和决策。 通过利用群体的集体智
+慧，可以实现卓越的性能并克服传统集中式方法
+的局限性。在认知电子战的背景下，群体智能可
+以增强其分布式感知和通信、自适应和弹性行为、
+合作干扰和欺骗、动态任务分配等能力，大幅提升
+系统适应性、弹性和有效性。
+
+6
+
+认知电子战技术将逐渐成熟并进入应用，不断提
+升电子战在强对抗、快变化电磁环境下的敏捷性
+与整体作战能力。
+
+参考文献（ Ｒeferences）
+［1］
+
+technologies of electronic warfare system ［M］． Beijing：
+Publishing House of Electronics Industry，2014． （ in Chinese）
+［2］
+
+学习模型的各类方法由于缺乏可解释性，极容易
+受到对抗样本攻击的威胁，给模型在复杂电磁环
+境下强对抗场景中的实际应用带来严重安全隐
+患，亟待开展适应对抗样本波形的鲁棒性学习推
+理方法研究。
+5. 2. 3 时频混叠信号实时分离
+在实际对抗过程中，当电子战系统实施干扰
+时，由于干扰信号与目标时频重叠，无法同步开展
+侦察，这就带来两个挑战： 一是无法实时侦测目标
+信号的变化从而及时做出反应，导致认知电子战
+过程无法持续进行； 二是干扰过程中无法侦察到
+目标信号的变化从而直接影响在线效果评估 。因
+
+SU Z，HAN J，LIU F，et al． Ｒesearch on characteristics and
+trends of the development of cognitive EW in the US
+military［J］． Journal of China Academy of Electronics and
+Information Technology，2022，17 （ 11 ） ： 1057 － 1064． （ in
+Chinese）
+［3］
+
+群体智能是一个受社会昆虫群落集体行为启
+发的概念，其中个体代理在本地相互作用以实现
+全球目标。这一概念已成功应用于各个领域，包
+
+张春磊，杨小牛． 认知电子战初探［J］． 通信对抗，2013，
+32（ 2） ： 1 － 4，20．
+ZHANG C L，YANG X N． Elementary study on cognitive
+electronic warfare ［J］． Communication Countermeasures，
+2013，32（ 2） ： 1 － 4，20． （ in Chinese）
+
+［4］
+
+王沙飞，鲍雁飞，李岩． 认知电子战体系结构与技术［J］．
+中国科学（ 信息科学） ，2018，48（ 12） ： 1603 － 1613．
+WANG S F， BAO Y F， LI Y． The architecture and
+technology of cognitive electronic warfare［J］． Scientia Sinica
+（ Informations） ，2018，48（ 12） ： 1603 － 1613． （ in Chinese）
+
+［5］
+
+HAIGH K，ANDＲUSENKO J． Cognitive electronic warfare：
+an artificial intelligence approach ［M］． Boston： Artech
+House，2021．
+
+［6］
+
+DAＲPA． Behavioral learning for adaptive electronic warfare，
+DAＲPA-BAA － 10 － 79 ［Ｒ］． Arlington， USA： Defense
+Advanced Ｒesearch Projects Agency，2010．
+
+［7］
+
+张春 磊，杨 小 牛． 认 知 电 子 战 与 认 知 电 子 战 系 统 研
+究［J］． 中国电子科学研究院学 报，2014，9 （ 6 ） ： 551 －
+555，562．
+
+此，需要开展时频混叠信号实时分离技术研究 ，为
+实现认知电子战过程中的“干扰中侦察 ”以及在
+线效果评估提供实时不断的目标数据 。
+5. 2. 4 分布式认知对抗技术
+
+苏周，韩俊，刘飞，等． 美军认知电子战发展特点和趋势
+研究［J］． 中 国 电 子 科 学 研 究 院 学 报，2022，17 （ 11 ） ：
+1057 － 1064．
+
+人员先后开展各类对抗样本攻击算法在调制识
+别、个体识别等领域的应用。2021 年开始，研究
+
+对真实物理场景的适应能力。
+综上，现有认知电子战关键技术中基于深度
+
+周一宇，安玮，郭福成，等． 电子对抗原理与技术［M］．
+北京： 电子工业出版社，2014．
+ZHOU Y Y， AN W， GUO F C， et al． Principles and
+
+算法带来了重大的安全性问题。 随后，不同研究
+
+人员开始结合真实物理场景，结合领域特有的知
+识，优化对抗样本的生成算法，不断增强对抗样本
+
+总结
+
+随着人工智能理论的高速发展和不断涌现，
+更加先进的机器学习算法和技术将会不断出现 ，
+
+习的无线信号调制识别任务中提出了一种白盒对
+［61］
+抗攻击方法和通用对抗攻击方法 。 结果表明
+对抗攻击可以在极小的扰动下大大降低智能调制
+识别的分类性能，这给使用基于深度学习的识别
+
+· 9·
+
+ZHANG C L， YANG X N． Ｒesearch on the cognitive
+electronic warfare and cognitive electronic warfare system［J］．
+Journal of China Academy of Electronics and Information
+Technology，2014，9（ 6） ： 551 － 555，562． （ in Chinese）
+［8］
+
+KNOWLES J． Ｒegaining the advantage： cognitive electronic
+warfare［J］． Journal of Electronic Defense，2016，39 （ 12 ） ：
+56 － 62．
+
+［9］
+
+安红，张朔，赵耀东，等． 面向认知对抗的学习训练与仿
+真评估 系 统 设 计［J］． 太 赫 兹 科 学 与 电 子 信 息 学 报，
+
+· 10·
+
+国防科技大学学报
+
+2022，20（ 2） ： 133 － 139．
+
+第 45 卷
+
+Letters，2019，26（ 4） ： 642 － 646．
+
+AN H，ZHANG S，ZHAO Y D，et al． Design of learning
+
+［25］ EL
+
+ZOOGHBY
+
+A
+
+H， CHＲISTODOULOU
+
+C
+
+G，
+
+training and simulation evaluation system for cognitive
+
+GEOＲGIOPOULOS M． Performance of radial-basis function
+
+electronic warfare［J］． Journal of Terahertz Science and
+
+networks for direction of arrival estimation with antenna
+
+Electronic Information Technology，2022，20 （ 2 ） ： 133 －
+
+arrays［J］． IEEE Transactions on Antennas and Propagation，
+
+139． （ in Chinese）
+
+1997，45（ 11） ： 1611 － 1617．
+
+［10］ BIS Ｒesearch． Cognitive electronic warfare： the rise of AI and
+ML in modern conflict［EB / OL］． （ 2023 － 01 － 25） ［2023 －
+06
+
+－ 01 ］．
+
+https： / / bisresearch． com / news / cognitive-
+
+electronic-warfare-the-rise-of-ai-and-ml-in-modern-conflicts．
+
+［26］ EL
+
+ZOOGHBY
+
+A
+
+H， CHＲISTODOULOU
+
+C
+
+G，
+
+GEOＲGIOPOULOS M． Antenna array signal processing with
+neural networks for direction of arrival estimation ［C］/ /
+Proceedings of IEEE Antennas and Propagation Society
+
+［11］ ZHOU H J． An introduction of cognitive electronic warfare
+system ［C］/ / Proceedings of International Conference on
+Communications，Signal Processing，and Systems，2020．
+
+International Symposium 1997． Digest，1997．
+［27］ LIU Z M， ZHANG C W， YU P S． Direction-of-arrival
+estimation based on deep neural networks with robustness to
+
+［12］ DIAMANT Ｒ． Closed form analysis of the normalized matched
+filter with a test case for detection of underwater acoustic
+
+array imperfections［J］． IEEE Transactions on Antennas and
+Propagation，2018，66（ 12） ： 7315 － 7327．
+［28］ WU L L，LIU Z M，HUANG Z T． Deep convolution network
+
+signals［J］． IEEE Access，2016，4： 8225 － 8235．
+［13］ SHIN Y，NAM S W，AN C K，et al． Design of a timefrequency domain matched filter for detection of non-stationary
+signals［C］/ / Proceedings of IEEE International Conference on
+
+for direction of arrival estimation with sparse prior［J］． IEEE
+Signal Processing Letters，2019，26（ 11） ： 1688 － 1692．
+［29］ WU L L，LIU Z M，HUANG Z T，et al． Deep neural network
+
+Acoustics，Speech，and Signal Processing，2001： 3585 －
+
+for DOA estimation with unsupervised pretraining ［C］/ /
+
+3588．
+
+Proceedings of 2019 IEEE International Conference on Signal，
+
+［14］ GAＲDNEＲ W A． Exploitation of spectral redundancy in
+cyclostationary signals［J］． IEEE Signal Processing Magazine，
+1991，8（ 2） ： 14 － 36．
+
+Information and Data Processing （ ICSIDP） ，2019．
+［30］ KULIN M，KAZAZ T，MOEＲMAN I，et al． End-to-end
+learning from spectrum data： a deep learning approach for
+
+［15］ ZENG Y H，LIANG Y C． Maximum-minimum eigenvalue
+detection for cognitive radio［C］/ / Proceedings of 2007 IEEE
+18th International Symposium on Personal，Indoor and Mobile
+Ｒadio Communications，2007．
+
+wireless
+
+signal
+
+identification
+
+in
+
+spectrum
+
+monitoring
+
+applications［J］． IEEE Access，2018，6： 18484 － 18501．
+［31］ O'SHEA T J，WEST N E． Ｒadio machine learning dataset
+generation with GNU radio［C］/ / Proceedings of the GNU
+
+［16］ ZENG Y，KOH C L，LIANG Y C． Maximum eigenvalue
+detection： theory and application［C］/ / Proceedings of 2008
+IEEE International Conference on Communications，2008．
+
+Ｒadio Conference，2016．
+［32］ JAGANNATH A，JAGANNATH J，KUMAＲ P S P V． A
+comprehensive
+
+［17］ ZENG Y H，LIANG Y C． Eigenvalue-based spectrum sensing
+
+survey
+
+on
+
+radio
+
+frequency
+
+（ ＲF ）
+
+fingerprinting： traditional approaches， deep learning， and
+
+algorithms for cognitive radio ［J］． IEEE Transactions on
+
+open challenges ［J］．
+
+Communications，2009，57（ 6） ： 1784 － 1793．
+
+109455．
+
+Computer Networks， 2022， 219：
+
+［18］ ZENG Y H，LIANG Y C． Spectrum-sensing algorithms for
+
+［33］ MCGINTHY J M，WONG L J，MICHAELS A J． Groundwork
+
+cognitive radio based on statistical covariances［J］． IEEE
+
+for neural network-based specific emitter identification
+
+Transactions on Vehicular Technology， 2009， 58 （ 4 ） ：
+
+authentication for IoT［J］． IEEE Internet of Things Journal，
+
+1804 － 1815．
+
+2019，6（ 4） ： 6429 － 6440．
+
+［19］ YUAN Y，SUN Z H，WEI Z H，et al． DeepMorse： a deep
+convolutional learning method for blind morse signal detection
+
+［34］ 朱玉萍，王海，路征． 让电磁态势成为制胜战场的新砝
+码［N］． 解放军报，2018 － 02 － 08（ 7） ．
+
+in wideband wireless spectrum［J］． IEEE Access，2019，7：
+
+ZHU Y P，WANG H，LU Z． Make electromagnetic situation
+
+80577 － 80587．
+
+a new weight for winning the battlefield［N］． PLA Daily，
+
+［20］ PＲASAD K N Ｒ S V，D'SOUZA K B，BHAＲGAVA V K． A
+
+2018 － 02 － 08（ 7） ． （ in Chinese）
+
+downscaled faster-ＲCNN framework for signal detection and
+
+［35］ 欧健． 多功能雷达行为辨识与预测技术研究［D］． 长沙：
+
+time-frequency localization in wideband ＲF systems ［J］．
+
+国防科技大学，2017．
+OU J． Ｒesearch on behavior recognition and prediction
+
+IEEE Transactions on Wireless Communications， 2020，
+19（ 7） ： 4847 － 4862．
+
+techniques against multi-function radar ［D］．
+
+［21］ ZHA X，PENG H，QIN X，et al． A deep learning framework
+for signal detection and modulation classification ［J］．
+Sensors，2019，19（ 18） ： 4042．
+［22］ LI Ｒ D， HU J H， LI S Q， et al． Blind detection of
+
+Changsha：
+
+National University of Defense Technology， 2017． （ in
+Chinese）
+［36］ 石荣，肖悦． 行为科学的新分支： 电磁辐射源行为学［J］．
+航天电子对抗，2018，34（ 4） ： 1 － 6．
+
+communication signals based on improved YOLO3 ［C］/ /
+
+SHI Ｒ， XIAO Y． A new branch of behavioral science：
+
+Proceedings of 2021 6th
+
+electromagnetic radiation source behaviorology［J］． Aerospace
+
+International
+
+Conference
+
+on
+
+Intelligent Computing and Signal Processing （ ICSP） ，2021：
+
+Electronic Warfare，2018，34（ 4） ： 1 － 6． （ in Chinese）
+
+［23］ HUANG Z T，WU L L，LIU Z M． Toward wide-frequency-
+
+［37］ 王铃兰． 基于知识的电磁目标行为分析［D］． 成都： 电子
+科技大学，2022．
+
+range direction finding with support vector regression［J］．
+
+WANG L L． Analysis of electromagnetic target behavior based
+
+424 － 429．
+
+IEEE Communications Letters，2019，23（ 6） ： 1029 － 1032．
+［24］ WU L L，HUANG Z T． Coherent SVＲ learning for wideband
+direction-of-arrival estimation［J］． IEEE Signal Processing
+
+on knowledge［D］． Chengdu： University of Electronic Science
+and Technology of China，2022． （ in Chinese）
+［38］ 周博，马欣怡，况婷妍，等． 电磁频谱空间态势认知新范
+
+第5 期
+
+· 11·
+
+黄知涛，等： 认知电子战综述
+
+式： 频谱语义和频谱行为［J］． 数据采集与处理，2022，
+37（ 6） ： 1198 － 1207．
+
+［50］ GOODFELLOW I J，SHLENS J，SZEGEDY C． Explaining
+and harnessing adversarial example ［C］/ / Proceedings of
+
+ZHOU B，MA X Y，KUANG T Y，et al． New paradigm of
+
+International Conference on Learning Ｒepresentations，2015．
+
+electromagnetic spectrum space situation cognition： spectrum
+
+［51］ KIM B，SAGDUYU Y，EＲPEK T，et al． Adversarial attacks
+
+semantic and spectrum behavior ［J］．
+
+Journal of Data
+
+on deep learning based mmWave beam prediction in 5G and
+
+Acquisition and Processing，2022，37（ 6） ： 1198 － 1207． （ in
+
+beyond［C］/ / Proceedings of 2021 IEEE Statistical Signal
+Processing Workshop （ SSP） ，2021．
+
+Chinese）
+［39］ XIE M，HAN S，TIAN B M，et al． Anomaly detection in
+
+［52］ KIM B，SAGDUYU Y E，EＲPEK T，et al． Channel effects
+
+wireless sensor networks： a survey［J］． Journal of Network
+
+on surrogate models of adversarial attacks against wireless
+
+and Computer Applications，2011，34（ 4） ： 1302 － 1325．
+
+signal classifiers ［C］/ / Proceedings of ICC 2021： IEEE
+
+［40］ CHALAPATHY Ｒ，CHAWLA S． Deep learning for anomaly
+detection： a survey［J / OL］． arXiv： 1901． 03407［2023 －
+06 － 01］． https： / / arxiv． org / abs /1901． 03407．
+［41］ SADＲI
+
+F．
+
+Logic-based
+
+recognition［M］/ / Handbook
+
+Channel-aware adversarial attacks against deep learning-based
+to
+
+intention
+
+wireless signal classifiers［J］． IEEE Transactions on Wireless
+
+of
+
+on
+
+Ambient
+
+Communications，2022，21（ 6） ： 3868 － 3880．
+
+Ｒesearch
+
+Intelligence and Smart Environments．
+
+Pennsylvania：
+
+IGI
+
+GE S． Ｒesearch on tactical intention recognition based on rule
+discovery and Bayesian reasoning ［D］． Harbin： Harbin
+Engineering University，2015． （ in Chinese）
+
+Intrusion
+
+intention
+
+classifier over wireless channels［C］/ / Proceedings of 2020
+54th Annual Conference on Information Sciences and Systems
+（ CISS） ，2020．
+［55］ KIM B，SAGDUYU Y E，DAVASLIOGLU K，et al． How to
+make 5G communications “invisible ”： adversarial machine
+
+［43］ 黄苏豫． 基 于 图 学 习 电 磁 目 标 影 响 关 系 的 入 侵 意 图 识
+别［D］． 北京： 北京邮电大学，2021．
+Y．
+
+［54］ KIM B，SAGDUYU Y E，DAVASLIOGLU K，et al． Overthe-air adversarial attacks on deep learning based modulation
+
+［42］ 葛顺． 基于 规 则 发 现 和 贝 叶 斯 推 理 的 战 术 意 图 识 别 技
+术［D］． 哈尔滨： 哈尔滨工程大学，2015．
+
+S
+
+［53］ KIM B， SAGDUYU Y E， DAVASLIOGLU K， et al．
+
+approaches
+
+Global，2011： 346 － 375．
+
+HUANG
+
+International Conference on Communications，2021．
+
+recognition
+
+of
+
+learning for wireless privacy［C］/ / Proceedings of 2020 54th
+Asilomar
+
+Conference
+
+on
+
+Systems，
+
+Signals，
+
+and
+
+Computers，2020．
+
+electromagnetic target influence relation based on graph
+
+［56］ HOU T，WANG T，LU Z，et al． IoTGAN： GAN powered
+
+learning ［D］． Beijing： Beijing University of Posts and
+
+camouflage against machine learning based IoT device
+
+Telecommunications，2021． （ in Chinese）
+
+identification ［ C ］/ / Proceedings
+
+［44］ NASIＲ Y S， GUO D N． Multi-agent deep reinforcement
+learning
+
+for
+
+dynamic
+
+networks［J］．
+
+IEEE
+
+power
+Journal
+
+allocation
+on
+
+Selected
+
+in
+
+wireless
+Areas
+
+in
+
+Communications，2019，37（ 10） ： 2239 － 2250．
+
+Symposium
+
+on
+
+Dynamic
+
+of
+
+Spectrum
+
+IEEE
+
+International
+
+Access
+
+Networks
+
+（ DySPAN） ，2021．
+［57］ SHI Y，EＲPEK T，SAGDUYU Y E，et al． Spectrum data
+poisoning with adversarial deep learning［C］/ / Proceedings of
+
+［45］ GOODFELLOW I，POUGET-ABADIE J，MIＲZA M，et al．
+Generative adversarial networks［J］． Communications of the
+ACM，2020，63（ 11） ： 139 － 144．
+
+MILCOM 2018：
+
+2018
+
+IEEE
+
+Military
+
+Communications
+
+Conference （ MILCOM） ，2018．
+［58］ SHI Y，DAVASLIOGLU K，SAGDUYU Y E． Generative
+
+［46］ YANG L，ZHANG Z L，SONG Y，et al． Diffusion models： a
+
+adversarial network in the air： deep adversarial learning for
+
+comprehensive survey of methods and applications［EB / OL］．
+
+wireless signal spoofing［J］． IEEE Transactions on Cognitive
+
+（ 2022 － 09 － 02） ［2023 － 06 － 01］． https： / / arxiv． org / abs /
+
+Communications and Networking，2021，7（ 1） ： 294 － 303．
+［59］ KOKALJ-FILIPOVIC S，MILLEＲ Ｒ． Adversarial examples in
+
+2209． 00796 / ．
+［47］ POUＲPANAH F，ABDAＲ M，LUO Y X，et al． A review of
+generalized
+
+zero-shot
+
+learning
+
+methods ［ J ］．
+
+IEEE
+
+Transactions on Pattern Analysis and Machine Intelligence，
+2022，45（ 4） ： 4051 － 4070．
+［48］ DASH T，CHITLANGIA S，AHUJA A，et al． A review of
+
+ＲF deep learning： detection of the attack and its physical
+robustness［EB / OL］． （ 2019 － 02 － 16） ［2023 － 06 － 01］．
+https： / / arxiv． org / abs /1902． 06044 / ．
+［60］ KOKALJ-FILIPOVIC S， MILLEＲ Ｒ， CHANG N， et al．
+Mitigation of adversarial examples in ＲF deep classifiers
+
+some techniques for inclusion of domain-knowledge into deep
+
+utilizing AutoEncoder pre-training［C］/ / Proceedings of 2019
+
+neural networks［J］． Scientific Ｒeports，2022，12： 1040．
+
+International Conference on Military Communications and
+
+［49］ SZEGEDY C， ZAＲEMBA W， SUTSKEVEＲ I， et al．
+Intriguing properties of neural networks［C］/ / Proceedings of
+
+Information Systems （ ICMCIS） ，2019．
+［61］ SADEGHI M，LAＲSSON E G． Adversarial attacks on deep-
+
+2nd International Conference on Learning Ｒepresentations，
+
+learning based radio signal classification［J］． IEEE Wireless
+
+2014．
+
+Communications Letters，2019，8（ 1） ： 213 － 216．
+
+
